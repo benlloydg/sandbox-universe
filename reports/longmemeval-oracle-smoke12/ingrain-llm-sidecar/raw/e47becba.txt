@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=13; prompt_chars=11436; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User graduated with a degree in Business Administration. [source: evt_40e2cd3a6261e6800648ff35; confidence: 95%; reason: explicit durable personal education fact]
+
+Sources:
+- evt_40e2cd3a6261e6800648ff35
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

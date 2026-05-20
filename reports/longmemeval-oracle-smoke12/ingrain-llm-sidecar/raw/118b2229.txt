@@ -1,0 +1,23 @@
+<hermes_default_memory_active>
+events=13; prompt_chars=11872; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User's daily commute takes 45 minutes each way, and they listen to audiobooks during it. [source: evt_d5cf96b1ef7e939a6a8ad3b0; confidence: 95%; reason: concrete durable personal fact about routine and commute duration]
+- User has been enjoying fiction audiobooks lately, especially during their daily commute. [source: evt_3aa85da2301ba0a0daf4070f; confidence: 86%; reason: user states a durable personal preference and listening context]
+- User tends to retain more information from audiobooks than e-books and takes notes while listening, especially for nonfiction with valuable insights. [source: evt_c15c01b29d325d640232f4d0; confidence: 90%; reason: user states durable learning preference and note-taking habit]
+- User uses the Audible app for audiobooks and is interested in note export or quote-sharing options. [source: evt_cd5905bcd6dea01913aec193; confidence: 83%; reason: user states app usage and durable workflow preference]
+- User is already reading Gone Girl on Kindle and is interested in The Nightingale. [source: evt_7b3c19b8ba96bf1f8714a7f5; confidence: 78%; reason: user states current reading status and book interest]
+
+Sources:
+- evt_3aa85da2301ba0a0daf4070f
+- evt_7b3c19b8ba96bf1f8714a7f5
+- evt_c15c01b29d325d640232f4d0
+- evt_cd5905bcd6dea01913aec193
+- evt_d5cf96b1ef7e939a6a8ad3b0
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

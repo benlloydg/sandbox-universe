@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=19; prompt_chars=12059; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User enjoys using Adobe Premiere Pro and is learning advanced video editing settings. [source: evt_b0a8bf583bcfb535dabcc1ad; confidence: 78%; reason: user stated they enjoy Premiere Pro and want to learn advanced settings]
+
+Sources:
+- evt_b0a8bf583bcfb535dabcc1ad
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

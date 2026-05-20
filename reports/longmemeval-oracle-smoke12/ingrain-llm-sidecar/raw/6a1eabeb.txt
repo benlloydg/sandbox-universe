@@ -1,0 +1,17 @@
+<hermes_default_memory_active>
+events=25; prompt_chars=11902; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User's charity 5K personal best is 25:50. [source: evt_981f03f7552db026a9da6458; confidence: 95%; reason: user states concrete personal performance metric; updates earlier 27:12 mention from evt_bfad3c4f3292be1c95e583aa]
+- User hopes to make at least the quarterfinals in the May 6 tennis tournament. [source: evt_2dfa8fb4272ced31c1a4d791; confidence: 86%; reason: user states concrete goal for upcoming tournament]
+
+Sources:
+- evt_2dfa8fb4272ced31c1a4d791
+- evt_981f03f7552db026a9da6458
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

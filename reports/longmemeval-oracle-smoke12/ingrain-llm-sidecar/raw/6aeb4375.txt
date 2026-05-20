@@ -1,0 +1,19 @@
+<hermes_default_memory_active>
+events=25; prompt_chars=11879; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The user's dinner party menu includes Korean BBQ beef and Middle Eastern falafel. [source: evt_18bd4c9dae3e050e74d1c00b; confidence: 78%; reason: user states current menu context while requesting complementary Indian-inspired dishes]
+
+Current decisions:
+- For the Korean-style BBQ beef dinner party, the user chose kimchi and bokkeumbap as side dishes. [source: evt_3d24d25fb1cd80b16fb747ec; confidence: 82%; reason: explicit menu choice: 'I'll go with kimchi and bokkeumbap']
+
+Sources:
+- evt_18bd4c9dae3e050e74d1c00b
+- evt_3d24d25fb1cd80b16fb747ec
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>
