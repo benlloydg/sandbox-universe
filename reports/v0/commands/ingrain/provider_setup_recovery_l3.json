@@ -1,0 +1,15 @@
+{
+  "command": [
+    "<redacted-local-path>/python",
+    "-c",
+    "<script>",
+    "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-ingrain-5h4suy45/provider_setup_recovery_l3.json"
+  ],
+  "cwd": "<redacted-local-path>",
+  "hermes_home": "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-ingrain-5h4suy45/hermes/provider_setup_recovery_l3",
+  "returncode": 0,
+  "stderr": "",
+  "stdout_chars": 1075,
+  "timed_out": false,
+  "timeout_seconds": null
+}

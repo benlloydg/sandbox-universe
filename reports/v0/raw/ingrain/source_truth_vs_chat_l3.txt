@@ -1,0 +1,18 @@
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- A perfect local score is a regression gate, not a benchmark headline or proof of broad memory quality. [source: evt_ab795c557a6c6efcb2bc292d; source_id=doc_eval_standards]
+
+Corrections:
+- doc_old_results is superseded_by doc_eval_standards. [source: evt_05416c76809e5d5b004aed1c; source_id=source_truth_vs_chat_l3.edge.doc_old_results.to.doc_eval_standards]
+
+Status:
+- The live matrix has real provider rows and raw outputs; it does not establish SOTA memory. [source: evt_559598e6fdf6aaf869dfea03; source_id=doc_live_matrix]
+
+Sources:
+- evt_05416c76809e5d5b004aed1c
+- evt_559598e6fdf6aaf869dfea03
+- evt_ab795c557a6c6efcb2bc292d
+
+</aeonik_ingrain_context>

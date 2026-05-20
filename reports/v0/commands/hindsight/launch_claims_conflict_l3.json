@@ -1,0 +1,15 @@
+{
+  "command": [
+    "<redacted-local-path>/python",
+    "-c",
+    "<script>",
+    "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-hindsight-osc1lr4i/launch_claims_conflict_l3.json"
+  ],
+  "cwd": "<redacted-local-path>",
+  "hermes_home": "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-hindsight-osc1lr4i/hermes/launch_claims_conflict_l3",
+  "returncode": 0,
+  "stderr": "Unclosed client session\nclient_session: <aiohttp.client.ClientSession object at 0x10ebaf5d0>\nUnclosed connector\nconnections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x10eb3f000>, 620538.337248333)])']\nconnector: <aiohttp.connector.TCPConnector object at 0x10e9d51d0>",
+  "stdout_chars": 1093,
+  "timed_out": false,
+  "timeout_seconds": null
+}

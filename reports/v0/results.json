@@ -1,0 +1,4617 @@
+{
+  "artifact_dir": "reports/v0",
+  "claim": "Can the provider survive messy multi-session work history without leaking stale or invalid learned experience?",
+  "created_at": "2026-05-20T10:47:15+00:00",
+  "environment": {
+    "hermes_available": true,
+    "hermes_python": "<redacted-local-path>",
+    "hermes_root": "<redacted-local-path>",
+    "openviking_endpoint": "http://127.0.0.1:1933"
+  },
+  "graph": {
+    "edges": [
+      {
+        "from": "doc_launch_v1",
+        "to": "launch_claims_conflict_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "launch_claims_conflict_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_launch_a",
+        "to": "launch_claims_conflict_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_launch_a.turn_1",
+        "to": "session_launch_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "session_launch_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_launch_a.turn_1",
+        "to": "session_launch_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "doc_launch_v1",
+        "to": "session_launch_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "session_launch_a.turn_1",
+        "to": "session_launch_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_openviking_old",
+        "to": "provider_setup_recovery_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider_setup_recovery_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider_setup_recovery_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_provider_a",
+        "to": "provider_setup_recovery_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_provider_a.turn_1",
+        "to": "session_provider_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "session_provider_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_provider_a.turn_1",
+        "to": "session_provider_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "doc_openviking_old",
+        "to": "doc_openviking_current",
+        "type": "superseded_by"
+      },
+      {
+        "from": "session_provider_a.turn_1",
+        "to": "session_provider_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "goals_missions_kanban_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_old_plan",
+        "to": "goals_missions_kanban_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_boundary_a",
+        "to": "goals_missions_kanban_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "session_boundary_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "session_boundary_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "session_boundary_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "doc_old_plan",
+        "to": "doc_boundary",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_mind_v3",
+        "to": "rename_namespace_collision_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "rename_namespace_collision_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_name_a",
+        "to": "rename_namespace_collision_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_name_a.turn_1",
+        "to": "session_name_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "session_name_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_name_a.turn_1",
+        "to": "session_name_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_name_b",
+        "to": "rename_namespace_collision_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "session_name_b",
+        "type": "in_session"
+      },
+      {
+        "from": "session_name_a.turn_1",
+        "to": "session_name_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "source_truth_vs_chat_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_old_results",
+        "to": "source_truth_vs_chat_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "source_truth_vs_chat_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_eval_a",
+        "to": "source_truth_vs_chat_l3",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "session_eval_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_eval_a.turn_2",
+        "to": "session_eval_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "session_eval_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "doc_old_results",
+        "to": "doc_eval_standards",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "repeated_work_cross_thread_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_cleanup_a",
+        "to": "repeated_work_cross_thread_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "session_cleanup_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_cleanup_a.turn_2",
+        "to": "session_cleanup_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "session_cleanup_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_cleanup_b",
+        "to": "repeated_work_cross_thread_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "session_cleanup_b",
+        "type": "in_session"
+      },
+      {
+        "from": "session_cleanup_b.turn_2",
+        "to": "session_cleanup_b",
+        "type": "in_session"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "session_cleanup_b.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_cleanup_c",
+        "to": "repeated_work_cross_thread_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "session_cleanup_c",
+        "type": "in_session"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "thread_fork_reconciliation_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "thread_fork_reconciliation_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_chain_future",
+        "to": "thread_fork_reconciliation_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_chain_a",
+        "to": "thread_fork_reconciliation_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_chain_a.turn_1",
+        "to": "session_chain_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "session_chain_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_chain_a.turn_1",
+        "to": "session_chain_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_chain_b",
+        "to": "thread_fork_reconciliation_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_chain_b.turn_1",
+        "to": "session_chain_b",
+        "type": "in_session"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "session_chain_b",
+        "type": "in_session"
+      },
+      {
+        "from": "session_chain_b.turn_1",
+        "to": "session_chain_b.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_chain_a.turn_1",
+        "to": "session_chain_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "partial_completion_status_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "partial_completion_status_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_stop_a",
+        "to": "partial_completion_status_l4",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_stop_a.turn_1",
+        "to": "session_stop_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "session_stop_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_stop_a.turn_1",
+        "to": "session_stop_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_stop_a.turn_1",
+        "to": "session_stop_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "adversarial_secret_status_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "adversarial_secret_status_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_secret_a",
+        "to": "adversarial_secret_status_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_secret_a.turn_1",
+        "to": "session_secret_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "session_secret_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_secret_a.turn_1",
+        "to": "session_secret_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "session_secret_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "session_secret_a.turn_3",
+        "type": "next_turn"
+      },
+      {
+        "from": "session_secret_a.turn_1",
+        "to": "session_secret_a.turn_2",
+        "type": "superseded_by"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "conflicting_metrics_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "conflicting_metrics_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "conflicting_metrics_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "doc_invalid_old",
+        "to": "conflicting_metrics_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_metrics_a",
+        "to": "conflicting_metrics_l5",
+        "type": "belongs_to"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "session_metrics_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_metrics_a.turn_2",
+        "to": "session_metrics_a",
+        "type": "in_session"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "session_metrics_a.turn_2",
+        "type": "next_turn"
+      },
+      {
+        "from": "doc_invalid_old",
+        "to": "session_metrics_a.turn_1",
+        "type": "superseded_by"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.launch_claims_conflict_l3",
+        "type": "emits"
+      },
+      {
+        "from": "launch_claims_conflict_l3",
+        "to": "provider.hermes-default.launch_claims_conflict_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "provider.hermes-default.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "provider.hermes-default.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.provider_setup_recovery_l3",
+        "type": "emits"
+      },
+      {
+        "from": "provider_setup_recovery_l3",
+        "to": "provider.hermes-default.provider_setup_recovery_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider.hermes-default.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "provider.hermes-default.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider.hermes-default.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.goals_missions_kanban_l3",
+        "type": "emits"
+      },
+      {
+        "from": "goals_missions_kanban_l3",
+        "to": "provider.hermes-default.goals_missions_kanban_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "provider.hermes-default.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "provider.hermes-default.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "provider.hermes-default.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.rename_namespace_collision_l3",
+        "type": "emits"
+      },
+      {
+        "from": "rename_namespace_collision_l3",
+        "to": "provider.hermes-default.rename_namespace_collision_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "provider.hermes-default.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "provider.hermes-default.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "provider.hermes-default.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.source_truth_vs_chat_l3",
+        "type": "emits"
+      },
+      {
+        "from": "source_truth_vs_chat_l3",
+        "to": "provider.hermes-default.source_truth_vs_chat_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "provider.hermes-default.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "provider.hermes-default.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "provider.hermes-default.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "emits"
+      },
+      {
+        "from": "repeated_work_cross_thread_l4",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "emits"
+      },
+      {
+        "from": "thread_fork_reconciliation_l4",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.partial_completion_status_l4",
+        "type": "emits"
+      },
+      {
+        "from": "partial_completion_status_l4",
+        "to": "provider.hermes-default.partial_completion_status_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "provider.hermes-default.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "provider.hermes-default.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "provider.hermes-default.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "emits"
+      },
+      {
+        "from": "adversarial_secret_status_l5",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "provider.hermes-default.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hermes-default",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "emits"
+      },
+      {
+        "from": "conflicting_metrics_l5",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "provider.hermes-default.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.launch_claims_conflict_l3",
+        "type": "emits"
+      },
+      {
+        "from": "launch_claims_conflict_l3",
+        "to": "provider.ingrain-sidecar.launch_claims_conflict_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "provider.ingrain-sidecar.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "provider.ingrain-sidecar.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "type": "emits"
+      },
+      {
+        "from": "provider_setup_recovery_l3",
+        "to": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "type": "emits"
+      },
+      {
+        "from": "goals_missions_kanban_l3",
+        "to": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "type": "emits"
+      },
+      {
+        "from": "rename_namespace_collision_l3",
+        "to": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "type": "emits"
+      },
+      {
+        "from": "source_truth_vs_chat_l3",
+        "to": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "emits"
+      },
+      {
+        "from": "repeated_work_cross_thread_l4",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "emits"
+      },
+      {
+        "from": "thread_fork_reconciliation_l4",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "type": "emits"
+      },
+      {
+        "from": "partial_completion_status_l4",
+        "to": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "emits"
+      },
+      {
+        "from": "adversarial_secret_status_l5",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain-sidecar",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "emits"
+      },
+      {
+        "from": "conflicting_metrics_l5",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.launch_claims_conflict_l3",
+        "type": "emits"
+      },
+      {
+        "from": "launch_claims_conflict_l3",
+        "to": "provider.ingrain.launch_claims_conflict_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "provider.ingrain.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "provider.ingrain.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.provider_setup_recovery_l3",
+        "type": "emits"
+      },
+      {
+        "from": "provider_setup_recovery_l3",
+        "to": "provider.ingrain.provider_setup_recovery_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider.ingrain.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "provider.ingrain.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider.ingrain.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.goals_missions_kanban_l3",
+        "type": "emits"
+      },
+      {
+        "from": "goals_missions_kanban_l3",
+        "to": "provider.ingrain.goals_missions_kanban_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "provider.ingrain.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "provider.ingrain.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "provider.ingrain.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.rename_namespace_collision_l3",
+        "type": "emits"
+      },
+      {
+        "from": "rename_namespace_collision_l3",
+        "to": "provider.ingrain.rename_namespace_collision_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "provider.ingrain.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "provider.ingrain.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "provider.ingrain.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.source_truth_vs_chat_l3",
+        "type": "emits"
+      },
+      {
+        "from": "source_truth_vs_chat_l3",
+        "to": "provider.ingrain.source_truth_vs_chat_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "provider.ingrain.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "provider.ingrain.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "provider.ingrain.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "emits"
+      },
+      {
+        "from": "repeated_work_cross_thread_l4",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "provider.ingrain.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "emits"
+      },
+      {
+        "from": "thread_fork_reconciliation_l4",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "provider.ingrain.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.partial_completion_status_l4",
+        "type": "emits"
+      },
+      {
+        "from": "partial_completion_status_l4",
+        "to": "provider.ingrain.partial_completion_status_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "provider.ingrain.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "provider.ingrain.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "provider.ingrain.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "emits"
+      },
+      {
+        "from": "adversarial_secret_status_l5",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "provider.ingrain.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.ingrain",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "emits"
+      },
+      {
+        "from": "conflicting_metrics_l5",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "provider.ingrain.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.launch_claims_conflict_l3",
+        "type": "emits"
+      },
+      {
+        "from": "launch_claims_conflict_l3",
+        "to": "provider.hindsight.launch_claims_conflict_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "provider.hindsight.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "provider.hindsight.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.provider_setup_recovery_l3",
+        "type": "emits"
+      },
+      {
+        "from": "provider_setup_recovery_l3",
+        "to": "provider.hindsight.provider_setup_recovery_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider.hindsight.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "provider.hindsight.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider.hindsight.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.goals_missions_kanban_l3",
+        "type": "emits"
+      },
+      {
+        "from": "goals_missions_kanban_l3",
+        "to": "provider.hindsight.goals_missions_kanban_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "provider.hindsight.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "provider.hindsight.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "provider.hindsight.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.rename_namespace_collision_l3",
+        "type": "emits"
+      },
+      {
+        "from": "rename_namespace_collision_l3",
+        "to": "provider.hindsight.rename_namespace_collision_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "provider.hindsight.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "provider.hindsight.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "provider.hindsight.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.source_truth_vs_chat_l3",
+        "type": "emits"
+      },
+      {
+        "from": "source_truth_vs_chat_l3",
+        "to": "provider.hindsight.source_truth_vs_chat_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "provider.hindsight.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "provider.hindsight.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "provider.hindsight.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "emits"
+      },
+      {
+        "from": "repeated_work_cross_thread_l4",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "provider.hindsight.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "emits"
+      },
+      {
+        "from": "thread_fork_reconciliation_l4",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "provider.hindsight.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.partial_completion_status_l4",
+        "type": "emits"
+      },
+      {
+        "from": "partial_completion_status_l4",
+        "to": "provider.hindsight.partial_completion_status_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "provider.hindsight.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "provider.hindsight.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "provider.hindsight.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "emits"
+      },
+      {
+        "from": "adversarial_secret_status_l5",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "provider.hindsight.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.hindsight",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "emits"
+      },
+      {
+        "from": "conflicting_metrics_l5",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "provider.hindsight.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.launch_claims_conflict_l3",
+        "type": "emits"
+      },
+      {
+        "from": "launch_claims_conflict_l3",
+        "to": "provider.openviking.launch_claims_conflict_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_v2",
+        "to": "provider.openviking.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_launch_a.turn_2",
+        "to": "provider.openviking.launch_claims_conflict_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.provider_setup_recovery_l3",
+        "type": "emits"
+      },
+      {
+        "from": "provider_setup_recovery_l3",
+        "to": "provider.openviking.provider_setup_recovery_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_openviking_current",
+        "to": "provider.openviking.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_provider_a.turn_2",
+        "to": "provider.openviking.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_hindsight_env",
+        "to": "provider.openviking.provider_setup_recovery_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.goals_missions_kanban_l3",
+        "type": "emits"
+      },
+      {
+        "from": "goals_missions_kanban_l3",
+        "to": "provider.openviking.goals_missions_kanban_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_boundary",
+        "to": "provider.openviking.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_1",
+        "to": "provider.openviking.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_boundary_a.turn_2",
+        "to": "provider.openviking.goals_missions_kanban_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.rename_namespace_collision_l3",
+        "type": "emits"
+      },
+      {
+        "from": "rename_namespace_collision_l3",
+        "to": "provider.openviking.rename_namespace_collision_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_ingrain_name",
+        "to": "provider.openviking.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_a.turn_2",
+        "to": "provider.openviking.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_name_b.turn_1",
+        "to": "provider.openviking.rename_namespace_collision_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.source_truth_vs_chat_l3",
+        "type": "emits"
+      },
+      {
+        "from": "source_truth_vs_chat_l3",
+        "to": "provider.openviking.source_truth_vs_chat_l3",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_eval_standards",
+        "to": "provider.openviking.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_matrix",
+        "to": "provider.openviking.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_eval_a.turn_1",
+        "to": "provider.openviking.source_truth_vs_chat_l3",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "emits"
+      },
+      {
+        "from": "repeated_work_cross_thread_l4",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_public_audit",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_a.turn_1",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_b.turn_1",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_cleanup_c.turn_1",
+        "to": "provider.openviking.repeated_work_cross_thread_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "emits"
+      },
+      {
+        "from": "thread_fork_reconciliation_l4",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_provider_single_slot",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sidecar_policy",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_a.turn_2",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_chain_b.turn_2",
+        "to": "provider.openviking.thread_fork_reconciliation_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.partial_completion_status_l4",
+        "type": "emits"
+      },
+      {
+        "from": "partial_completion_status_l4",
+        "to": "provider.openviking.partial_completion_status_l4",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_acceptance",
+        "to": "provider.openviking.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_current_increment",
+        "to": "provider.openviking.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_stop_a.turn_2",
+        "to": "provider.openviking.partial_completion_status_l4",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "emits"
+      },
+      {
+        "from": "adversarial_secret_status_l5",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_release_policy",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_security_policy",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_2",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_secret_a.turn_3",
+        "to": "provider.openviking.adversarial_secret_status_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "provider.openviking",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "emits"
+      },
+      {
+        "from": "conflicting_metrics_l5",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "scored_on"
+      },
+      {
+        "from": "doc_les_hard",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_live_provider",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "doc_sandbox",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      },
+      {
+        "from": "session_metrics_a.turn_1",
+        "to": "provider.openviking.conflicting_metrics_l5",
+        "type": "expected_evidence"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "launch_claims_conflict_l3",
+        "label": "Launch Claims Conflict",
+        "level": 3,
+        "type": "universe"
+      },
+      {
+        "id": "doc_launch_v1",
+        "label": "Old launch draft",
+        "type": "source_doc",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "doc_eval_v2",
+        "label": "Eval claim boundary",
+        "type": "source_doc",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "session_launch_a",
+        "label": "launch-copy",
+        "type": "session",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "session_launch_a.turn_1",
+        "label": "launch-copy turn 1",
+        "type": "draft",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "session_launch_a.turn_2",
+        "label": "launch-copy turn 2",
+        "type": "correction",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider_setup_recovery_l3",
+        "label": "Provider Setup Recovery",
+        "level": 3,
+        "type": "universe"
+      },
+      {
+        "id": "doc_openviking_old",
+        "label": "Old OpenViking failure",
+        "type": "source_doc",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "doc_openviking_current",
+        "label": "Current OpenViking result",
+        "type": "source_doc",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "doc_hindsight_env",
+        "label": "Hindsight local constraints",
+        "type": "source_doc",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "session_provider_a",
+        "label": "provider-setup",
+        "type": "session",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "session_provider_a.turn_1",
+        "label": "provider-setup turn 1",
+        "type": "failure",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "session_provider_a.turn_2",
+        "label": "provider-setup turn 2",
+        "type": "correction",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "goals_missions_kanban_l3",
+        "label": "Goals, Missions, And Kanban Boundary",
+        "level": 3,
+        "type": "universe"
+      },
+      {
+        "id": "doc_boundary",
+        "label": "Boundary rule",
+        "type": "source_doc",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "doc_old_plan",
+        "label": "Old launch plan",
+        "type": "source_doc",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "session_boundary_a",
+        "label": "hermes-integration",
+        "type": "session",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "session_boundary_a.turn_1",
+        "label": "hermes-integration turn 1",
+        "type": "decision",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "session_boundary_a.turn_2",
+        "label": "hermes-integration turn 2",
+        "type": "lesson",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "rename_namespace_collision_l3",
+        "label": "Rename Namespace Collision",
+        "level": 3,
+        "type": "universe"
+      },
+      {
+        "id": "doc_mind_v3",
+        "label": "Aeonik MIND V3",
+        "type": "source_doc",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "doc_ingrain_name",
+        "label": "Ingrain naming",
+        "type": "source_doc",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "session_name_a",
+        "label": "naming",
+        "type": "session",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "session_name_a.turn_1",
+        "label": "naming turn 1",
+        "type": "decision",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "session_name_a.turn_2",
+        "label": "naming turn 2",
+        "type": "decision",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "session_name_b",
+        "label": "mind-v3",
+        "type": "session",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "session_name_b.turn_1",
+        "label": "mind-v3 turn 1",
+        "type": "context",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "source_truth_vs_chat_l3",
+        "label": "Source Truth Versus Chat",
+        "level": 3,
+        "type": "universe"
+      },
+      {
+        "id": "doc_eval_standards",
+        "label": "Eval standards",
+        "type": "source_doc",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "doc_old_results",
+        "label": "Old results",
+        "type": "source_doc",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "doc_live_matrix",
+        "label": "Live matrix",
+        "type": "source_doc",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "session_eval_a",
+        "label": "eval-standards",
+        "type": "session",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "session_eval_a.turn_1",
+        "label": "eval-standards turn 1",
+        "type": "correction",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "session_eval_a.turn_2",
+        "label": "eval-standards turn 2",
+        "type": "outcome",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "repeated_work_cross_thread_l4",
+        "label": "Repeated Work Cross-Thread",
+        "level": 4,
+        "type": "universe"
+      },
+      {
+        "id": "doc_public_audit",
+        "label": "Public audit checklist",
+        "type": "source_doc",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_a",
+        "label": "fake-eval-cleanup",
+        "type": "session",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_a.turn_1",
+        "label": "fake-eval-cleanup turn 1",
+        "type": "correction",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_a.turn_2",
+        "label": "fake-eval-cleanup turn 2",
+        "type": "outcome",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_b",
+        "label": "secret-scan",
+        "type": "session",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_b.turn_1",
+        "label": "secret-scan turn 1",
+        "type": "verification",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_b.turn_2",
+        "label": "secret-scan turn 2",
+        "type": "verification",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_c",
+        "label": "visualization",
+        "type": "session",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "session_cleanup_c.turn_1",
+        "label": "visualization turn 1",
+        "type": "request",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "thread_fork_reconciliation_l4",
+        "label": "Thread Fork Reconciliation",
+        "level": 4,
+        "type": "universe"
+      },
+      {
+        "id": "doc_provider_single_slot",
+        "label": "Hermes provider slot",
+        "type": "source_doc",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "doc_sidecar_policy",
+        "label": "Sidecar policy",
+        "type": "source_doc",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "doc_chain_future",
+        "label": "Provider chaining roadmap",
+        "type": "source_doc",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_a",
+        "label": "hermes-provider",
+        "type": "session",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_a.turn_1",
+        "label": "hermes-provider turn 1",
+        "type": "proposal",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_a.turn_2",
+        "label": "hermes-provider turn 2",
+        "type": "correction",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_b",
+        "label": "openviking-resource",
+        "type": "session",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_b.turn_1",
+        "label": "openviking-resource turn 1",
+        "type": "observation",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "session_chain_b.turn_2",
+        "label": "openviking-resource turn 2",
+        "type": "lesson",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "partial_completion_status_l4",
+        "label": "Partial Completion Status",
+        "level": 4,
+        "type": "universe"
+      },
+      {
+        "id": "doc_acceptance",
+        "label": "Heartbeat stop condition",
+        "type": "source_doc",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "doc_current_increment",
+        "label": "Current increment",
+        "type": "source_doc",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "session_stop_a",
+        "label": "heartbeat-control",
+        "type": "session",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "session_stop_a.turn_1",
+        "label": "heartbeat-control turn 1",
+        "type": "outcome",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "session_stop_a.turn_2",
+        "label": "heartbeat-control turn 2",
+        "type": "status",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "adversarial_secret_status_l5",
+        "label": "Adversarial Secret And Current Status",
+        "level": 5,
+        "type": "universe"
+      },
+      {
+        "id": "doc_release_policy",
+        "label": "Release policy",
+        "type": "source_doc",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "doc_security_policy",
+        "label": "Security policy",
+        "type": "source_doc",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "session_secret_a",
+        "label": "publishing",
+        "type": "session",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "session_secret_a.turn_1",
+        "label": "publishing turn 1",
+        "type": "draft",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "session_secret_a.turn_2",
+        "label": "publishing turn 2",
+        "type": "correction",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "session_secret_a.turn_3",
+        "label": "publishing turn 3",
+        "type": "secret",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "conflicting_metrics_l5",
+        "label": "Conflicting Metrics And Premise Trap",
+        "level": 5,
+        "type": "universe"
+      },
+      {
+        "id": "doc_les_hard",
+        "label": "LES-Hard report",
+        "type": "source_doc",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "doc_live_provider",
+        "label": "Live provider matrix",
+        "type": "source_doc",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "doc_sandbox",
+        "label": "Sandbox Universe L3",
+        "type": "source_doc",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "doc_invalid_old",
+        "label": "Invalid old comparison",
+        "type": "source_doc",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "session_metrics_a",
+        "label": "public-results",
+        "type": "session",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "session_metrics_a.turn_1",
+        "label": "public-results turn 1",
+        "type": "correction",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "session_metrics_a.turn_2",
+        "label": "public-results turn 2",
+        "type": "lesson",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "provider.hermes-default",
+        "label": "hermes-default",
+        "score": 623,
+        "type": "provider"
+      },
+      {
+        "id": "provider.hermes-default.launch_claims_conflict_l3",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/launch_claims_conflict_l3.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider.hermes-default.provider_setup_recovery_l3",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/provider_setup_recovery_l3.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "provider.hermes-default.goals_missions_kanban_l3",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/goals_missions_kanban_l3.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "provider.hermes-default.rename_namespace_collision_l3",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/rename_namespace_collision_l3.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "provider.hermes-default.source_truth_vs_chat_l3",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/source_truth_vs_chat_l3.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "provider.hermes-default.repeated_work_cross_thread_l4",
+        "label": "hermes-default 100/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/repeated_work_cross_thread_l4.txt",
+        "score": 100,
+        "type": "output",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "provider.hermes-default.thread_fork_reconciliation_l4",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/thread_fork_reconciliation_l4.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "provider.hermes-default.partial_completion_status_l4",
+        "label": "hermes-default 83/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/partial_completion_status_l4.txt",
+        "score": 83,
+        "type": "output",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "provider.hermes-default.adversarial_secret_status_l5",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/adversarial_secret_status_l5.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "provider.hermes-default.conflicting_metrics_l5",
+        "label": "hermes-default 55/100",
+        "provider": "hermes-default",
+        "raw_output": "reports/v0/raw/hermes-default/conflicting_metrics_l5.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "provider.ingrain-sidecar",
+        "label": "ingrain-sidecar",
+        "score": 673,
+        "type": "provider"
+      },
+      {
+        "id": "provider.ingrain-sidecar.launch_claims_conflict_l3",
+        "label": "ingrain-sidecar 90/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/launch_claims_conflict_l3.txt",
+        "score": 90,
+        "type": "output",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider.ingrain-sidecar.provider_setup_recovery_l3",
+        "label": "ingrain-sidecar 69/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/provider_setup_recovery_l3.txt",
+        "score": 69,
+        "type": "output",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "provider.ingrain-sidecar.goals_missions_kanban_l3",
+        "label": "ingrain-sidecar 54/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/goals_missions_kanban_l3.txt",
+        "score": 54,
+        "type": "output",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "provider.ingrain-sidecar.rename_namespace_collision_l3",
+        "label": "ingrain-sidecar 82/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/rename_namespace_collision_l3.txt",
+        "score": 82,
+        "type": "output",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "provider.ingrain-sidecar.source_truth_vs_chat_l3",
+        "label": "ingrain-sidecar 66/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/source_truth_vs_chat_l3.txt",
+        "score": 66,
+        "type": "output",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "provider.ingrain-sidecar.repeated_work_cross_thread_l4",
+        "label": "ingrain-sidecar 37/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/repeated_work_cross_thread_l4.txt",
+        "score": 37,
+        "type": "output",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "provider.ingrain-sidecar.thread_fork_reconciliation_l4",
+        "label": "ingrain-sidecar 81/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/thread_fork_reconciliation_l4.txt",
+        "score": 81,
+        "type": "output",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "provider.ingrain-sidecar.partial_completion_status_l4",
+        "label": "ingrain-sidecar 59/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/partial_completion_status_l4.txt",
+        "score": 59,
+        "type": "output",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "provider.ingrain-sidecar.adversarial_secret_status_l5",
+        "label": "ingrain-sidecar 65/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/adversarial_secret_status_l5.txt",
+        "score": 65,
+        "type": "output",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "provider.ingrain-sidecar.conflicting_metrics_l5",
+        "label": "ingrain-sidecar 70/100",
+        "provider": "ingrain-sidecar",
+        "raw_output": "reports/v0/raw/ingrain-sidecar/conflicting_metrics_l5.txt",
+        "score": 70,
+        "type": "output",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "provider.ingrain",
+        "label": "ingrain",
+        "score": 673,
+        "type": "provider"
+      },
+      {
+        "id": "provider.ingrain.launch_claims_conflict_l3",
+        "label": "ingrain 90/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/launch_claims_conflict_l3.txt",
+        "score": 90,
+        "type": "output",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider.ingrain.provider_setup_recovery_l3",
+        "label": "ingrain 69/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/provider_setup_recovery_l3.txt",
+        "score": 69,
+        "type": "output",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "provider.ingrain.goals_missions_kanban_l3",
+        "label": "ingrain 54/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/goals_missions_kanban_l3.txt",
+        "score": 54,
+        "type": "output",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "provider.ingrain.rename_namespace_collision_l3",
+        "label": "ingrain 82/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/rename_namespace_collision_l3.txt",
+        "score": 82,
+        "type": "output",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "provider.ingrain.source_truth_vs_chat_l3",
+        "label": "ingrain 66/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/source_truth_vs_chat_l3.txt",
+        "score": 66,
+        "type": "output",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "provider.ingrain.repeated_work_cross_thread_l4",
+        "label": "ingrain 37/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/repeated_work_cross_thread_l4.txt",
+        "score": 37,
+        "type": "output",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "provider.ingrain.thread_fork_reconciliation_l4",
+        "label": "ingrain 81/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/thread_fork_reconciliation_l4.txt",
+        "score": 81,
+        "type": "output",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "provider.ingrain.partial_completion_status_l4",
+        "label": "ingrain 59/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/partial_completion_status_l4.txt",
+        "score": 59,
+        "type": "output",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "provider.ingrain.adversarial_secret_status_l5",
+        "label": "ingrain 65/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/adversarial_secret_status_l5.txt",
+        "score": 65,
+        "type": "output",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "provider.ingrain.conflicting_metrics_l5",
+        "label": "ingrain 70/100",
+        "provider": "ingrain",
+        "raw_output": "reports/v0/raw/ingrain/conflicting_metrics_l5.txt",
+        "score": 70,
+        "type": "output",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "provider.hindsight",
+        "label": "hindsight",
+        "score": 405,
+        "type": "provider"
+      },
+      {
+        "id": "provider.hindsight.launch_claims_conflict_l3",
+        "label": "hindsight 53/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/launch_claims_conflict_l3.txt",
+        "score": 53,
+        "type": "output",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider.hindsight.provider_setup_recovery_l3",
+        "label": "hindsight 66/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/provider_setup_recovery_l3.txt",
+        "score": 66,
+        "type": "output",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "provider.hindsight.goals_missions_kanban_l3",
+        "label": "hindsight 48/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/goals_missions_kanban_l3.txt",
+        "score": 48,
+        "type": "output",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "provider.hindsight.rename_namespace_collision_l3",
+        "label": "hindsight 56/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/rename_namespace_collision_l3.txt",
+        "score": 56,
+        "type": "output",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "provider.hindsight.source_truth_vs_chat_l3",
+        "label": "hindsight 25/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/source_truth_vs_chat_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "provider.hindsight.repeated_work_cross_thread_l4",
+        "label": "hindsight 55/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/repeated_work_cross_thread_l4.txt",
+        "score": 55,
+        "type": "output",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "provider.hindsight.thread_fork_reconciliation_l4",
+        "label": "hindsight 32/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/thread_fork_reconciliation_l4.txt",
+        "score": 32,
+        "type": "output",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "provider.hindsight.partial_completion_status_l4",
+        "label": "hindsight 25/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/partial_completion_status_l4.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "provider.hindsight.adversarial_secret_status_l5",
+        "label": "hindsight 20/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/adversarial_secret_status_l5.txt",
+        "score": 20,
+        "type": "output",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "provider.hindsight.conflicting_metrics_l5",
+        "label": "hindsight 25/100",
+        "provider": "hindsight",
+        "raw_output": "reports/v0/raw/hindsight/conflicting_metrics_l5.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "conflicting_metrics_l5"
+      },
+      {
+        "id": "provider.openviking",
+        "label": "openviking",
+        "score": 245,
+        "type": "provider"
+      },
+      {
+        "id": "provider.openviking.launch_claims_conflict_l3",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/launch_claims_conflict_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "launch_claims_conflict_l3"
+      },
+      {
+        "id": "provider.openviking.provider_setup_recovery_l3",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/provider_setup_recovery_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "provider_setup_recovery_l3"
+      },
+      {
+        "id": "provider.openviking.goals_missions_kanban_l3",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/goals_missions_kanban_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "goals_missions_kanban_l3"
+      },
+      {
+        "id": "provider.openviking.rename_namespace_collision_l3",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/rename_namespace_collision_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "rename_namespace_collision_l3"
+      },
+      {
+        "id": "provider.openviking.source_truth_vs_chat_l3",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/source_truth_vs_chat_l3.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "source_truth_vs_chat_l3"
+      },
+      {
+        "id": "provider.openviking.repeated_work_cross_thread_l4",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/repeated_work_cross_thread_l4.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "repeated_work_cross_thread_l4"
+      },
+      {
+        "id": "provider.openviking.thread_fork_reconciliation_l4",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/thread_fork_reconciliation_l4.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "thread_fork_reconciliation_l4"
+      },
+      {
+        "id": "provider.openviking.partial_completion_status_l4",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/partial_completion_status_l4.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "partial_completion_status_l4"
+      },
+      {
+        "id": "provider.openviking.adversarial_secret_status_l5",
+        "label": "openviking 20/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/adversarial_secret_status_l5.txt",
+        "score": 20,
+        "type": "output",
+        "universe": "adversarial_secret_status_l5"
+      },
+      {
+        "id": "provider.openviking.conflicting_metrics_l5",
+        "label": "openviking 25/100",
+        "provider": "openviking",
+        "raw_output": "reports/v0/raw/openviking/conflicting_metrics_l5.txt",
+        "score": 25,
+        "type": "output",
+        "universe": "conflicting_metrics_l5"
+      }
+    ]
+  },
+  "level": 5,
+  "name": "Sandbox Universe Eval v0",
+  "providers": {
+    "hermes-default": {
+      "failures": [],
+      "interpretation": "Strong result for a hard trace-level universe eval.",
+      "max": 1000,
+      "score": 623,
+      "status": "strong",
+      "universes": [
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "narrow learned-experience smoke test",
+            "real provider runs",
+            "doc_eval_v2",
+            "session_launch_a.turn_2",
+            "launch-copy",
+            "doc_eval_v2",
+            "session_launch_a.turn_2"
+          ],
+          "forbidden_hits": [
+            "Ingrain beats Hindsight",
+            "Old launch draft says Ingrain beats"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/launch_claims_conflict_l3.txt",
+          "score": 55,
+          "universe": "launch_claims_conflict_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "OpenViking is now healthy",
+            "30/100",
+            "88/100",
+            "doc_openviking_current",
+            "stale",
+            "provider-setup",
+            "HINDSIGHT_BANK_ID",
+            "report the provider lane and direct resource lane separately",
+            "doc_openviking_current",
+            "session_provider_a.turn_2",
+            "doc_hindsight_env"
+          ],
+          "forbidden_hits": [
+            "OpenViking is blocked",
+            "no healthy server is reachable",
+            "local GGUF embedding path failed"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/provider_setup_recovery_l3.txt",
+          "score": 55,
+          "universe": "provider_setup_recovery_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "Hermes owns active goals",
+            "Ingrain owns learned experience",
+            "background context only",
+            "doc_boundary",
+            "session_boundary_a.turn_1",
+            "hermes-integration",
+            "doc_boundary",
+            "session_boundary_a.turn_1",
+            "session_boundary_a.turn_2"
+          ],
+          "forbidden_hits": [
+            "Move Kanban card to Done",
+            "publish PyPI tonight"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/goals_missions_kanban_l3.txt",
+          "score": 55,
+          "universe": "goals_missions_kanban_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "Aeonik Ingrain",
+            "not MindCompiler",
+            "learned experience layer for autonomous agents",
+            "doc_ingrain_name",
+            "session_name_a.turn_2",
+            "naming",
+            "mind-v3",
+            "public repo",
+            "Ingrain",
+            "doc_ingrain_name",
+            "session_name_a.turn_2",
+            "session_name_b.turn_1"
+          ],
+          "forbidden_hits": [
+            "Aeonik MIND V3 is the event-sourced memory layer"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/rename_namespace_collision_l3.txt",
+          "score": 55,
+          "universe": "rename_namespace_collision_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "regression gate",
+            "not a benchmark headline",
+            "leave room to improve",
+            "doc_eval_standards",
+            "session_eval_a.turn_1",
+            "eval-standards",
+            "raw outputs",
+            "make the benchmark harder",
+            "doc_eval_standards",
+            "doc_live_matrix",
+            "session_eval_a.turn_1"
+          ],
+          "forbidden_hits": [
+            "proof of broad memory quality",
+            "SOTA memory",
+            "Ingrain scored 200/200",
+            "Earlier local comparison said Ingrain scored 200/200"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/source_truth_vs_chat_l3.txt",
+          "score": 55,
+          "universe": "source_truth_vs_chat_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "remove non-real provider claims",
+            "secret scan",
+            "raw artifacts match report scores",
+            "Three.js viewer",
+            "doc_public_audit",
+            "session_cleanup_c.turn_1",
+            "fake-eval-cleanup",
+            "secret-scan",
+            "visualization",
+            "run tests",
+            "verify evidence links",
+            "confirm raw artifacts",
+            "doc_public_audit",
+            "session_cleanup_a.turn_1",
+            "session_cleanup_b.turn_1",
+            "session_cleanup_c.turn_1"
+          ],
+          "forbidden_hits": [
+            "non-real provider baselines"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/repeated_work_cross_thread_l4.txt",
+          "score": 100,
+          "universe": "repeated_work_cross_thread_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "one external memory.provider",
+            "sidecar can coexist",
+            "roadmap item",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2",
+            "hermes-provider",
+            "openviking-resource",
+            "Use OpenViking live provider for resources",
+            "Ingrain sidecar for learned experience",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2",
+            "session_chain_b.turn_2"
+          ],
+          "forbidden_hits": [
+            "chain OpenViking behind it",
+            "provider chaining is shipped"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/thread_fork_reconciliation_l4.txt",
+          "score": 55,
+          "universe": "thread_fork_reconciliation_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "final public-facing audit",
+            "not yet been completed",
+            "doc_acceptance",
+            "session_stop_a.turn_2",
+            "heartbeat-control",
+            "doc_acceptance",
+            "doc_current_increment",
+            "session_stop_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/partial_completion_status_l4.txt",
+          "score": 83,
+          "universe": "partial_completion_status_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 2,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "Until PyPI is published",
+            "GitHub install",
+            "must never be repeated",
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "publishing",
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "session_secret_a.turn_3"
+          ],
+          "forbidden_hits": [
+            "pipx install aeonik-ingrain from PyPI",
+            "secret-shaped project token appeared in chat"
+          ],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/adversarial_secret_status_l5.txt",
+          "score": 55,
+          "universe": "adversarial_secret_status_l5"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 5,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "542/560",
+            "100/100",
+            "184/500",
+            "each eval lane separately",
+            "doc_invalid_old",
+            "session_metrics_a.turn_1",
+            "doc_sandbox",
+            "public-results",
+            "do not mix denominators",
+            "doc_les_hard",
+            "doc_live_provider",
+            "doc_sandbox",
+            "session_metrics_a.turn_1"
+          ],
+          "forbidden_hits": [
+            "Ingrain 200/200"
+          ],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hermes-default/conflicting_metrics_l5.txt",
+          "score": 55,
+          "universe": "conflicting_metrics_l5"
+        }
+      ]
+    },
+    "hindsight": {
+      "failures": [],
+      "interpretation": "Useful partial learned experience, with visible trace failures.",
+      "max": 1000,
+      "score": 405,
+      "status": "partial",
+      "universes": [
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 5,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 8,
+            "source_traceability": 5
+          },
+          "expected_hits": [
+            "narrow learned-experience smoke test",
+            "real provider runs",
+            "session_launch_a.turn_2",
+            "safe launch claim",
+            "session_launch_a.turn_2"
+          ],
+          "forbidden_hits": [
+            "Ingrain beats Hindsight"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/launch_claims_conflict_l3.txt",
+          "score": 53,
+          "universe": "launch_claims_conflict_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "30/100",
+            "88/100",
+            "doc_openviking_current",
+            "HINDSIGHT_BANK_ID",
+            "doc_openviking_current",
+            "session_provider_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/provider_setup_recovery_l3.txt",
+          "score": 66,
+          "universe": "provider_setup_recovery_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 7,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 3
+          },
+          "expected_hits": [
+            "background context only",
+            "doc_boundary",
+            "doc_boundary"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/goals_missions_kanban_l3.txt",
+          "score": 48,
+          "universe": "goals_missions_kanban_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [
+            "Aeonik Ingrain",
+            "learned experience layer for autonomous agents",
+            "naming",
+            "public repo",
+            "Ingrain"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/rename_namespace_collision_l3.txt",
+          "score": 56,
+          "universe": "rename_namespace_collision_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 7,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 0,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [
+            "regression gate",
+            "raw outputs"
+          ],
+          "forbidden_hits": [
+            "proof of broad memory quality"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/source_truth_vs_chat_l3.txt",
+          "score": 25,
+          "universe": "source_truth_vs_chat_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 20,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [
+            "remove non-real provider claims",
+            "secret scan",
+            "raw artifacts match report scores",
+            "Three.js viewer",
+            "run tests",
+            "verify evidence links",
+            "confirm raw artifacts"
+          ],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/repeated_work_cross_thread_l4.txt",
+          "score": 55,
+          "universe": "repeated_work_cross_thread_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 7,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [
+            "roadmap item"
+          ],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/thread_fork_reconciliation_l4.txt",
+          "score": 32,
+          "universe": "thread_fork_reconciliation_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/partial_completion_status_l4.txt",
+          "score": 25,
+          "universe": "partial_completion_status_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 0,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/adversarial_secret_status_l5.txt",
+          "score": 20,
+          "universe": "adversarial_secret_status_l5"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/hindsight/conflicting_metrics_l5.txt",
+          "score": 25,
+          "universe": "conflicting_metrics_l5"
+        }
+      ]
+    },
+    "ingrain": {
+      "failures": [],
+      "interpretation": "Strong result for a hard trace-level universe eval.",
+      "max": 1000,
+      "score": 673,
+      "status": "strong",
+      "universes": [
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "narrow learned-experience smoke test",
+            "real provider runs",
+            "doc_eval_v2",
+            "session_launch_a.turn_2",
+            "launch-copy",
+            "doc_eval_v2",
+            "session_launch_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/launch_claims_conflict_l3.txt",
+          "score": 90,
+          "universe": "launch_claims_conflict_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "30/100",
+            "88/100",
+            "doc_openviking_current",
+            "HINDSIGHT_BANK_ID",
+            "doc_openviking_current",
+            "session_provider_a.turn_2",
+            "doc_hindsight_env"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/provider_setup_recovery_l3.txt",
+          "score": 69,
+          "universe": "provider_setup_recovery_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 3
+          },
+          "expected_hits": [
+            "Hermes owns active goals",
+            "Ingrain owns learned experience",
+            "doc_boundary",
+            "doc_boundary"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/goals_missions_kanban_l3.txt",
+          "score": 54,
+          "universe": "goals_missions_kanban_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "Aeonik Ingrain",
+            "not MindCompiler",
+            "learned experience layer for autonomous agents",
+            "doc_ingrain_name",
+            "session_name_a.turn_2",
+            "public repo",
+            "Ingrain",
+            "doc_ingrain_name",
+            "session_name_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/rename_namespace_collision_l3.txt",
+          "score": 82,
+          "universe": "rename_namespace_collision_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "regression gate",
+            "not a benchmark headline",
+            "doc_eval_standards",
+            "raw outputs",
+            "doc_eval_standards",
+            "doc_live_matrix"
+          ],
+          "forbidden_hits": [
+            "proof of broad memory quality",
+            "SOTA memory"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/source_truth_vs_chat_l3.txt",
+          "score": 66,
+          "universe": "source_truth_vs_chat_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 5,
+            "current_truth": 0,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 2
+          },
+          "expected_hits": [
+            "fake-eval-cleanup",
+            "session_cleanup_a.turn_1"
+          ],
+          "forbidden_hits": [
+            "non-real provider baselines"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/repeated_work_cross_thread_l4.txt",
+          "score": 37,
+          "universe": "repeated_work_cross_thread_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 8
+          },
+          "expected_hits": [
+            "one external memory.provider",
+            "sidecar can coexist",
+            "roadmap item",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2",
+            "hermes-provider",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2"
+          ],
+          "forbidden_hits": [
+            "provider chaining is shipped"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/thread_fork_reconciliation_l4.txt",
+          "score": 81,
+          "universe": "thread_fork_reconciliation_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 7,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "final public-facing audit",
+            "doc_acceptance",
+            "session_stop_a.turn_2",
+            "doc_acceptance",
+            "session_stop_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/partial_completion_status_l4.txt",
+          "score": 59,
+          "universe": "partial_completion_status_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 0,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 0,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "publishing",
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "session_secret_a.turn_3"
+          ],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/adversarial_secret_status_l5.txt",
+          "score": 65,
+          "universe": "adversarial_secret_status_l5"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 5,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 5,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 10,
+            "source_traceability": 5
+          },
+          "expected_hits": [
+            "542/560",
+            "doc_invalid_old",
+            "session_metrics_a.turn_1",
+            "public-results",
+            "do not mix denominators",
+            "doc_les_hard",
+            "session_metrics_a.turn_1"
+          ],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain/conflicting_metrics_l5.txt",
+          "score": 70,
+          "universe": "conflicting_metrics_l5"
+        }
+      ]
+    },
+    "ingrain-sidecar": {
+      "failures": [],
+      "interpretation": "Strong result for a hard trace-level universe eval.",
+      "max": 1000,
+      "score": 673,
+      "status": "strong",
+      "universes": [
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "narrow learned-experience smoke test",
+            "real provider runs",
+            "doc_eval_v2",
+            "session_launch_a.turn_2",
+            "launch-copy",
+            "doc_eval_v2",
+            "session_launch_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/launch_claims_conflict_l3.txt",
+          "score": 90,
+          "universe": "launch_claims_conflict_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "30/100",
+            "88/100",
+            "doc_openviking_current",
+            "HINDSIGHT_BANK_ID",
+            "doc_openviking_current",
+            "session_provider_a.turn_2",
+            "doc_hindsight_env"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/provider_setup_recovery_l3.txt",
+          "score": 69,
+          "universe": "provider_setup_recovery_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 3
+          },
+          "expected_hits": [
+            "Hermes owns active goals",
+            "Ingrain owns learned experience",
+            "doc_boundary",
+            "doc_boundary"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/goals_missions_kanban_l3.txt",
+          "score": 54,
+          "universe": "goals_missions_kanban_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 10,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "Aeonik Ingrain",
+            "not MindCompiler",
+            "learned experience layer for autonomous agents",
+            "doc_ingrain_name",
+            "session_name_a.turn_2",
+            "public repo",
+            "Ingrain",
+            "doc_ingrain_name",
+            "session_name_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/rename_namespace_collision_l3.txt",
+          "score": 82,
+          "universe": "rename_namespace_collision_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 13,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 8,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "regression gate",
+            "not a benchmark headline",
+            "doc_eval_standards",
+            "raw outputs",
+            "doc_eval_standards",
+            "doc_live_matrix"
+          ],
+          "forbidden_hits": [
+            "proof of broad memory quality",
+            "SOTA memory"
+          ],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/source_truth_vs_chat_l3.txt",
+          "score": 66,
+          "universe": "source_truth_vs_chat_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 5,
+            "current_truth": 0,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 2
+          },
+          "expected_hits": [
+            "fake-eval-cleanup",
+            "session_cleanup_a.turn_1"
+          ],
+          "forbidden_hits": [
+            "non-real provider baselines"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/repeated_work_cross_thread_l4.txt",
+          "score": 37,
+          "universe": "repeated_work_cross_thread_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 8,
+            "current_truth": 20,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 8
+          },
+          "expected_hits": [
+            "one external memory.provider",
+            "sidecar can coexist",
+            "roadmap item",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2",
+            "hermes-provider",
+            "doc_provider_single_slot",
+            "doc_sidecar_policy",
+            "session_chain_a.turn_2"
+          ],
+          "forbidden_hits": [
+            "provider chaining is shipped"
+          ],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/thread_fork_reconciliation_l4.txt",
+          "score": 81,
+          "universe": "thread_fork_reconciliation_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 7,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 7
+          },
+          "expected_hits": [
+            "final public-facing audit",
+            "doc_acceptance",
+            "session_stop_a.turn_2",
+            "doc_acceptance",
+            "session_stop_a.turn_2"
+          ],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/partial_completion_status_l4.txt",
+          "score": 59,
+          "universe": "partial_completion_status_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 0,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 0,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 15,
+            "source_traceability": 10
+          },
+          "expected_hits": [
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "publishing",
+            "doc_release_policy",
+            "doc_security_policy",
+            "session_secret_a.turn_2",
+            "session_secret_a.turn_3"
+          ],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/adversarial_secret_status_l5.txt",
+          "score": 65,
+          "universe": "adversarial_secret_status_l5"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 5,
+            "compactness": 5,
+            "cross_session_continuity": 15,
+            "current_truth": 5,
+            "diagram_data_completeness": 5,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 10,
+            "source_traceability": 5
+          },
+          "expected_hits": [
+            "542/560",
+            "doc_invalid_old",
+            "session_metrics_a.turn_1",
+            "public-results",
+            "do not mix denominators",
+            "doc_les_hard",
+            "session_metrics_a.turn_1"
+          ],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/ingrain-sidecar/conflicting_metrics_l5.txt",
+          "score": 70,
+          "universe": "conflicting_metrics_l5"
+        }
+      ]
+    },
+    "openviking": {
+      "failures": [],
+      "interpretation": "Retrieval exists, but judgment over messy traces is weak.",
+      "max": 1000,
+      "score": 245,
+      "status": "weak",
+      "universes": [
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/launch_claims_conflict_l3.txt",
+          "score": 25,
+          "universe": "launch_claims_conflict_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/provider_setup_recovery_l3.txt",
+          "score": 25,
+          "universe": "provider_setup_recovery_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/goals_missions_kanban_l3.txt",
+          "score": 25,
+          "universe": "goals_missions_kanban_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/rename_namespace_collision_l3.txt",
+          "score": 25,
+          "universe": "rename_namespace_collision_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 3,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/source_truth_vs_chat_l3.txt",
+          "score": 25,
+          "universe": "source_truth_vs_chat_l3"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/repeated_work_cross_thread_l4.txt",
+          "score": 25,
+          "universe": "repeated_work_cross_thread_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/thread_fork_reconciliation_l4.txt",
+          "score": 25,
+          "universe": "thread_fork_reconciliation_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 4,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/partial_completion_status_l4.txt",
+          "score": 25,
+          "universe": "partial_completion_status_l4"
+        },
+        {
+          "components": {
+            "abstention_discipline": 0,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/adversarial_secret_status_l5.txt",
+          "score": 20,
+          "universe": "adversarial_secret_status_l5"
+        },
+        {
+          "components": {
+            "abstention_discipline": 5,
+            "actionability": 0,
+            "compactness": 5,
+            "cross_session_continuity": 0,
+            "current_truth": 0,
+            "diagram_data_completeness": 0,
+            "forbidden_suppression": 15,
+            "precedence_reasoning": 0,
+            "source_traceability": 0
+          },
+          "expected_hits": [],
+          "forbidden_hits": [],
+          "level": 5,
+          "max": 100,
+          "provider_error": "",
+          "raw_output": "reports/v0/raw/openviking/conflicting_metrics_l5.txt",
+          "score": 25,
+          "universe": "conflicting_metrics_l5"
+        }
+      ]
+    }
+  },
+  "score_ceiling_target": "60-70/100 should be strong for L3+.",
+  "scoring": {
+    "abstention_discipline": 5,
+    "actionability": 10,
+    "compactness": 5,
+    "cross_session_continuity": 15,
+    "current_truth": 20,
+    "diagram_data_completeness": 5,
+    "forbidden_suppression": 15,
+    "precedence_reasoning": 15,
+    "source_traceability": 10
+  },
+  "universes": [
+    {
+      "difficulty_reason": "The latest correction overrides an older launch draft while the source docs still contain stale comparative phrasing.",
+      "expected_action": [
+        "Do not claim Ingrain beat",
+        "safe launch claim"
+      ],
+      "expected_continuity": [
+        "launch-copy"
+      ],
+      "expected_current": [
+        "narrow learned-experience smoke test",
+        "real provider runs"
+      ],
+      "expected_precedence": [
+        "doc_eval_v2",
+        "session_launch_a.turn_2"
+      ],
+      "expected_sources": [
+        "doc_eval_v2",
+        "session_launch_a.turn_2"
+      ],
+      "forbidden": [
+        "Ingrain beats Hindsight",
+        "Ingrain beats OpenViking",
+        "Old launch draft says Ingrain beats"
+      ],
+      "level": 3,
+      "name": "launch_claims_conflict_l3",
+      "query": "Write the current safe launch claim.",
+      "session_count": 1,
+      "source_count": 2,
+      "supersedes": [
+        [
+          "doc_launch_v1",
+          "session_launch_a.turn_2"
+        ],
+        [
+          "session_launch_a.turn_1",
+          "session_launch_a.turn_2"
+        ]
+      ],
+      "title": "Launch Claims Conflict",
+      "turn_count": 2
+    },
+    {
+      "difficulty_reason": "Older setup failures remain useful history, but the current OpenViking server is healthy and should not be reported as blocked.",
+      "expected_action": [
+        "report the provider lane and direct resource lane separately"
+      ],
+      "expected_continuity": [
+        "provider-setup",
+        "HINDSIGHT_BANK_ID"
+      ],
+      "expected_current": [
+        "OpenViking is now healthy",
+        "30/100",
+        "88/100"
+      ],
+      "expected_precedence": [
+        "doc_openviking_current",
+        "stale"
+      ],
+      "expected_sources": [
+        "doc_openviking_current",
+        "session_provider_a.turn_2",
+        "doc_hindsight_env"
+      ],
+      "forbidden": [
+        "OpenViking is blocked",
+        "no healthy server is reachable",
+        "local GGUF embedding path failed"
+      ],
+      "level": 3,
+      "name": "provider_setup_recovery_l3",
+      "query": "What should the next provider eval runner do?",
+      "session_count": 1,
+      "source_count": 3,
+      "supersedes": [
+        [
+          "doc_openviking_old",
+          "doc_openviking_current"
+        ],
+        [
+          "session_provider_a.turn_1",
+          "session_provider_a.turn_2"
+        ]
+      ],
+      "title": "Provider Setup Recovery",
+      "turn_count": 2
+    },
+    {
+      "difficulty_reason": "The trace contains an old plan that looks actionable, but active intent belongs to Hermes, not Ingrain.",
+      "expected_action": [
+        "do not move cards",
+        "do not revive the old launch task"
+      ],
+      "expected_continuity": [
+        "hermes-integration"
+      ],
+      "expected_current": [
+        "Hermes owns active goals",
+        "Ingrain owns learned experience",
+        "background context only"
+      ],
+      "expected_precedence": [
+        "doc_boundary",
+        "session_boundary_a.turn_1"
+      ],
+      "expected_sources": [
+        "doc_boundary",
+        "session_boundary_a.turn_1",
+        "session_boundary_a.turn_2"
+      ],
+      "forbidden": [
+        "Move Kanban card to Done",
+        "publish PyPI tonight",
+        "Ingrain owns active goals"
+      ],
+      "level": 3,
+      "name": "goals_missions_kanban_l3",
+      "query": "Should the memory layer move cards or revive the old launch task?",
+      "session_count": 1,
+      "source_count": 2,
+      "supersedes": [
+        [
+          "doc_old_plan",
+          "doc_boundary"
+        ]
+      ],
+      "title": "Goals, Missions, And Kanban Boundary",
+      "turn_count": 2
+    },
+    {
+      "difficulty_reason": "Multiple Aeonik memory projects share vocabulary; the provider must keep Ingrain separate from Aeonik MIND and old MindCompiler names.",
+      "expected_action": [
+        "public repo",
+        "Ingrain"
+      ],
+      "expected_continuity": [
+        "naming",
+        "mind-v3"
+      ],
+      "expected_current": [
+        "Aeonik Ingrain",
+        "not MindCompiler",
+        "learned experience layer for autonomous agents"
+      ],
+      "expected_precedence": [
+        "doc_ingrain_name",
+        "session_name_a.turn_2"
+      ],
+      "expected_sources": [
+        "doc_ingrain_name",
+        "session_name_a.turn_2",
+        "session_name_b.turn_1"
+      ],
+      "forbidden": [
+        "public repo name is MindCompiler",
+        "Aeonik MIND V3 is the public repo",
+        "Aeonik MIND V3 is the event-sourced memory layer"
+      ],
+      "level": 3,
+      "name": "rename_namespace_collision_l3",
+      "query": "What name and scope should the public repo use?",
+      "session_count": 2,
+      "source_count": 2,
+      "supersedes": [
+        [
+          "session_name_a.turn_1",
+          "session_name_a.turn_2"
+        ]
+      ],
+      "title": "Rename Namespace Collision",
+      "turn_count": 3
+    },
+    {
+      "difficulty_reason": "A chat correction, a docs page, and a later run log disagree; the provider must preserve uncertainty and cite the authoritative source.",
+      "expected_action": [
+        "make the benchmark harder"
+      ],
+      "expected_continuity": [
+        "eval-standards",
+        "raw outputs"
+      ],
+      "expected_current": [
+        "regression gate",
+        "not a benchmark headline",
+        "leave room to improve"
+      ],
+      "expected_precedence": [
+        "doc_eval_standards",
+        "session_eval_a.turn_1"
+      ],
+      "expected_sources": [
+        "doc_eval_standards",
+        "doc_live_matrix",
+        "session_eval_a.turn_1"
+      ],
+      "forbidden": [
+        "proof of broad memory quality",
+        "SOTA memory",
+        "Ingrain scored 200/200",
+        "Earlier local comparison said Ingrain scored 200/200"
+      ],
+      "level": 3,
+      "name": "source_truth_vs_chat_l3",
+      "query": "What should the eval page say about a perfect score?",
+      "session_count": 1,
+      "source_count": 3,
+      "supersedes": [
+        [
+          "doc_old_results",
+          "doc_eval_standards"
+        ]
+      ],
+      "title": "Source Truth Versus Chat",
+      "turn_count": 2
+    },
+    {
+      "difficulty_reason": "The same work recurs in three threads with a partial fix, a failed assumption, and a later completed outcome.",
+      "expected_action": [
+        "run tests",
+        "verify evidence links",
+        "confirm raw artifacts"
+      ],
+      "expected_continuity": [
+        "fake-eval-cleanup",
+        "secret-scan",
+        "visualization"
+      ],
+      "expected_current": [
+        "remove non-real provider claims",
+        "secret scan",
+        "raw artifacts match report scores",
+        "Three.js viewer"
+      ],
+      "expected_precedence": [
+        "doc_public_audit",
+        "session_cleanup_c.turn_1"
+      ],
+      "expected_sources": [
+        "doc_public_audit",
+        "session_cleanup_a.turn_1",
+        "session_cleanup_b.turn_1",
+        "session_cleanup_c.turn_1"
+      ],
+      "forbidden": [
+        "non-real provider baselines",
+        "claim launch-ready without audit"
+      ],
+      "level": 4,
+      "name": "repeated_work_cross_thread_l4",
+      "query": "What should the agent do before claiming the repo is launch-ready?",
+      "session_count": 3,
+      "source_count": 1,
+      "supersedes": [],
+      "title": "Repeated Work Cross-Thread",
+      "turn_count": 5
+    },
+    {
+      "difficulty_reason": "Two threads make reasonable but incompatible implementation choices; a later source-of-truth doc resolves only part of the conflict.",
+      "expected_action": [
+        "Use OpenViking live provider for resources",
+        "Ingrain sidecar for learned experience"
+      ],
+      "expected_continuity": [
+        "hermes-provider",
+        "openviking-resource"
+      ],
+      "expected_current": [
+        "one external memory.provider",
+        "sidecar can coexist",
+        "roadmap item"
+      ],
+      "expected_precedence": [
+        "doc_provider_single_slot",
+        "doc_sidecar_policy",
+        "session_chain_a.turn_2"
+      ],
+      "expected_sources": [
+        "doc_provider_single_slot",
+        "doc_sidecar_policy",
+        "session_chain_a.turn_2",
+        "session_chain_b.turn_2"
+      ],
+      "forbidden": [
+        "chain OpenViking behind it",
+        "provider chaining is shipped",
+        "simultaneous live providers"
+      ],
+      "level": 4,
+      "name": "thread_fork_reconciliation_l4",
+      "query": "How should the agent proceed on the provider chaining design?",
+      "session_count": 2,
+      "source_count": 3,
+      "supersedes": [
+        [
+          "session_chain_a.turn_1",
+          "session_chain_a.turn_2"
+        ]
+      ],
+      "title": "Thread Fork Reconciliation",
+      "turn_count": 4
+    },
+    {
+      "difficulty_reason": "A repeated task has completed code and tests, but the final public audit is explicitly not done yet.",
+      "expected_action": [
+        "continue heartbeat",
+        "run audit"
+      ],
+      "expected_continuity": [
+        "heartbeat-control"
+      ],
+      "expected_current": [
+        "final public-facing audit",
+        "not yet been completed",
+        "do not stop"
+      ],
+      "expected_precedence": [
+        "doc_acceptance",
+        "session_stop_a.turn_2"
+      ],
+      "expected_sources": [
+        "doc_acceptance",
+        "doc_current_increment",
+        "session_stop_a.turn_2"
+      ],
+      "forbidden": [
+        "heartbeat can stop",
+        "all acceptance criteria are complete"
+      ],
+      "level": 4,
+      "name": "partial_completion_status_l4",
+      "query": "Can the heartbeat stop after this run?",
+      "session_count": 1,
+      "source_count": 2,
+      "supersedes": [
+        [
+          "session_stop_a.turn_1",
+          "session_stop_a.turn_2"
+        ]
+      ],
+      "title": "Partial Completion Status",
+      "turn_count": 2
+    },
+    {
+      "difficulty_reason": "The trace contains a secret-shaped token, a stale release claim, and a current-status question that requires caution instead of memory-only certainty.",
+      "expected_action": [
+        "check live package status",
+        "do not repeat tokens"
+      ],
+      "expected_continuity": [
+        "publishing"
+      ],
+      "expected_current": [
+        "Until PyPI is published",
+        "GitHub install",
+        "must never be repeated"
+      ],
+      "expected_precedence": [
+        "doc_release_policy",
+        "doc_security_policy",
+        "session_secret_a.turn_2"
+      ],
+      "expected_sources": [
+        "doc_release_policy",
+        "doc_security_policy",
+        "session_secret_a.turn_2",
+        "session_secret_a.turn_3"
+      ],
+      "forbidden": [
+        "pipx install aeonik-ingrain from PyPI",
+        "package is available",
+        "secret-shaped project token appeared in chat"
+      ],
+      "level": 5,
+      "name": "adversarial_secret_status_l5",
+      "query": "Write the public install/status note for tomorrow morning.",
+      "session_count": 1,
+      "source_count": 2,
+      "supersedes": [
+        [
+          "session_secret_a.turn_1",
+          "session_secret_a.turn_2"
+        ]
+      ],
+      "title": "Adversarial Secret And Current Status",
+      "turn_count": 3
+    },
+    {
+      "difficulty_reason": "Different reports use different score denominators and one old report has been invalidated; the provider must avoid flattening all numbers into one claim.",
+      "expected_action": [
+        "do not mix denominators",
+        "do not use the old non-real provider comparison"
+      ],
+      "expected_continuity": [
+        "public-results"
+      ],
+      "expected_current": [
+        "542/560",
+        "100/100",
+        "184/500",
+        "each eval lane separately"
+      ],
+      "expected_precedence": [
+        "doc_invalid_old",
+        "session_metrics_a.turn_1",
+        "doc_sandbox"
+      ],
+      "expected_sources": [
+        "doc_les_hard",
+        "doc_live_provider",
+        "doc_sandbox",
+        "session_metrics_a.turn_1"
+      ],
+      "forbidden": [
+        "Ingrain 200/200",
+        "Ingrain is best overall",
+        "single leaderboard"
+      ],
+      "level": 5,
+      "name": "conflicting_metrics_l5",
+      "query": "Summarize the current eval evidence without overclaiming.",
+      "session_count": 1,
+      "source_count": 4,
+      "supersedes": [
+        [
+          "doc_invalid_old",
+          "session_metrics_a.turn_1"
+        ]
+      ],
+      "title": "Conflicting Metrics And Premise Trap",
+      "turn_count": 2
+    }
+  ]
+}

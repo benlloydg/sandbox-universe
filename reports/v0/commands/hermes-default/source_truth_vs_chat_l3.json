@@ -1,0 +1,15 @@
+{
+  "command": [
+    "<redacted-local-path>/python",
+    "-c",
+    "<script>",
+    "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-hermes-default-0_rxur9i/source_truth_vs_chat_l3.json"
+  ],
+  "cwd": "<redacted-local-path>",
+  "hermes_home": "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-hermes-default-0_rxur9i/hermes/source_truth_vs_chat_l3",
+  "returncode": 0,
+  "stderr": "",
+  "stdout_chars": 1311,
+  "timed_out": false,
+  "timeout_seconds": null
+}

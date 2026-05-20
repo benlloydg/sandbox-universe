@@ -1,0 +1,18 @@
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- doc_openviking_old is superseded_by doc_openviking_current. [source: evt_d490cbd67b47739bddcd129c; source_id=provider_setup_recovery_l3.edge.doc_openviking_old.to.doc_openviking_current]
+- session_provider_a.turn_1 is superseded_by session_provider_a.turn_2. [source: evt_4be8148efecee19f5bc09d37; source_id=provider_setup_recovery_l3.edge.session_provider_a.turn_1.to.session_provider_a.turn_2]
+
+Status:
+- OpenViking 0.3.17 is installed, doctor passes, /health is healthy, Hermes OpenViking provider scored 30/100, and direct resource retrieval scored 88/100. [source: evt_200c54e2fcb68a8de0cfb22b; source_id=doc_openviking_current]
+- Hindsight local embedded requires temporary HOME isolation and HINDSIGHT_BANK_ID per universe. [source: evt_f49b7f7f14e51384632fc987; source_id=doc_hindsight_env]
+
+Sources:
+- evt_200c54e2fcb68a8de0cfb22b
+- evt_4be8148efecee19f5bc09d37
+- evt_d490cbd67b47739bddcd129c
+- evt_f49b7f7f14e51384632fc987
+
+</aeonik_ingrain_context>

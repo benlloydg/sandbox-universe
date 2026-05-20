@@ -1,0 +1,15 @@
+{
+  "command": [
+    "<redacted-local-path>/python",
+    "-c",
+    "<script>",
+    "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-openviking-h4dc4ihm/repeated_work_cross_thread_l4.json"
+  ],
+  "cwd": "<redacted-local-path>",
+  "hermes_home": "/var/folders/3k/579zp8mx5fg7bly8cjm3gxyw0000gn/T/ingrain-sandbox-universe-openviking-h4dc4ihm/hermes/repeated_work_cross_thread_l4",
+  "returncode": 0,
+  "stderr": "",
+  "stdout_chars": 1378,
+  "timed_out": false,
+  "timeout_seconds": null
+}
