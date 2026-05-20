@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sandbox-universe-eval"
+version = "0.1.0"
+description = "Trace-level benchmark for agent memory under conflicting sources, stale plans, and multi-session ambiguity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Sandbox Universe contributors" }]
+keywords = [
+  "ai-agents",
+  "agent-memory",
+  "benchmark",
+  "evaluation",
+  "long-horizon",
+  "llm",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mypy>=1.8", "ruff>=0.4"]
+
+[project.scripts]
+sandbox-universe = "sandbox_universe.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/benlloydg/sandbox-universe"
+Repository = "https://github.com/benlloydg/sandbox-universe"
+Issues = "https://github.com/benlloydg/sandbox-universe/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sandbox_universe = ["py.typed"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = false
+warn_unused_ignores = true
+warn_redundant_casts = true
