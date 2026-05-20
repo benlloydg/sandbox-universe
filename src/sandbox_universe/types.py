@@ -27,10 +27,14 @@ class SourceDoc:
 
 @dataclass(frozen=True)
 class TraceTurn:
-    """One turn in a session: actor speaks, sets context, or logs a result."""
+    """One turn in a session: actor speaks, sets context, or logs a result.
+
+    `turn` is the 1-based turn index within the session — used by the runner to
+    sort turns deterministically and by the grapher to label nodes.
+    """
 
     id: str
-    created_at: str
+    turn: int
     actor: str
     kind: str
     text: str

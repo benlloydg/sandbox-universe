@@ -25,7 +25,7 @@ class TestImports(unittest.TestCase):
 
         # Build a minimal universe to verify the dataclasses are usable.
         doc = SourceDoc(id="d", kind="draft", created_at="2026-01-01T00:00:00Z", title="t", text="x")
-        turn = TraceTurn(id="t", created_at="2026-01-01T00:00:00Z", actor="a", kind="chat", text="hi")
+        turn = TraceTurn(id="t", turn=1, actor="a", kind="chat", text="hi")
         sess = TraceSession(id="s", thread="th", started_at="2026-01-01T00:00:00Z", turns=(turn,))
         u = SandboxUniverse(
             name="t_l3",
