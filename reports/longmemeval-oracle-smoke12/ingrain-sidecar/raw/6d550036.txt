@@ -1,0 +1,33 @@
+<hermes_default_memory_active>
+events=45; prompt_chars=12004; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_cli_skill_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- to choose visualizations that effectively communicate your team's analysis and recommendations, and that are easy to understand for your audience. Good luck with your case competition presentation!. [source: evt_ec0d0da6fdcf79ae6a9caa28; source_id=lme_6d550036_s0_t7; thread=answer_ec904b3c_4; confidence: 90%; reason: correction phrase]
+- to choose metrics that are relevant to your case study and recommendations, and that align with your team's goals and objectives. It's also important to ensure that your metrics are measurable, actionable, and reliable. [source: evt_8d043be7c67b0af7292c736d; source_id=lme_6d550036_s0_t9; thread=answer_ec904b3c_4; confidence: 90%; reason: correction phrase]
+- feature engineering is a skill that takes time and practice to develop. Keep experimenting, learning, and refining your skills, and you'll become a master feature engineer!. [source: evt_b6127e97de7e555bea414b41; source_id=lme_6d550036_s1_t1; thread=answer_ec904b3c_2; confidence: 90%; reason: correction phrase]
+- to experiment with different techniques and evaluate their impact on your model's performance. It's essential to find the right balance between feature engineering and model complexity to achieve the best results. [source: evt_f8d5a284e41a83516f9d81ae; source_id=lme_6d550036_s1_t3; thread=answer_ec904b3c_2; confidence: 90%; reason: correction phrase]
+- to keep your visualizations simple, clear, and easy to understand. Avoid 3D charts, complex colors, or overly cluttered plots. [source: evt_7c3dd5fa1830d25debfb3f47; source_id=lme_6d550036_s1_t5; thread=answer_ec904b3c_2; confidence: 90%; reason: correction phrase]
+- presenting your work is an opportunity to share your knowledge and insights with others, and it's okay to be nervous. Just take a deep breath, relax, and remember that you've put in the hard work to get to this point. [source: evt_c6d7ce5df918905e89a0fa25; source_id=lme_6d550036_s1_t11; thread=answer_ec904b3c_2; confidence: 90%; reason: correction phrase]
+- to explore your data, visualize it, and understand the relationships between features before applying any transformations. This will help you make informed decisions about data preparation and clustering. [source: evt_45368dd7c5cdd95fcd167a27; source_id=lme_6d550036_s2_t5; thread=answer_ec904b3c_1; confidence: 90%; reason: correction phrase]
+- to choose visualizations that make sense for your data and research questions. By exploring your data through these visualizations, you'll be better equipped to identify patterns, structures, and relationships that can inform your clustering analysis. [source: evt_7abece64169ceb0683920008; source_id=lme_6d550036_s2_t7; thread=answer_ec904b3c_1; confidence: 90%; reason: correction phrase]
+- the key to effective visualization is to experiment with different techniques and find what works best for your data and audience. Don't be afraid to try out new things and iterate on your visualizations until you get the insights you need. [source: evt_5b9f2ba24106e1a0b80f9d13; source_id=lme_6d550036_s2_t11; thread=answer_ec904b3c_1; confidence: 90%; reason: correction phrase]
+- Do not compromise your values or beliefs to fit a brand or product. [source: evt_ab2c92e44308eecc802fd617; source_id=lme_6d550036_s3_t5; thread=answer_ec904b3c_3; confidence: 90%; reason: correction phrase]
+
+Sources:
+- evt_45368dd7c5cdd95fcd167a27
+- evt_5b9f2ba24106e1a0b80f9d13
+- evt_7abece64169ceb0683920008
+- evt_7c3dd5fa1830d25debfb3f47
+- evt_8d043be7c67b0af7292c736d
+- evt_ab2c92e44308eecc802fd617
+- evt_b6127e97de7e555bea414b41
+- evt_c6d7ce5df918905e89a0fa25
+- evt_ec0d0da6fdcf79ae6a9caa28
+- evt_f8d5a284e41a83516f9d81ae
+
+</aeonik_ingrain_context>
+</ingrain_cli_skill_sidecar>

@@ -39,6 +39,17 @@ def main(argv: list[str] | None = None) -> int:
         help="Restrict to LongMemEval question types (default: all)",
     )
     parser.add_argument("--limit", type=int, default=None, help="Score only the first N questions (default: all)")
+    parser.add_argument(
+        "--answerer",
+        default="claude-code",
+        choices=["claude-code", "passthrough"],
+        help="How to turn lane context into an answer (default: claude-code, no API key)",
+    )
+    parser.add_argument(
+        "--answerer-model",
+        default="sonnet",
+        help="Model for the claude-code answerer (default: sonnet)",
+    )
     parser.add_argument("--output", type=Path, required=True, help="Output directory for raw/, summary.json, results.jsonl")
 
     args = parser.parse_args(argv)
@@ -74,6 +85,8 @@ def main(argv: list[str] | None = None) -> int:
         questions=questions,
         output_dir=args.output,
         mode=args.mode,
+        answerer=args.answerer,
+        answerer_model=args.answerer_model,
     )
     print(json.dumps(run.summary, indent=2, sort_keys=True))
     return 0

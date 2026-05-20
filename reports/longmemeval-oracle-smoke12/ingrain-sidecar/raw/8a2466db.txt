@@ -1,0 +1,25 @@
+<hermes_default_memory_active>
+events=19; prompt_chars=12059; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_cli_skill_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- mastering Premiere Pro's advanced settings takes time and practice. Start with the topics that interest you the most, and gradually build your skills to become a proficient video editor. [source: evt_6ea1643c803a7b7356bdd4ec; source_id=lme_8a2466db_s0_t1; thread=answer_edb03329; confidence: 90%; reason: correction phrase]
+- Do not be afraid to experiment and try new things. [source: evt_ee87569dda111e142c1515a7; source_id=lme_8a2466db_s0_t7; thread=answer_edb03329; confidence: 90%; reason: correction phrase]
+- to work in context, adjusting the curve in conjunction with the Creative panel and other color grading tools. [source: evt_d57f8bbf90f817b542104c2f; source_id=lme_8a2466db_s0_t11; thread=answer_edb03329; confidence: 90%; reason: correction phrase]
+- Always start with a neutral grade and then make adjustments from there?. [source: evt_070a2179ad3f02e68674ea22; source_id=lme_8a2466db_s0_t16; thread=answer_edb03329; confidence: 90%; reason: correction phrase]
+
+Lessons:
+- making drastic changes, as they can be distracting and take away from the overall look of your video. [source: evt_c1d9c1d03e0cef0ec928f9e6; source_id=lme_8a2466db_s0_t17; thread=answer_edb03329; confidence: 72%; reason: risk or failure phrase]
+
+Sources:
+- evt_070a2179ad3f02e68674ea22
+- evt_6ea1643c803a7b7356bdd4ec
+- evt_c1d9c1d03e0cef0ec928f9e6
+- evt_d57f8bbf90f817b542104c2f
+- evt_ee87569dda111e142c1515a7
+
+</aeonik_ingrain_context>
+</ingrain_cli_skill_sidecar>

@@ -1,0 +1,23 @@
+<hermes_default_memory_active>
+events=13; prompt_chars=11436; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_cli_skill_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- the key to successful meal prep is to find a system that works for you and your lifestyle. Experiment with different containers and tools until you find what you like best. [source: evt_ae6af4ccb8565f0f5646485e; source_id=lme_e47becba_s0_t11; thread=answer_280352e9; confidence: 90%; reason: correction phrase]
+- small changes can add up over time. Start with a few changes and see how they work for you, then gradually implement more changes to optimize your savings. [source: evt_cc7dd433a6ce34c1b250034c; source_id=lme_e47becba_s0_t9; thread=answer_280352e9; confidence: 90%; reason: correction phrase]
+- that routines can be adjusted as needed. Don't be too hard on yourself if you miss a task or need to make changes to your routine. [source: evt_e5f1de1e745287ef0060721f; source_id=lme_e47becba_s0_t3; thread=answer_280352e9; confidence: 90%; reason: correction phrase]
+- to always follow your company's specific guidelines and policies, and don't hesitate to ask for help if you need it. Good luck!. [source: evt_9de17a8be76e7c8650a5fc95; source_id=lme_e47becba_s0_t5; thread=answer_280352e9; confidence: 90%; reason: correction phrase]
+- to always read reviews, check the app's security features, and understand how it handles your data before committing to one. [source: evt_782ad17db10f7c288dc9daa0; source_id=lme_e47becba_s0_t7; thread=answer_280352e9; confidence: 90%; reason: correction phrase]
+
+Sources:
+- evt_782ad17db10f7c288dc9daa0
+- evt_9de17a8be76e7c8650a5fc95
+- evt_ae6af4ccb8565f0f5646485e
+- evt_cc7dd433a6ce34c1b250034c
+- evt_e5f1de1e745287ef0060721f
+
+</aeonik_ingrain_context>
+</ingrain_cli_skill_sidecar>

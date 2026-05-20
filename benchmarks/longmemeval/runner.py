@@ -18,6 +18,7 @@ from typing import Iterable
 from sandbox_universe.lanes import LaneAdapter
 from sandbox_universe.types import SandboxUniverse, SourceDoc, TraceSession, TraceTurn
 
+from benchmarks.longmemeval.answerer import get_answerer
 from benchmarks.longmemeval.loader import LongMemEvalQuestion
 from benchmarks.longmemeval.scorer import LlmJudge, LongMemEvalResult, score_question
 
@@ -42,9 +43,22 @@ def question_to_universe(question: LongMemEvalQuestion) -> SandboxUniverse:
     authoritative one for this benchmark.
     """
     haystack = question.haystack or []
+    haystack_dates = question.raw.get("haystack_dates") or []
+    haystack_session_ids = question.raw.get("haystack_session_ids") or []
     sessions = []
     for s_idx, session in enumerate(haystack):
-        turns_in = session.get("turns") or session.get("messages") or []
+        # Two shapes in the wild:
+        #   1. Published LongMemEval: session is a LIST of {role, content, has_answer} dicts
+        #   2. Test fixtures / older schema: session is a DICT with a 'turns' or 'messages' key
+        if isinstance(session, list):
+            turns_in = session
+            session_id_raw = haystack_session_ids[s_idx] if s_idx < len(haystack_session_ids) else f"session_{s_idx}"
+            started_at = haystack_dates[s_idx] if s_idx < len(haystack_dates) else "1970-01-01T00:00:00Z"
+        else:
+            turns_in = session.get("turns") or session.get("messages") or []
+            session_id_raw = session.get("session_id") or f"session_{s_idx}"
+            started_at = session.get("started_at") or "1970-01-01T00:00:00Z"
+
         turns = tuple(
             TraceTurn(
                 id=f"lme_{question.question_id}_s{s_idx}_t{t_idx}",
@@ -59,8 +73,8 @@ def question_to_universe(question: LongMemEvalQuestion) -> SandboxUniverse:
             sessions.append(
                 TraceSession(
                     id=f"lme_{question.question_id}_s{s_idx}",
-                    thread=str(session.get("session_id") or f"session_{s_idx}"),
-                    started_at=str(session.get("started_at") or "1970-01-01T00:00:00Z"),
+                    thread=str(session_id_raw),
+                    started_at=str(started_at),
                     turns=turns,
                 )
             )
@@ -97,15 +111,30 @@ def run_lane_against_longmemeval(
     *,
     mode: str = "exact",
     judge: LlmJudge | None = None,
+    answerer: str = "passthrough",
+    answerer_model: str = "sonnet",
 ) -> LongMemEvalRun:
     """Run a lane against a stream of LongMemEval questions.
 
-    Writes per-question raw outputs and a summary JSON to `output_dir`.
-    Streams through `questions` so the full dataset isn't loaded at once.
+    Pipeline per question:
+        lane.run(universe) -> compiled context
+        answerer(context, question) -> answer string
+        score(answer, gold_answer) -> per-question score
+
+    Writes per-question raw outputs (lane context + generated answer) and a
+    summary JSON to `output_dir`. Streams through `questions` so the full
+    dataset isn't loaded at once.
+
+    answerer: 'claude-code' (uses local Claude Code CLI, no API key),
+              'passthrough' (returns lane output as answer; mostly diagnostic).
     """
     output_dir = Path(output_dir).resolve()
     raw_dir = output_dir / "raw"
+    answers_dir = output_dir / "answers"
     raw_dir.mkdir(parents=True, exist_ok=True)
+    answers_dir.mkdir(parents=True, exist_ok=True)
+
+    answer_fn = get_answerer(answerer)
 
     # Probe once.
     probe = lane.probe()
@@ -117,13 +146,22 @@ def run_lane_against_longmemeval(
         workdir = raw_dir / q.question_id
         workdir.mkdir(parents=True, exist_ok=True)
         lane_result = lane.run(universe, workdir)
+        context = lane_result.raw_output or ""
         raw_path = raw_dir / f"{q.question_id}.txt"
-        raw_path.write_text(lane_result.raw_output or "", encoding="utf-8")
+        raw_path.write_text(context, encoding="utf-8")
+
+        # Generate an answer from the compiled context.
+        if answerer == "claude-code":
+            prediction = answer_fn(context=context, question=q.question, model=answerer_model)
+        else:
+            prediction = answer_fn(context=context, question=q.question)
+
+        (answers_dir / f"{q.question_id}.txt").write_text(prediction, encoding="utf-8")
 
         score, reason = score_question(
             question=q.question,
             expected=q.answer,
-            prediction=lane_result.raw_output or "",
+            prediction=prediction,
             mode=mode,
             judge=judge,
         )
@@ -133,7 +171,7 @@ def run_lane_against_longmemeval(
                 question_type=q.question_type,
                 score=score,
                 reason=reason,
-                raw_prediction=lane_result.raw_output or "",
+                raw_prediction=prediction,
                 expected=q.answer,
             )
         )
@@ -142,6 +180,8 @@ def run_lane_against_longmemeval(
     summary = {
         "lane": lane.name,
         "mode": mode,
+        "answerer": answerer,
+        "answerer_model": answerer_model if answerer == "claude-code" else None,
         "probe": probe,
         "n": len(results),
         "mean_score": sum(r.score for r in results) / len(results) if results else 0.0,

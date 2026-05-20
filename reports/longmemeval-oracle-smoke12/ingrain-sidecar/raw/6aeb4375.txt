@@ -1,0 +1,33 @@
+<hermes_default_memory_active>
+events=25; prompt_chars=11879; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_cli_skill_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- Do not have personal experiences, taste buds, or a physical presence in a city. I exist solely to provide information and assist with inquiries. [source: evt_475d83b2f25b814bf8aab76f; source_id=lme_6aeb4375_s0_t9; thread=answer_3f9693b7_1; confidence: 90%; reason: correction phrase]
+- Always a crowd-pleaser! Here are some popular Korean BBQ dishes that are easy to make in large quantities and perfect for a dinner party:. [source: evt_09f2ddf7af0340806a8c5d15; source_id=lme_6aeb4375_s0_t1; thread=answer_3f9693b7_1; confidence: 90%; reason: correction phrase]
+- Do not be afraid to adjust the spice level to your taste. Korean noodles can range from mild to extremely spicy!. [source: evt_cc963d1cddbf2318da16e84f; source_id=lme_6aeb4375_s0_t7; thread=answer_3f9693b7_1; confidence: 90%; reason: correction phrase]
+- Do not be afraid to try new things! What's next on your Korean food adventure?. [source: evt_cd1ccb04c804c6529ff9b140; source_id=lme_6aeb4375_s0_t11; thread=answer_3f9693b7_1; confidence: 90%; reason: correction phrase]
+- Always a crowd-pleaser! I'd be happy to help you with some side dish recommendations that would complement it perfectly. Here are some traditional Korean side dishes that pair well with BBQ beef:. [source: evt_9e2484b22df927eb1023f9f8; source_id=lme_6aeb4375_s1_t1; thread=answer_3f9693b7_2; confidence: 90%; reason: correction phrase]
+- Do not have personal experiences or real-time information about specific locations. I exist solely to provide general knowledge and assist with tasks through text-based conversations. However, I can suggest that you check out online review sites such as Yelp or Google Reviews to see what others have to say about the restaurant. You can also ask your friends, family, or colleagues for recommendations to get a sense of the restaurant's quality and authenticity. [source: evt_12be90c35793ae1179a63116; source_id=lme_6aeb4375_s1_t11; thread=answer_3f9693b7_2; confidence: 90%; reason: correction phrase]
+- Do not worry, I've got some tips to help you get it just right:. [source: evt_518142da24233db4348e8c69; source_id=lme_6aeb4375_s0_t5; thread=answer_3f9693b7_1; confidence: 90%; reason: correction phrase]
+- Always looking for new recommendations. [source: evt_3d24d25fb1cd80b16fb747ec; source_id=lme_6aeb4375_s1_t2; thread=answer_3f9693b7_2; confidence: 90%; reason: correction phrase]
+- to always check menus, prices, and hours of operation before visiting a new restaurant to ensure it fits your preferences and schedule. [source: evt_fe5d723c7458d8edacaa9d5e; source_id=lme_6aeb4375_s1_t3; thread=answer_3f9693b7_2; confidence: 90%; reason: correction phrase]
+- the key to cooking great basmati rice is to use the right ratio of water to rice, and to soak the rice before cooking. This will help the rice cook evenly and prevent it from becoming mushy. [source: evt_bb723dc6a6e094675442426c; source_id=lme_6aeb4375_s1_t7; thread=answer_3f9693b7_2; confidence: 90%; reason: correction phrase]
+
+Sources:
+- evt_09f2ddf7af0340806a8c5d15
+- evt_12be90c35793ae1179a63116
+- evt_3d24d25fb1cd80b16fb747ec
+- evt_475d83b2f25b814bf8aab76f
+- evt_518142da24233db4348e8c69
+- evt_9e2484b22df927eb1023f9f8
+- evt_bb723dc6a6e094675442426c
+- evt_cc963d1cddbf2318da16e84f
+- evt_cd1ccb04c804c6529ff9b140
+- evt_fe5d723c7458d8edacaa9d5e
+
+</aeonik_ingrain_context>
+</ingrain_cli_skill_sidecar>

@@ -53,8 +53,12 @@ def score_exact(*, question: str, expected: str, prediction: str) -> tuple[float
     Substring overlap is a weak signal — meant as a reproducible floor, not a
     judgment of correctness. Use `llm` mode for the published methodology.
     """
-    pred_lower = (prediction or "").lower()
-    expected_lower = (expected or "").lower()
+    # LongMemEval answers are mostly strings but occasionally ints (e.g.
+    # "30 days" stored as 30). Coerce both sides defensively.
+    prediction = str(prediction) if prediction is not None else ""
+    expected = str(expected) if expected is not None else ""
+    pred_lower = prediction.lower()
+    expected_lower = expected.lower()
     if expected_lower and expected_lower in pred_lower:
         return 1.0, "exact substring match"
 

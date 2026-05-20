@@ -1,0 +1,39 @@
+<hermes_default_memory_active>
+events=37; prompt_chars=12140; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_cli_skill_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- **: A service that removes imperfections and scratches, paint correction can leave your car's paint job looking like new. [source: evt_f6d4aec2d48ae2a918162bcd; source_id=lme_gpt4_2655b836_s2_t11; thread=answer_4be1b6b4_1; confidence: 90%; reason: correction phrase]
+- to always do your research and choose a reputable detailer to ensure your car receives the best care possible. Good luck in your search!. [source: evt_ba02eb05e13552eedc88eb8e; source_id=lme_gpt4_2655b836_s0_t1; thread=answer_4be1b6b4_2; confidence: 90%; reason: correction phrase]
+- even small changes to your driving habits and car maintenance can add up to make a big difference in your gas mileage. Keep track of your progress and see what works best for you!. [source: evt_7d9860a3fdb472a567dd38f0; source_id=lme_gpt4_2655b836_s1_t7; thread=answer_4be1b6b4_3; confidence: 90%; reason: correction phrase]
+- to always review your policy and coverage options regularly to ensure you're getting the best rates and coverage for your needs. And don't hesitate to ask your insurance agent or company about any discounts you may be eligible for, such as multi-car discounts, good student discounts, or professional association discounts. [source: evt_8c54cf36410fbbfba37ea5d6; source_id=lme_gpt4_2655b836_s1_t9; thread=answer_4be1b6b4_3; confidence: 90%; reason: correction phrase]
+- Do not forget to ask about any interior detailing services they offer, such as upholstery cleaning, carpet shampooing, or glass treatment. A good detailer can help you keep your car's interior looking its best. [source: evt_0a619c858f3ecb9b5015e4b0; source_id=lme_gpt4_2655b836_s1_t11; thread=answer_4be1b6b4_3; confidence: 90%; reason: correction phrase]
+- to also consider your car's specific needs, such as any special paint finishes or requirements. [source: evt_f01e5cde780e1dbcc88448ab; source_id=lme_gpt4_2655b836_s0_t3; thread=answer_4be1b6b4_2; confidence: 90%; reason: correction phrase]
+- it's always a good idea to consult your car's owner's manual for recommended maintenance schedules, fuel efficiency tips, and other important information specific to your vehicle. [source: evt_470c37d076f247c49a8be253; source_id=lme_gpt4_2655b836_s0_t5; thread=answer_4be1b6b4_2; confidence: 90%; reason: correction phrase]
+- to always review the terms and conditions of each rewards program to ensure you understand how points are earned, redeemed, and expire. Happy rewards earning!. [source: evt_f1b497907881f9d6f456289b; source_id=lme_gpt4_2655b836_s0_t7; thread=answer_4be1b6b4_2; confidence: 90%; reason: correction phrase]
+- Do not hesitate to reach out to them or the manufacturer for assistance. [source: evt_65ba56b95151855526a5bc94; source_id=lme_gpt4_2655b836_s1_t3; thread=answer_4be1b6b4_3; confidence: 90%; reason: correction phrase]
+- to always read the instructions and follow the manufacturer's recommendations for application and removal. [source: evt_ee84e3a72ac2650c8a27de04; source_id=lme_gpt4_2655b836_s1_t5; thread=answer_4be1b6b4_3; confidence: 90%; reason: correction phrase]
+- Always wanted to visit and I think the scenic route would be amazing. I'm open to any suggestions for accommodations and dining options, but I'd prefer budget-friendly choices. I'm also interested in using the lane departure warning and blind spot detection features of my GPS system to ensure a safe drive. [source: evt_78030d823a4952f9e03d70ce; source_id=lme_gpt4_2655b836_s2_t2; thread=answer_4be1b6b4_1; confidence: 90%; reason: correction phrase]
+
+Current decisions:
+- depends on your priorities. If you value the rewards and convenience of Shell's program, it might be worth sticking with them. However, if you're looking to save money on gas prices, exploring other options could be a better choice. [source: evt_cd6a7b15e93ac3b3b644fb07; source_id=lme_gpt4_2655b836_s2_t7; thread=answer_4be1b6b4_1; confidence: 88%; reason: decision phrase]
+
+Sources:
+- evt_0a619c858f3ecb9b5015e4b0
+- evt_470c37d076f247c49a8be253
+- evt_65ba56b95151855526a5bc94
+- evt_78030d823a4952f9e03d70ce
+- evt_7d9860a3fdb472a567dd38f0
+- evt_8c54cf36410fbbfba37ea5d6
+- evt_ba02eb05e13552eedc88eb8e
+- evt_cd6a7b15e93ac3b3b644fb07
+- evt_ee84e3a72ac2650c8a27de04
+- evt_f01e5cde780e1dbcc88448ab
+- evt_f1b497907881f9d6f456289b
+- evt_f6d4aec2d48ae2a918162bcd
+
+</aeonik_ingrain_context>
+</ingrain_cli_skill_sidecar>

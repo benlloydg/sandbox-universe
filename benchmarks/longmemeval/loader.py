@@ -46,10 +46,11 @@ class LongMemEvalQuestion:
 
 
 def iter_questions(data_path: Path) -> Iterator[LongMemEvalQuestion]:
-    """Stream LongMemEval questions from a JSONL file.
+    """Stream LongMemEval questions from a JSON array or JSONL file.
 
-    Each line is one question record. Streaming avoids loading the full
-    corpus into memory — LongMemEval is large.
+    Auto-detects the format. The published LongMemEval releases
+    (oracle/s/m) ship as a single top-level JSON array. Test fixtures
+    typically use JSONL. Both work.
     """
     p = Path(data_path)
     if not p.exists():
@@ -58,16 +59,24 @@ def iter_questions(data_path: Path) -> Iterator[LongMemEvalQuestion]:
             "Download per benchmarks/longmemeval/README.md and point --data at the file."
         )
     if p.is_dir():
-        # Allow pointing at a directory; concatenate all *.jsonl in deterministic order.
-        files = sorted(p.glob("*.jsonl"))
+        files = sorted(list(p.glob("*.jsonl")) + list(p.glob("longmemeval_*")))
         if not files:
-            raise FileNotFoundError(f"No *.jsonl files in {p}")
+            raise FileNotFoundError(f"No LongMemEval files in {p}")
     else:
         files = [p]
 
     for f in files:
-        with f.open("r", encoding="utf-8") as handle:
-            for line_no, line in enumerate(handle, start=1):
+        text = f.read_text(encoding="utf-8")
+        stripped = text.lstrip()
+        if stripped.startswith("["):
+            try:
+                records = json.loads(text)
+            except json.JSONDecodeError as exc:
+                raise ValueError(f"{f}: invalid JSON array: {exc}") from exc
+            for record in records:
+                yield LongMemEvalQuestion.from_record(record)
+        else:
+            for line_no, line in enumerate(text.splitlines(), start=1):
                 line = line.strip()
                 if not line:
                     continue
