@@ -53,9 +53,35 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "run":
-        # Wire up to runner.run_benchmark in split task #12.
-        print("run: pending split task #12", file=sys.stderr)
-        return 2
+        from sandbox_universe.runner import run_benchmark
+        from sandbox_universe.universes import UNIVERSES
+
+        lanes_dict = registered_lanes()
+        requested = [name.strip() for name in args.lane.split(",") if name.strip()]
+        selected_lanes = []
+        for name in requested:
+            lane = lanes_dict.get(name)
+            if lane is None:
+                print(
+                    f"Lane not found: {name}. Installed: {sorted(lanes_dict) or '<none>'}",
+                    file=sys.stderr,
+                )
+                return 1
+            selected_lanes.append(lane)
+        if args.universes_version != "v0":
+            print(
+                f"Only universes_version=v0 is shipped right now (got {args.universes_version!r})",
+                file=sys.stderr,
+            )
+            return 1
+        results_path = run_benchmark(
+            lanes=selected_lanes,
+            universes=UNIVERSES,
+            output_dir=args.output_dir,
+            universes_version=args.universes_version,
+        )
+        print(f"Wrote {results_path}")
+        return 0
 
     return 2
 
