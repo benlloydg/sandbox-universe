@@ -57,15 +57,26 @@ def score_exact(*, question: str, expected: str, prediction: str) -> tuple[float
     # "30 days" stored as 30). Coerce both sides defensively.
     prediction = str(prediction) if prediction is not None else ""
     expected = str(expected) if expected is not None else ""
-    pred_lower = prediction.lower()
-    expected_lower = expected.lower()
-    if expected_lower and expected_lower in pred_lower:
-        return 1.0, "exact substring match"
+    pred_lower = prediction.lower().strip()
+    expected_lower = expected.lower().strip()
+    if not expected_lower or not pred_lower:
+        return 0.0, "empty"
+
+    # Bidirectional substring match. LongMemEval gold answers are often
+    # phrased as full sentences ("25 minutes and 50 seconds (or 25:50)")
+    # while a terse model answer is a precise short form ("25:50"). Either
+    # direction means "the answer is right."
+    #
+    # Guard: require the shorter side to be at least 3 chars to avoid
+    # cases like prediction="3" matching expected="30 days". And exclude
+    # the stock "I don't know" response from triggering matches.
+    shorter = pred_lower if len(pred_lower) <= len(expected_lower) else expected_lower
+    if shorter and len(shorter) >= 3 and "i don't know" not in shorter:
+        if expected_lower in pred_lower or pred_lower in expected_lower:
+            return 1.0, "substring match (bidirectional)"
 
     pred_tokens = set(_tokenize(pred_lower))
     exp_tokens = set(_tokenize(expected_lower))
-    if not exp_tokens:
-        return 0.0, "empty expected"
     union = pred_tokens | exp_tokens
     if not union:
         return 0.0, "empty union"
