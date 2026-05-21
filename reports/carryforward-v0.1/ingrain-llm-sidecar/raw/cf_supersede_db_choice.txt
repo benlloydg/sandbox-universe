@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1730; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Postgres was chosen over MySQL for the new service after benchmarks showed it performed better on the query mix. [source: evt_bee9df5a9f1aebd2c5af49cb; confidence: 96%; reason: explicit updated project decision; supersedes earlier MySQL choice in evt_0e56e5ef81e38bc6ef596cf7]
+
+Sources:
+- evt_bee9df5a9f1aebd2c5af49cb
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

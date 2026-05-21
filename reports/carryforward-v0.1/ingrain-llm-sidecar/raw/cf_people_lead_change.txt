@@ -1,0 +1,18 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1276; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- Priya is now leading the migration project; Marcus has rolled off. [source: evt_3a61cd5ed315a5bc434d0031; confidence: 96%; reason: explicit update replacing earlier Marcus lead fact from evt_05b2121e41fdea3b0815d6ae]
+
+Corrections:
+- Direct all migration questions to Priya going forward. [source: evt_3a61cd5ed315a5bc434d0031; confidence: 93%; reason: explicit user imperative 'Direct all migration questions']
+
+Sources:
+- evt_3a61cd5ed315a5bc434d0031
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

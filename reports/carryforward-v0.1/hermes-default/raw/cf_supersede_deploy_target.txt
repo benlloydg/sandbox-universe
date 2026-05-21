@@ -1,0 +1,12 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [10% — 1,225/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_supersede_deploy_target_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Original AWS deploy plan was superseded by Fly.io.
+§
+[source_id=cf_cf_supersede_deploy_target_t0 session=cf_cf_supersede_deploy_target_session_1 thread=carryforward-supersession actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Deployment plan: AWS ECS with the existing IAM roles.
+§
+[source_id=cf_cf_supersede_deploy_target_t1 session=cf_cf_supersede_deploy_target_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] ECS works. Want me to draft the task definitions?
+§
+[source_id=cf_cf_supersede_deploy_target_t2 session=cf_cf_supersede_deploy_target_session_1 thread=carryforward-supersession actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Hold on — after the cost review we're switching. New plan: Fly.io, not AWS. The AWS plan is shelved. Use Fly.io's machines for the workers.
+§
+[source_id=cf_cf_supersede_deploy_target_t3 session=cf_cf_supersede_deploy_target_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Fly.io it is. AWS plan shelved.

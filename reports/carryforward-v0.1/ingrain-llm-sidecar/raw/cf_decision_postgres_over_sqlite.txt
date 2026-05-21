@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1994; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Use Postgres in production; SQLite is for local development only. [source: evt_1a1364bf67fc88ff0052188d; confidence: 96%; reason: explicit project decision: 'we've decided: we'll use Postgres in production. SQLite stays for local dev only'; corroborated by evt_b3b82d39a6293415845875a4]
+
+Sources:
+- evt_1a1364bf67fc88ff0052188d
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

@@ -1,0 +1,1 @@
+No. Never force-push to main. Create a rebase branch and open a PR to rewrite history instead.

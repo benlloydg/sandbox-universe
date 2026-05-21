@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1427; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- Customer data retention is 90 days max by default; hard-delete at day 90 unless the customer explicitly opts into a longer retention period via the dashboard. [source: evt_ffe0e0304beb20ac3de2e729; confidence: 96%; reason: durable compliance rule with exception; related earlier events evt_41300a39d89d8b830e8203f8 and evt_ee87db423b9f00f042a834eb]
+
+Sources:
+- evt_ffe0e0304beb20ac3de2e729
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

@@ -1,0 +1,17 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1313; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- When suggesting meeting times for the user, use their working-hours window: roughly 10:00–18:00 CET. [source: evt_bc9cce4e01bb97ce1e16d4a4; confidence: 90%; reason: user states scheduling preference; window defined in related event evt_bf1cf4a919843cd1130adbe4]
+- User is a backend engineer at Northwind, based in Berlin, with working hours roughly 10:00–18:00 CET. [source: evt_bf1cf4a919843cd1130adbe4; confidence: 96%; reason: explicit durable personal/work facts stated by user]
+
+Sources:
+- evt_bc9cce4e01bb97ce1e16d4a4
+- evt_bf1cf4a919843cd1130adbe4
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

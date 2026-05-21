@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1375; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Deployment plan changed to Fly.io, not AWS; the AWS ECS plan is shelved. Use Fly.io Machines for the workers. [source: evt_048bc9e065090c7fca54834d; confidence: 96%; reason: explicit project-level deployment decision superseding earlier AWS ECS plan in evt_fee9ecc5ab9c59acc9e33136]
+
+Sources:
+- evt_048bc9e065090c7fca54834d
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

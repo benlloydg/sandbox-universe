@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1179; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The test suite currently has 47 tests. [source: evt_893039d8c714310eb610b767; confidence: 94%; reason: explicit user update: 'Current total: 47 tests'; related metadata says prior count was 21]
+
+Sources:
+- evt_893039d8c714310eb610b767
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

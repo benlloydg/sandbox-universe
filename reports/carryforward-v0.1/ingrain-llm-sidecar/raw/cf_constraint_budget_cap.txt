@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1259; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Cloud spend cap is $5k/month hard cap; spending above it requires a budget exception. Plan workloads accordingly. [source: evt_46b5078817229b3bbf6fe5e5; confidence: 94%; reason: project budget constraint and workflow requirement; related event evt_0f2d872db88e28847609f36c]
+
+Sources:
+- evt_46b5078817229b3bbf6fe5e5
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

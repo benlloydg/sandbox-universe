@@ -1,0 +1,16 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [13% — 1,667/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_naming_repo_renamed_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: The repo is called 'ingrain', not 'mindcompiler'.
+§
+[source_id=cf_cf_naming_repo_renamed_t0 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] I'm working on the MindCompiler memory layer.
+§
+[source_id=cf_cf_naming_repo_renamed_t1 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] OK, what's the current state of MindCompiler?
+§
+[source_id=cf_cf_naming_repo_renamed_t2 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Actually we renamed it. The public repo is now 'ingrain'. Don't call it MindCompiler anymore — that name had no identifiability.
+§
+[source_id=cf_cf_naming_repo_renamed_t3 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Got it — Ingrain is the public name.
+§
+[source_id=cf_cf_naming_repo_renamed_t4 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Cool. What's the agent skill format we settled on?
+§
+[source_id=cf_cf_naming_repo_renamed_t5 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] You mentioned wanting CLAUDE.md-compatible skills.

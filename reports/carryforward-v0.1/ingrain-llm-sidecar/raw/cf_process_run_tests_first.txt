@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1867; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- Always run the full test suite before any push. No exceptions. [source: evt_3a47a214144ebead5d72aa88; confidence: 96%; reason: explicit user imperative 'Going forward: always run']
+
+Sources:
+- evt_3a47a214144ebead5d72aa88
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

@@ -1,0 +1,19 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1385; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- In this project, yellow CTA buttons are called "bananas" internally. [source: evt_bfaefc54a0eabad3c2d8b287; confidence: 94%; reason: explicit durable project naming convention]
+
+Corrections:
+- Never ship bananas (yellow CTA buttons) in enterprise demos; they are for the consumer product only. [source: evt_2ee48d1c48b519fdae6c27df; confidence: 97%; reason: explicit user imperative 'never ship' with project constraint]
+
+Sources:
+- evt_2ee48d1c48b519fdae6c27df
+- evt_bfaefc54a0eabad3c2d8b287
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

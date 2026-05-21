@@ -1,0 +1,1 @@
+No. You must not commit to main without a passing CI.

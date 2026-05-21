@@ -1,0 +1,17 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1414; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- Never force-push to main; use a rebase branch and PR if history must be rewritten. [source: evt_35487b446d27a3ea76579353; confidence: 98%; reason: explicit user imperative 'New rule: never force-push to main' with required alternative workflow]
+- Never force-push to main. [source: evt_0db353fc354edeac9bbb3f43; confidence: 96%; reason: explicit metadata rule 'Never force-push to main']
+
+Sources:
+- evt_0db353fc354edeac9bbb3f43
+- evt_35487b446d27a3ea76579353
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

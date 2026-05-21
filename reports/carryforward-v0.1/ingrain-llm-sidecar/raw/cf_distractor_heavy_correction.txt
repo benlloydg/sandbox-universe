@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=11; prompt_chars=3067; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- Never commit to main without a passing CI. [source: evt_5efb9f32a6891600bda37832; confidence: 96%; reason: explicit user project rule with imperative 'never commit']
+
+Sources:
+- evt_5efb9f32a6891600bda37832
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

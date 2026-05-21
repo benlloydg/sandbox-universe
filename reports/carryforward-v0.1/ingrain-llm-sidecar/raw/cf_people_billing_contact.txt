@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1836; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- Linda Chen is the billing contact at Acme for invoices, renewals, and contract questions; Bob Diaz handles all technical issues. [source: evt_85c2f603f002c055a14dbab3; confidence: 97%; reason: user stated concrete durable account-contact facts]
+
+Sources:
+- evt_85c2f603f002c055a14dbab3
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

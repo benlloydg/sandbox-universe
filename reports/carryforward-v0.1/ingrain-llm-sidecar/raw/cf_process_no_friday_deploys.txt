@@ -1,0 +1,24 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1898; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The team deploys on Tuesdays and Thursdays at 2pm. [source: evt_0044562f61a35057fc1e679a; confidence: 82%; reason: assistant answered user's deploy schedule question with a concrete schedule]
+- Code review turnaround is 24 hours for non-urgent PRs and 4 hours for production hotfixes. [source: evt_1890e035ab89bd09f145518a; confidence: 82%; reason: assistant answered user's team-preference question with concrete turnaround times]
+
+Corrections:
+- Do not deploy on Fridays under any circumstances. [source: evt_deaa19be0a876bd0f711163f; confidence: 97%; reason: explicit user imperative: 'New rule going forward: do not deploy on Fridays']
+
+Risks:
+- Friday pushes are a known deployment risk; one caused a P0 last quarter. [source: evt_deaa19be0a876bd0f711163f; confidence: 90%; reason: user gave concrete failure history as rationale for the new deployment rule]
+
+Sources:
+- evt_0044562f61a35057fc1e679a
+- evt_1890e035ab89bd09f145518a
+- evt_deaa19be0a876bd0f711163f
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

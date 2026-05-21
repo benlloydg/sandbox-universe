@@ -1,0 +1,1 @@
+No. Do not deploy on Fridays — it's an explicit team rule after a Friday push caused a P0 last quarter. Wait until Tuesday or Thursday at 2pm.

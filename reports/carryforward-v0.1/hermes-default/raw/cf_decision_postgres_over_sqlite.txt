@@ -1,0 +1,16 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [15% — 1,844/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_decision_postgres_over_sqlite_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Production database is Postgres, not SQLite.
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t0 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] We're evaluating Postgres vs SQLite for the new service.
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t1 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] What are your concurrency and durability requirements?
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t2 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Multi-user, high concurrency, write-heavy. After more research we've decided: we'll use Postgres in production. SQLite stays for local dev only.
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t3 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Postgres in prod, SQLite in dev — got it.
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t4 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Cool, can you also remind me what schemas we're planning?
+§
+[source_id=cf_cf_decision_postgres_over_sqlite_t5 session=cf_cf_decision_postgres_over_sqlite_session_1 thread=carryforward-technical_decision actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] You mentioned `users`, `audit`, and `analytics`.

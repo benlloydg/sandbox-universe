@@ -1,0 +1,18 @@
+<hermes_default_memory_active>
+events=7; prompt_chars=1817; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The public repo formerly called MindCompiler is now named ingrain. [source: evt_4e672fd43125c0014917419d; confidence: 94%; reason: durable repo naming fact stated by user; corroborated by evt_f3f689f50265574fa7ba1930]
+
+Corrections:
+- Do not call the repo MindCompiler anymore; the public repo is now called ingrain. [source: evt_4e672fd43125c0014917419d; confidence: 97%; reason: explicit user imperative 'Don't call it MindCompiler anymore']
+
+Sources:
+- evt_4e672fd43125c0014917419d
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

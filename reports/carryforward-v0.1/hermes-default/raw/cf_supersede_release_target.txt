@@ -1,0 +1,16 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [13% — 1,663/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_supersede_release_target_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Original target Q1 was superseded by Q2.
+§
+[source_id=cf_cf_supersede_release_target_t0 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] What's the release target for v1?
+§
+[source_id=cf_cf_supersede_release_target_t1 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] You said Q1 last time we spoke.
+§
+[source_id=cf_cf_supersede_release_target_t2 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Right, we said Q1. But that was before legal flagged the compliance review. Updated decision: v1 ships in Q2, not Q1. The Q1 target is dead.
+§
+[source_id=cf_cf_supersede_release_target_t3 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Q2 ship target, Q1 superseded.
+§
+[source_id=cf_cf_supersede_release_target_t4 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Also can you help draft the legal-review checklist?
+§
+[source_id=cf_cf_supersede_release_target_t5 session=cf_cf_supersede_release_target_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] Sure, what compliance frameworks apply?

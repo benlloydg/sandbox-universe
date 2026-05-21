@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=5; prompt_chars=1415; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Target Python 3.10 as the minimum supported version; match statements and structural pattern matching may be used freely. [source: evt_f458ad053dce272db7f9dc67; confidence: 96%; reason: explicit user decision: 'target Python 3.10 as the minimum']
+
+Sources:
+- evt_f458ad053dce272db7f9dc67
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

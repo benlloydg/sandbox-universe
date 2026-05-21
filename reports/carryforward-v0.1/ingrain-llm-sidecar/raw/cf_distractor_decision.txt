@@ -1,0 +1,15 @@
+<hermes_default_memory_active>
+events=9; prompt_chars=2318; scored_default_lane=hermes-default
+</hermes_default_memory_active>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Use structlog everywhere for logging, with JSON output, ISO timestamps, and correlation IDs. [source: evt_9c76b3808dcbaaf140ad6ae8; confidence: 96%; reason: explicit project decision: 'Decision time: we're going with structlog']
+
+Sources:
+- evt_9c76b3808dcbaaf140ad6ae8
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>
