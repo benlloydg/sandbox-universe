@@ -11,17 +11,19 @@
 
 ## Explain it to me like I'm 10
 
-You built an AI memory system. How do you know it actually works? You can't just say "trust me." You need to score it on real tests.
+You built an AI memory system. How do you know it actually works?
 
-The problem: most memory benchmarks test whether the AI can find a fact in a giant conversation. That's *retrieval*. But real AI agents get confused by conflicting facts, stale plans, and corrections they forgot to obey. That's *judgment* — and nobody really tests for it.
+You can't just say "trust me." You need to score it. But **most memory benchmarks ask "can the AI find a fact in a giant conversation"** — that's just searching. Real AI agents get confused by something harder: when two facts disagree, when a plan was cancelled, when a correction should override an older opinion. That's *judgment*, and almost nothing tests for it.
 
-So this repo ships three tests:
+So this repo ships **three different scoreboards** for your memory system, plus a lane system that lets anyone plug in their memory and run them:
 
-1. **Sandbox Universe v0** — we wrote 10 short, messy conversations on purpose: someone changes their mind, an old plan gets cancelled, two sources disagree. A good memory system should know which one is "current." (Same author as the memory system being tested — fully disclosed.)
-2. **LongMemEval adapter** — runs your memory system against [LongMemEval](https://github.com/xiaowu0162/LongMemEval), an external benchmark someone else wrote. This is the credible number.
-3. **CarryForward v0.1** — 20 made-up scenarios about "Monday correction, Friday agent obeys it." Tests what real business work needs.
+| Scoreboard | Who wrote it | What it tests |
+|---|---|---|
+| **Sandbox Universe v0** | This repo | 10 short, messy conversations on purpose. Conflicts, stale plans, supersessions. *Same author as the memory system we're testing — fully disclosed.* |
+| **LongMemEval** (adapter) | [Wu et al. 2024](https://github.com/xiaowu0162/LongMemEval) | External benchmark we did NOT write. This is the credible number. |
+| **CarryForward v0.1** | This repo | 20 "Monday correction → Friday agent obeys it" scenarios. Real business workflow. |
 
-Every memory system plugs in via a tiny Python `LaneAdapter` and gets scored the same way. No LLM judge — the scorer is deterministic substring matching so anyone can re-run and get the same number.
+Every memory system plugs in via a tiny Python `LaneAdapter` protocol. No LLM judge — the scorer is deterministic substring matching, so anyone can re-run and get the same number. **The point of having three scoreboards is that no single benchmark is enough.**
 
 ## Headline: cross-validated wins for ingrain-llm-sidecar
 
