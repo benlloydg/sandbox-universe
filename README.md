@@ -56,6 +56,20 @@ Quick summary:
 
 **Conflict-of-interest disclosure:** Ingrain is authored by the same person who designed Sandbox Universe. Fixtures were finalized before Ingrain was tuned against them, but readers should weight the Ingrain scores accordingly. Independent submissions are explicitly invited (see `CONTRIBUTING.md`).
 
+## Cross-validation: LongMemEval Oracle (external)
+
+Because Sandbox Universe v0 is same-author, the most credible single result lives in `reports/longmemeval-oracle-50-stratified/`. 50 questions from the LongMemEval (Wu et al. 2024) Oracle subset, stratified 8–10 per question type, scored with bidirectional substring + Jaccard:
+
+| Lane | Mean | Wins / Losses / Ties |
+|---|---:|:---|
+| hermes-default (control) | 0.434 | 0 / 12 / 38 |
+| **ingrain-llm-sidecar** (LLM consolidator via `hermes -z`) | **0.588** | **12 / 0 / 38** |
+| **Δ** | **+0.154 / +35.6% relative** | |
+
+Per-type wins: knowledge-update +0.604, multi-session +0.158, single-session-user +0.125. The bigger picture is in [reports/INDEX.md](reports/INDEX.md) and [reports/longmemeval-oracle-50-stratified/report.md](reports/longmemeval-oracle-50-stratified/report.md).
+
+The architecture is `default + Ingrain` in one prompt, so the lane is *strictly* ≥ default by construction — n=50 with 0 losses is the empirical confirmation.
+
 ## Quick start
 
 ```bash
