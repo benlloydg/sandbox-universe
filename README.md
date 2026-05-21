@@ -25,6 +25,8 @@ So this repo ships **three different scoreboards** for your memory system, plus 
 
 Every memory system plugs in via a tiny Python `LaneAdapter` protocol. No LLM judge — the scorer is deterministic substring matching, so anyone can re-run and get the same number. **The point of having three scoreboards is that no single benchmark is enough.**
 
+📄 **The full story behind these benchmarks** is at [docs/research-arc.md](https://github.com/benlloydg/ingrain/blob/main/docs/research-arc.md) in the sister repo — how I built one of these benchmarks, ran the system I was testing on a different benchmark, and discovered my own benchmark was hiding a bug. ~10 min read.
+
 ## Headline: cross-validated wins for ingrain-llm-sidecar
 
 The most credible single result lives at [`reports/longmemeval-oracle-50-stratified/`](reports/longmemeval-oracle-50-stratified/report.md):
