@@ -7,14 +7,14 @@ original run in the Aeonik Ingrain repo (commit prior to the split).
 
 1. **Absolute filesystem paths rewritten to relative.**
 
-   Original paths like `/Users/benlloyd/Desktop/REPO/ingrain/docs/evidence/sandbox-universe-v0/raw/<lane>/<universe>.txt`
+   Original paths like `<repo-root>/docs/evidence/sandbox-universe-v0/raw/<lane>/<universe>.txt`
    were rewritten to `reports/v0/raw/<lane>/<universe>.txt` in
    `results.json`, `graph.json`, `providers.json`, and `results.csv`. This is
    cosmetic — the scorer reads file contents, not paths.
 
 2. **Local home-directory paths redacted.**
 
-   `/Users/benlloyd/.hermes/hermes-agent/...` and similar paths in the
+   `<hermes-root>/...` and similar paths in the
    subprocess command logs under `commands/` were replaced with
    `<redacted-local-path>` to avoid leaking the original author's directory
    structure.

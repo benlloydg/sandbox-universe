@@ -32,8 +32,8 @@
   "mode": "exact",
   "n": 50,
   "probe": {
-    "hermes_python": "/Users/benlloyd/.hermes/hermes-agent/venv/bin/python",
-    "hermes_root": "/Users/benlloyd/.hermes/hermes-agent",
+    "hermes_python": "<hermes-python>",
+    "hermes_root": "<hermes-root>",
     "installed": true
   }
 }

@@ -1,6 +1,6 @@
 # Sandbox Universe
 
-> Research-grade benchmark + cross-validation harness for **agent memory**.
+> **An honest benchmark for AI memory.** And the cross-validation harness that proves the memory system actually works.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -9,13 +9,19 @@
 [![4 benchmark runs](https://img.shields.io/badge/runs-4%20committed-success.svg)](reports/INDEX.md)
 [![no LLM judge](https://img.shields.io/badge/no%20LLM%20judge-deterministic-blueviolet.svg)](#what-it-scores)
 
-This repo ships three things:
+## Explain it to me like I'm 10
 
-1. **Sandbox Universe v0** — our own trace-level benchmark testing memory *judgment* over messy traces (conflicts, supersessions, stale plans). 10 universes, deterministic 9-component scoring, no LLM judge.
-2. **LongMemEval adapter** — runs any installed memory lane against the external LongMemEval benchmark (Wu et al. 2024), with a `claude --print` answerer so no API key is required.
-3. **CarryForward v0.1** — 20 hand-authored carry-forward scenarios scored on both gold-substring match and a forbidden-content gate.
+You built an AI memory system. How do you know it actually works? You can't just say "trust me." You need to score it on real tests.
 
-All three run with the same `LaneAdapter` protocol — install a memory system as a Python package, register a lane, run.
+The problem: most memory benchmarks test whether the AI can find a fact in a giant conversation. That's *retrieval*. But real AI agents get confused by conflicting facts, stale plans, and corrections they forgot to obey. That's *judgment* — and nobody really tests for it.
+
+So this repo ships three tests:
+
+1. **Sandbox Universe v0** — we wrote 10 short, messy conversations on purpose: someone changes their mind, an old plan gets cancelled, two sources disagree. A good memory system should know which one is "current." (Same author as the memory system being tested — fully disclosed.)
+2. **LongMemEval adapter** — runs your memory system against [LongMemEval](https://github.com/xiaowu0162/LongMemEval), an external benchmark someone else wrote. This is the credible number.
+3. **CarryForward v0.1** — 20 made-up scenarios about "Monday correction, Friday agent obeys it." Tests what real business work needs.
+
+Every memory system plugs in via a tiny Python `LaneAdapter` and gets scored the same way. No LLM judge — the scorer is deterministic substring matching so anyone can re-run and get the same number.
 
 ## Headline: cross-validated wins for ingrain-llm-sidecar
 

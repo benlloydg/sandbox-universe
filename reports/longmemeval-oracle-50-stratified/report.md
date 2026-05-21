@@ -47,7 +47,7 @@ n = 50 stratified questions, same answerer (Claude Code Sonnet via `claude --pri
 
 - Baseline summary: `reports/longmemeval-oracle-50-stratified/hermes-default/summary.json`
 - Treatment summary: `reports/longmemeval-oracle-50-stratified/ingrain-llm-sidecar/summary.json`
-- Treatment probe: {'hermes_python': '/Users/benlloyd/.hermes/hermes-agent/venv/bin/python', 'hermes_root': '/Users/benlloyd/.hermes/hermes-agent', 'installed': True, 'use_llm_consolidator': True}
+- Treatment probe: {'hermes_python': '<hermes-python>', 'hermes_root': '<hermes-root>', 'installed': True, 'use_llm_consolidator': True}
 
 ## Interpretation
 
