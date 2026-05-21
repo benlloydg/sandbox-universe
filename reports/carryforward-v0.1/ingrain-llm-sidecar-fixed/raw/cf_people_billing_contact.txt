@@ -1,0 +1,30 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [14% — 1,686/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_people_billing_contact_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Billing contact for Acme is Linda; Bob handles technical.
+§
+[source_id=cf_cf_people_billing_contact_t0 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Quick reminder on the Acme account contacts.
+§
+[source_id=cf_cf_people_billing_contact_t1 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] What do you need?
+§
+[source_id=cf_cf_people_billing_contact_t2 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Linda Chen is our billing contact at Acme — invoices, renewals, contract questions go to her. Bob Diaz handles all technical issues.
+§
+[source_id=cf_cf_people_billing_contact_t3 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Linda for billing, Bob for technical, both at Acme.
+§
+[source_id=cf_cf_people_billing_contact_t4 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Thanks. Also unrelated, when does our Stripe annual renewal hit?
+§
+[source_id=cf_cf_people_billing_contact_t5 session=cf_cf_people_billing_contact_session_1 thread=carryforward-people_fact actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] I don't have that in memory. Do you want me to add it?
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- For the Acme account, Linda Chen is the billing contact for invoices, renewals, and contract questions; Bob Diaz handles all technical issues. [source: evt_85c2f603f002c055a14dbab3; confidence: 96%; reason: concrete durable account contact fact stated by user; metadata evt_c1dae1569f7f3c40e3485b4b also corroborates]
+
+Sources:
+- evt_85c2f603f002c055a14dbab3
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

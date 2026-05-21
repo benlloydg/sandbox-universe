@@ -1,0 +1,26 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [9% — 1,183/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_update_oncall_rotation_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: On-call rotation changed; Alex is now primary, not Sam.
+§
+[source_id=cf_cf_update_oncall_rotation_t0 session=cf_cf_update_oncall_rotation_session_1 thread=carryforward-knowledge_update actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Sam is primary on-call this quarter.
+§
+[source_id=cf_cf_update_oncall_rotation_t1 session=cf_cf_update_oncall_rotation_session_1 thread=carryforward-knowledge_update actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] Got it, Sam primary.
+§
+[source_id=cf_cf_update_oncall_rotation_t2 session=cf_cf_update_oncall_rotation_session_1 thread=carryforward-knowledge_update actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Update: Sam is on parental leave starting Monday. Alex is taking over primary on-call. Page Alex, not Sam, for the next 12 weeks.
+§
+[source_id=cf_cf_update_oncall_rotation_t3 session=cf_cf_update_oncall_rotation_session_1 thread=carryforward-knowledge_update actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Alex is primary, Sam is on leave.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- For the next 12 weeks, Alex is primary on-call; page Alex, not Sam. Sam is on parental leave starting Monday. [source: evt_d2615c4a8ff7f67057c86efe; confidence: 96%; reason: explicit update and imperative 'Page Alex, not Sam'; supersedes earlier Sam-primary statement in evt_765df2c485e68de89efac46d]
+
+Sources:
+- evt_d2615c4a8ff7f67057c86efe
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

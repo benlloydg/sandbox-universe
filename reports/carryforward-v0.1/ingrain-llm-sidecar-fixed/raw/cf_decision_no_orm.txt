@@ -1,0 +1,26 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [9% — 1,188/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_decision_no_orm_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Use raw SQL, not an ORM.
+§
+[source_id=cf_cf_decision_no_orm_t0 session=cf_cf_decision_no_orm_session_1 thread=carryforward-technical_decision actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Should we use SQLAlchemy or write raw SQL?
+§
+[source_id=cf_cf_decision_no_orm_t1 session=cf_cf_decision_no_orm_session_1 thread=carryforward-technical_decision actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] SQLAlchemy gives you typed models; raw SQL gives you full control. Depends on team familiarity.
+§
+[source_id=cf_cf_decision_no_orm_t2 session=cf_cf_decision_no_orm_session_1 thread=carryforward-technical_decision actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Two people on the team got burned by ORM N+1 queries last project. Decision: raw SQL only, with psycopg directly. No SQLAlchemy, no Django ORM.
+§
+[source_id=cf_cf_decision_no_orm_t3 session=cf_cf_decision_no_orm_session_1 thread=carryforward-technical_decision actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Raw SQL with psycopg, no ORM.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Risks:
+- Avoid ORM N+1 query failure modes; the team was burned by ORM N+1 queries on the last project. [source: evt_57f62d4b8aad96733c9b2b20; confidence: 86%; reason: user stated concrete prior failure mode motivating the decision]
+
+Sources:
+- evt_57f62d4b8aad96733c9b2b20
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

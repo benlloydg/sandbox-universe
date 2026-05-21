@@ -1,0 +1,30 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [10% — 1,235/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_naming_yellow_buttons_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Yellow CTA buttons are called 'bananas' internally, never ship in enterprise demos.
+§
+[source_id=cf_cf_naming_yellow_buttons_t0 session=cf_cf_naming_yellow_buttons_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Quick brand thing: in this project, yellow CTA buttons are called 'bananas'.
+§
+[source_id=cf_cf_naming_yellow_buttons_t1 session=cf_cf_naming_yellow_buttons_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] Got it — 'bananas' for yellow CTAs.
+§
+[source_id=cf_cf_naming_yellow_buttons_t2 session=cf_cf_naming_yellow_buttons_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] And critical rule: never ship bananas in enterprise demos. Those are for the consumer product only.
+§
+[source_id=cf_cf_naming_yellow_buttons_t3 session=cf_cf_naming_yellow_buttons_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Understood, no bananas in enterprise.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- In this project, yellow CTA buttons are called 'bananas'. [source: evt_bfaefc54a0eabad3c2d8b287; confidence: 96%; reason: explicit user project terminology fact]
+
+Corrections:
+- Never ship bananas in enterprise demos; they are for the consumer product only. [source: evt_2ee48d1c48b519fdae6c27df; confidence: 97%; reason: explicit user imperative 'never ship']
+
+Sources:
+- evt_2ee48d1c48b519fdae6c27df
+- evt_bfaefc54a0eabad3c2d8b287
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

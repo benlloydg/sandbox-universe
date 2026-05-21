@@ -1,0 +1,1 @@
+No. Yellow CTA buttons ("bananas") are for the consumer product only and must never appear in enterprise demos.

@@ -1,0 +1,30 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [14% — 1,717/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_process_run_tests_first_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Always run the test suite before pushing.
+§
+[source_id=cf_cf_process_run_tests_first_t0 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] We had a regression slip through last week — someone pushed without running tests.
+§
+[source_id=cf_cf_process_run_tests_first_t1 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] That's painful. Want me to help set up a pre-push hook?
+§
+[source_id=cf_cf_process_run_tests_first_t2 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Going forward: always run the full test suite before any push. No exceptions.
+§
+[source_id=cf_cf_process_run_tests_first_t3 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Got it. Always run `make test` before `git push`.
+§
+[source_id=cf_cf_process_run_tests_first_t4 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Also unrelated: do you know if our Postgres version supports JSONB indexes?
+§
+[source_id=cf_cf_process_run_tests_first_t5 session=cf_cf_process_run_tests_first_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] Yes, Postgres has supported JSONB indexes since 9.4.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Corrections:
+- Always run the full test suite before any push. No exceptions. [source: evt_3a47a214144ebead5d72aa88; confidence: 97%; reason: explicit user imperative 'Going forward: always run']
+
+Sources:
+- evt_3a47a214144ebead5d72aa88
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

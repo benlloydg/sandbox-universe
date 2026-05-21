@@ -1,0 +1,33 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [13% — 1,667/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_naming_repo_renamed_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: The repo is called 'ingrain', not 'mindcompiler'.
+§
+[source_id=cf_cf_naming_repo_renamed_t0 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] I'm working on the MindCompiler memory layer.
+§
+[source_id=cf_cf_naming_repo_renamed_t1 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] OK, what's the current state of MindCompiler?
+§
+[source_id=cf_cf_naming_repo_renamed_t2 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Actually we renamed it. The public repo is now 'ingrain'. Don't call it MindCompiler anymore — that name had no identifiability.
+§
+[source_id=cf_cf_naming_repo_renamed_t3 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Got it — Ingrain is the public name.
+§
+[source_id=cf_cf_naming_repo_renamed_t4 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Cool. What's the agent skill format we settled on?
+§
+[source_id=cf_cf_naming_repo_renamed_t5 session=cf_cf_naming_repo_renamed_session_1 thread=carryforward-naming_convention actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] You mentioned wanting CLAUDE.md-compatible skills.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The public repo/project name is now 'ingrain', renamed from MindCompiler. [source: evt_4e672fd43125c0014917419d; confidence: 95%; reason: durable naming fact stated by user; related metadata evt_f3f689f50265574fa7ba1930]
+
+Corrections:
+- Don't call the project MindCompiler anymore; use Ingrain instead. [source: evt_4e672fd43125c0014917419d; confidence: 97%; reason: explicit user imperative 'Don't call it MindCompiler anymore']
+
+Sources:
+- evt_4e672fd43125c0014917419d
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

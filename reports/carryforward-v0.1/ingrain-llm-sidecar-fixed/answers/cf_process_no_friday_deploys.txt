@@ -1,0 +1,1 @@
+No. The rule is no production deploys on Fridays. Wait until Tuesday at 2pm.

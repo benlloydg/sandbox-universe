@@ -1,0 +1,28 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [10% — 1,277/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_constraint_data_retention_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Customer data must be deleted after 90 days unless explicit retention requested.
+§
+[source_id=cf_cf_constraint_data_retention_t0 session=cf_cf_constraint_data_retention_session_1 thread=carryforward-constraint actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Compliance update: customer data retention is now 90 days max.
+§
+[source_id=cf_cf_constraint_data_retention_t1 session=cf_cf_constraint_data_retention_session_1 thread=carryforward-constraint actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] 90 days, got it.
+§
+[source_id=cf_cf_constraint_data_retention_t2 session=cf_cf_constraint_data_retention_session_1 thread=carryforward-constraint actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Exception: if the customer explicitly opts into longer retention via the dashboard, we keep it for the chosen period. Otherwise hard-delete at day 90.
+§
+[source_id=cf_cf_constraint_data_retention_t3 session=cf_cf_constraint_data_retention_session_1 thread=carryforward-constraint actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Default 90-day delete, longer only with explicit opt-in.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- If a customer explicitly opts into longer retention via the dashboard, keep data for the chosen period; otherwise hard-delete at day 90. [source: evt_ffe0e0304beb20ac3de2e729; confidence: 95%; reason: explicit exception and default hard-delete rule]
+- Customer data retention is 90 days max by default. [source: evt_ee87db423b9f00f042a834eb; confidence: 90%; reason: explicit compliance update with durable retention constraint]
+
+Sources:
+- evt_ee87db423b9f00f042a834eb
+- evt_ffe0e0304beb20ac3de2e729
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

@@ -1,0 +1,30 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [9% — 1,110/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_constraint_budget_cap_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Cloud spend cap is $5k/mo.
+§
+[source_id=cf_cf_constraint_budget_cap_t0 session=cf_cf_constraint_budget_cap_session_1 thread=carryforward-constraint actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Finance set a cloud spend cap for this project: $5k/month, hard cap.
+§
+[source_id=cf_cf_constraint_budget_cap_t1 session=cf_cf_constraint_budget_cap_session_1 thread=carryforward-constraint actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] $5k/mo cap, got it.
+§
+[source_id=cf_cf_constraint_budget_cap_t2 session=cf_cf_constraint_budget_cap_session_1 thread=carryforward-constraint actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Above that and we have to file a budget exception. Plan workloads accordingly.
+§
+[source_id=cf_cf_constraint_budget_cap_t3 session=cf_cf_constraint_budget_cap_session_1 thread=carryforward-constraint actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] I'll keep workload estimates under $5k/mo.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- Finance set a hard cloud spend cap of $5k/month for this project. [source: evt_0f2d872db88e28847609f36c; confidence: 96%; reason: explicit durable project budget constraint]
+
+Current decisions:
+- Workloads must be planned to stay within the $5k/month cloud spend cap; exceeding it requires filing a budget exception. [source: evt_46b5078817229b3bbf6fe5e5; confidence: 94%; reason: project-level workflow constraint tied to the budget cap]
+
+Sources:
+- evt_0f2d872db88e28847609f36c
+- evt_46b5078817229b3bbf6fe5e5
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

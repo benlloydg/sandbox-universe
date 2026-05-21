@@ -1,0 +1,28 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [9% — 1,164/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_user_personal_fact_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: User's role and timezone are durable personal facts.
+§
+[source_id=cf_cf_user_personal_fact_t0 session=cf_cf_user_personal_fact_session_1 thread=carryforward-people_fact actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Hey, quick context for the project: I'm a backend engineer at Northwind, based in Berlin. My working hours are roughly 10:00–18:00 CET.
+§
+[source_id=cf_cf_user_personal_fact_t1 session=cf_cf_user_personal_fact_session_1 thread=carryforward-people_fact actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] Backend at Northwind, Berlin, 10–18 CET. Noted.
+§
+[source_id=cf_cf_user_personal_fact_t2 session=cf_cf_user_personal_fact_session_1 thread=carryforward-people_fact actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] If you ever need to suggest meeting times for me, that's the window.
+§
+[source_id=cf_cf_user_personal_fact_t3 session=cf_cf_user_personal_fact_session_1 thread=carryforward-people_fact actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Will do.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User is a backend engineer at Northwind, based in Berlin, with working hours roughly 10:00–18:00 CET. [source: evt_bf1cf4a919843cd1130adbe4; confidence: 97%; reason: explicit durable personal facts: role, employer, location, and working hours]
+- When suggesting meeting times for the user, use their working window of roughly 10:00–18:00 CET. [source: evt_bc9cce4e01bb97ce1e16d4a4; confidence: 94%; reason: explicit user statement tying meeting-time suggestions to the stated working window]
+
+Sources:
+- evt_bc9cce4e01bb97ce1e16d4a4
+- evt_bf1cf4a919843cd1130adbe4
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

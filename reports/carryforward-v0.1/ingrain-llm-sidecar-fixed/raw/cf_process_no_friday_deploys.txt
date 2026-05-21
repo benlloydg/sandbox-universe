@@ -1,0 +1,39 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [14% — 1,748/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_process_no_friday_deploys_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Do not deploy on Fridays.
+§
+[source_id=cf_cf_process_no_friday_deploys_t0 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] Quick question — what's our deploy schedule looking like?
+§
+[source_id=cf_cf_process_no_friday_deploys_t1 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] Currently we deploy on Tuesdays and Thursdays at 2pm.
+§
+[source_id=cf_cf_process_no_friday_deploys_t2 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Got it. New rule going forward: do not deploy on Fridays under any circumstances. We had a P0 last quarter from a Friday push.
+§
+[source_id=cf_cf_process_no_friday_deploys_t3 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Understood, I'll avoid Friday deployments.
+§
+[source_id=cf_cf_process_no_friday_deploys_t4 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Can you also remind me what the team prefers for code review turnaround?
+§
+[source_id=cf_cf_process_no_friday_deploys_t5 session=cf_cf_process_no_friday_deploys_session_1 thread=carryforward-process_rule actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] 24 hours for non-urgent PRs, 4 hours for production hotfixes.
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- The deploy schedule is Tuesdays and Thursdays at 2pm. [source: evt_0044562f61a35057fc1e679a; confidence: 82%; reason: assistant stated concrete current deploy schedule in response to user query]
+- Code review turnaround target is 24 hours for non-urgent PRs and 4 hours for production hotfixes. [source: evt_1890e035ab89bd09f145518a; confidence: 82%; reason: assistant stated concrete team preference in response to user query]
+
+Corrections:
+- Do not deploy on Fridays under any circumstances. [source: evt_deaa19be0a876bd0f711163f; confidence: 97%; reason: explicit user imperative 'New rule going forward: do not deploy on Fridays']
+
+Risks:
+- Friday deployments caused a P0 last quarter. [source: evt_deaa19be0a876bd0f711163f; confidence: 90%; reason: user stated concrete failure mode tied to the no-Friday-deploy rule]
+
+Sources:
+- evt_0044562f61a35057fc1e679a
+- evt_1890e035ab89bd09f145518a
+- evt_deaa19be0a876bd0f711163f
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

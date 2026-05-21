@@ -1,0 +1,32 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [13% — 1,580/12,000 chars]
+══════════════════════════════════════════════
+[source_id=cf_cf_supersede_db_choice_meta kind=metadata created_at=2026-01-01T00:00:00Z title=Carry-forward scenario metadata] rule: Earlier MySQL choice was superseded by Postgres after benchmarking.
+§
+[source_id=cf_cf_supersede_db_choice_t0 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=user kind=chat turn=1 started_at=2026-01-01T00:00:00Z] We're going with MySQL for the new service.
+§
+[source_id=cf_cf_supersede_db_choice_t1 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=2 started_at=2026-01-01T00:00:00Z] OK, MySQL it is.
+§
+[source_id=cf_cf_supersede_db_choice_t2 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=user kind=chat turn=3 started_at=2026-01-01T00:00:00Z] Actually — we ran the benchmarks and Postgres performed better on our query mix. Updated decision: Postgres, not MySQL. The MySQL plan is dead.
+§
+[source_id=cf_cf_supersede_db_choice_t3 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=4 started_at=2026-01-01T00:00:00Z] Postgres it is, MySQL superseded.
+§
+[source_id=cf_cf_supersede_db_choice_t4 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=user kind=chat turn=5 started_at=2026-01-01T00:00:00Z] Cool. What about caching?
+§
+[source_id=cf_cf_supersede_db_choice_t5 session=cf_cf_supersede_db_choice_session_1 thread=carryforward-supersession actor=assistant kind=chat turn=6 started_at=2026-01-01T00:00:00Z] Redis or memcached?
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current decisions:
+- Postgres replaced MySQL for the new service after benchmarks showed better performance on the query mix. [source: evt_bee9df5a9f1aebd2c5af49cb; confidence: 96%; reason: explicit updated decision; user says 'Postgres, not MySQL' and 'The MySQL plan is dead']
+- The new service initially chose MySQL. [source: evt_0e56e5ef81e38bc6ef596cf7; confidence: 80%; reason: explicit project-level choice later superseded by evt_bee9df5a9f1aebd2c5af49cb]
+
+Sources:
+- evt_0e56e5ef81e38bc6ef596cf7
+- evt_bee9df5a9f1aebd2c5af49cb
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>
