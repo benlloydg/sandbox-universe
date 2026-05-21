@@ -1,0 +1,68 @@
+# Reports Index
+
+Every committed benchmark run lives under this directory. One row per run, one canonical artifact set per row (`summary.json`, `results.jsonl`, `raw/`, `answers/`).
+
+Git history preserves all versions of a run dir even when overwritten — to recover an older version, `git log -- reports/<dir>/<lane>/`.
+
+## LongMemEval Oracle (external, Wu et al. 2024)
+
+| Run dir | Lane | n | Mean | Date | Notes |
+|---|---|---:|---:|---|---|
+| `longmemeval-oracle-smoke12/hermes-default` | hermes-default | 12 | 0.361 | 2026-05-20 | Baseline (control). 2 per type stratified. |
+| `longmemeval-oracle-smoke12/ingrain-sidecar` | regex compiler | 12 | 0.000 | 2026-05-20 | The catastrophic failure that drove the LLM-consolidator shift. |
+| `longmemeval-oracle-smoke12/ingrain-llm-sidecar` | LLM v2 broadened prompt | 12 | 0.278 | 2026-05-20 | After regex→LLM shift, before sidecar bug fix. |
+| `longmemeval-oracle-smoke12/ingrain-llm-sidecar-fixed` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | **+18.6 absolute / +52% relative vs hermes-default.** |
+
+## CarryForward v0.1 (custom, hand-authored carry-forward test)
+
+| Run dir | Lane | n | Mean | Forbidden leaks | Notes |
+|---|---|---:|---:|---:|---|
+| `carryforward-v0.1/hermes-default` | hermes-default | 20 | 0.882 | 0/20 | Baseline. |
+| `carryforward-v0.1/ingrain-llm-sidecar` | LLM v2, before sidecar fix | 20 | 0.812 | 0/20 | Lost to default due to sidecar bug (Hermes content not in output). |
+| `carryforward-v0.1/ingrain-llm-sidecar-fixed` | LLM v2 + sidecar fix | 20 | 0.924 | 0/20 | **Strictly ≥ default on all 20 scenarios. +0.88 on cf_process_no_friday_deploys.** |
+
+## Sandbox Universe v0 (our own benchmark, 10 universes)
+
+| Run dir | Lane | Score | Notes |
+|---|---|---:|---|
+| `v0/raw/hermes-default/*` | hermes-default | 623/1000 | Baseline. |
+| `v0/raw/ingrain-sidecar/*` | regex compiler | 673/1000 | The original "Ingrain wins" claim — turned out to be load-bearing on this benchmark only. |
+| `v0/raw/ingrain/*` | regex provider | 673/1000 | Same as sidecar on this benchmark. |
+| `v0/raw/hindsight/*` | Hindsight local | 405/1000 | |
+| `v0/raw/openviking/*` | OpenViking | 245/1000 | |
+
+Analyses:
+- `v0/analysis/sidecar-isolation.md` — 95% bootstrap CI on the sidecar vs default delta; honest negative result at n=10.
+- `v0/analysis/failure-walkthrough-repeated-work.md` — close reading of why hermes-default scored 100/100 on one universe (a scorer bug).
+
+## Headline arc (where Ingrain stands today)
+
+1. **Sandbox Universe v0** (our benchmark, 10 universes): Ingrain +5 vs default. Underpowered at n=10.
+2. **LongMemEval Oracle smoke** (external, n=12): regex Ingrain **catastrophic** (0/12); LLM consolidator + sidecar fix → **+18.6 absolute / +52% relative** over default.
+3. **CarryForward v0.1** (custom, n=20): Ingrain **strictly ≥ default on every scenario**; +0.88 on one; 0 forbidden leaks both sides.
+
+What this index will show next (pending):
+- `longmemeval-oracle-50-stratified/` — 50-Q stratified run, in progress as of this commit.
+- `longmemeval-s-N/` — long-haystack subset (>12k chars), where default memory's truncation should bite. Dataset download in progress.
+
+## How to read a run dir
+
+Every run produces:
+
+- `summary.json` — overall mean, per-type breakdown, probe info
+- `results.jsonl` — one line per question/scenario: question_id, score, prediction, expected, reason
+- `raw/<id>.txt` — the lane's compiled context that fed the answerer
+- `answers/<id>.txt` — the generated answer that was scored
+
+Comparing two runs:
+```bash
+python -m benchmarks.longmemeval.compare reports/<run>/A reports/<run>/B
+```
+
+Generating the markdown report:
+```bash
+python -m benchmarks.longmemeval.make_report \
+    --baseline reports/<run>/hermes-default \
+    --treatment reports/<run>/ingrain-llm-sidecar \
+    --output reports/<run>/report.md
+```
