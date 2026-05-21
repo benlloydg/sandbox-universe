@@ -1,5 +1,13 @@
 # Contributing
 
+## Wanted: external memory-system lanes
+
+The biggest open contribution slot right now is **a `LaneAdapter` for any memory system other than Ingrain**. Sandbox Universe v0 is single-author, and the cross-validation only really proves something when MemGPT, Letta, Mem0, Zep, A-MEM, or any other memory layer also gets scored on the same protocol.
+
+If you maintain or use one of those: submitting a lane is ~30 lines of Python (the `LaneAdapter` Protocol + an entry-point in your `pyproject.toml`). See [reference lanes](src/sandbox_universe/lanes/) for working examples. If the lane scores poorly that's interesting data; if it scores well it's news; either way the benchmark gets better.
+
+## How to contribute
+
 ## Adding a new lane
 
 A "lane" is a memory system competing on Sandbox Universe. Lanes register via Python entry points so they can live in any package — yours, not this repo.
