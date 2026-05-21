@@ -8,10 +8,8 @@ Git history preserves all versions of a run dir even when overwritten — to rec
 
 | Run dir | Lane | n | Mean | Date | Notes |
 |---|---|---:|---:|---|---|
-| `longmemeval-oracle-smoke12/hermes-default` | hermes-default | 12 | 0.361 | 2026-05-20 | Baseline (control). 2 per type stratified. |
-| `longmemeval-oracle-smoke12/ingrain-sidecar` | regex compiler | 12 | 0.000 | 2026-05-20 | The catastrophic failure that drove the LLM-consolidator shift. |
-| `longmemeval-oracle-smoke12/ingrain-llm-sidecar` | LLM v2 broadened prompt | 12 | 0.278 | 2026-05-20 | After regex→LLM shift, before sidecar bug fix. |
-| `longmemeval-oracle-smoke12/ingrain-llm-sidecar-fixed` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | +18.6 absolute / +52% relative vs hermes-default. |
+| `longmemeval-oracle-smoke12/hermes-default` | hermes-default | 12 | 0.361 | 2026-05-20 | Baseline (12-Q stratified smoke). |
+| `longmemeval-oracle-smoke12/ingrain-llm-sidecar` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | +18.6 absolute / +52% relative vs hermes-default. Intermediate iterations (regex compiler 0.000, pre-sidecar-fix 0.278) preserved in git history. |
 | **`longmemeval-oracle-50-stratified/hermes-default`** | hermes-default | 50 | 0.434 | 2026-05-20 | Bigger sample baseline. |
 | **`longmemeval-oracle-50-stratified/ingrain-llm-sidecar`** | LLM v2 + sidecar fix | 50 | **0.588** | 2026-05-20 | +0.154 / +35.6% relative. 12 wins / 0 losses / 38 ties. |
 

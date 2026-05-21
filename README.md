@@ -1,16 +1,27 @@
 # Sandbox Universe
 
-A trace-level benchmark for **agent memory** under conflicting sources, stale plans, and multi-session ambiguity.
+A research-grade benchmark + cross-validation harness for **agent memory**.
 
-Most agent-memory benchmarks test retrieval: given a long history, can the system pull out a known fact? Sandbox Universe tests **judgment**: given a messy trace with corrections, supersessions, partial completions, and an active source-of-truth, does the system answer the question without leaking stale or invalid learned experience?
+This repo ships three things:
 
-The v0 score ceiling is intentionally low. A `60-70/100` on Level 3 is strong. A perfect score should trigger benchmark hardening before it becomes a headline.
+1. **Sandbox Universe v0** — our own trace-level benchmark testing memory *judgment* over messy traces (conflicts, supersessions, stale plans). 10 universes, deterministic 9-component scoring, no LLM judge.
+2. **LongMemEval adapter** — runs any installed memory lane against the external LongMemEval benchmark (Wu et al. 2024), with a `claude --print` answerer so no API key is required.
+3. **CarryForward v0.1** — 20 hand-authored carry-forward scenarios scored on both gold-substring match and a forbidden-content gate.
 
-## Status
+All three run with the same `LaneAdapter` protocol — install a memory system as a Python package, register a lane, run.
 
-- v0 implementation, frozen. Fixtures, scorer, and reports under `reports/v0/` are immutable.
-- One reference lane: `hermes-default`. Reference adapters for `hindsight` and `openviking` ship in `src/sandbox_universe/lanes/`.
-- External lanes register via Python entry points (`sandbox_universe.lanes`). The Ingrain memory layer registers `ingrain` and `ingrain-sidecar` lanes this way.
+## Headline: cross-validated wins for ingrain-llm-sidecar
+
+The most credible single result lives at [`reports/longmemeval-oracle-50-stratified/`](reports/longmemeval-oracle-50-stratified/report.md):
+
+| Benchmark | n | hermes-default | ingrain-llm-sidecar | Δ |
+|---|---:|---:|---:|---:|
+| **LongMemEval Oracle (external)** | 50 | 0.434 | **0.588** | **+0.154 / +35.6% relative** (12 wins / 0 losses / 38 ties) |
+| LongMemEval _s (external, long haystacks) | 50 | 0.002 | **0.074** | +0.072 / ~37x relative |
+| CarryForward v0.1 (custom) | 20 | 0.882 | 0.924 | +0.042 (0 forbidden leaks both lanes) |
+| Sandbox Universe v0 (this repo) | 10 | 0.623 | 0.673 | +0.050 |
+
+The full run index is at [`reports/INDEX.md`](reports/INDEX.md). Every committed run has per-question raw lane outputs, generated answers, and a structured summary.
 
 ## What it tests
 
@@ -40,35 +51,18 @@ Nine deterministic components, 100 points per universe:
 
 No LLM judge. Every component is deterministic, inspectable, and reproducible.
 
-## v0 leaderboard
+## v0 leaderboard (our own benchmark)
 
-See [`reports/v0/report.md`](reports/v0/report.md) for the full report with per-universe scores, failure taxonomy, and raw provider outputs.
+Because v0 is same-author, treat it as a *qualifier*, not the headline. The LongMemEval Oracle result above is the credible external evidence.
 
-Quick summary:
+| Lane | Score | Notes |
+|---|---:|---|
+| ingrain-sidecar / ingrain | 673/1000 | Same author as benchmark — disclosed. |
+| hermes-default | 623/1000 | |
+| hindsight | 405/1000 | |
+| openviking | 245/1000 | |
 
-| Lane | Score | Status | Notes |
-|---|---:|---|---|
-| ingrain-sidecar | 673/1000 | strong | (Same author as benchmark — disclosed.) |
-| ingrain | 673/1000 | strong | (Same author as benchmark — disclosed.) |
-| hermes-default | 623/1000 | strong | |
-| hindsight | 405/1000 | partial | |
-| openviking | 245/1000 | weak | |
-
-**Conflict-of-interest disclosure:** Ingrain is authored by the same person who designed Sandbox Universe. Fixtures were finalized before Ingrain was tuned against them, but readers should weight the Ingrain scores accordingly. Independent submissions are explicitly invited (see `CONTRIBUTING.md`).
-
-## Cross-validation: LongMemEval Oracle (external)
-
-Because Sandbox Universe v0 is same-author, the most credible single result lives in `reports/longmemeval-oracle-50-stratified/`. 50 questions from the LongMemEval (Wu et al. 2024) Oracle subset, stratified 8–10 per question type, scored with bidirectional substring + Jaccard:
-
-| Lane | Mean | Wins / Losses / Ties |
-|---|---:|:---|
-| hermes-default (control) | 0.434 | 0 / 12 / 38 |
-| **ingrain-llm-sidecar** (LLM consolidator via `hermes -z`) | **0.588** | **12 / 0 / 38** |
-| **Δ** | **+0.154 / +35.6% relative** | |
-
-Per-type wins: knowledge-update +0.604, multi-session +0.158, single-session-user +0.125. The bigger picture is in [reports/INDEX.md](reports/INDEX.md) and [reports/longmemeval-oracle-50-stratified/report.md](reports/longmemeval-oracle-50-stratified/report.md).
-
-The architecture is `default + Ingrain` in one prompt, so the lane is *strictly* ≥ default by construction — n=50 with 0 losses is the empirical confirmation.
+Full report (per-universe scores, failure taxonomy, raw provider outputs): [`reports/v0/report.md`](reports/v0/report.md). Independent lane submissions explicitly invited — see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Quick start
 

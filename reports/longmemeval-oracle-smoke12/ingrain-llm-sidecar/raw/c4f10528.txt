@@ -1,6 +1,0 @@
-<hermes_default_memory_active>
-events=15; prompt_chars=9805; scored_default_lane=hermes-default
-</hermes_default_memory_active>
-<ingrain_llm_sidecar>
-No learned experience found. Run `ingrain remember ...` or `ingrain ingest hermes` first.
-</ingrain_llm_sidecar>
