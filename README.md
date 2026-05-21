@@ -1,6 +1,13 @@
 # Sandbox Universe
 
-A research-grade benchmark + cross-validation harness for **agent memory**.
+> Research-grade benchmark + cross-validation harness for **agent memory**.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
+[![tests](https://img.shields.io/badge/tests-61%20passing-brightgreen.svg)](tests/)
+[![4 benchmark runs](https://img.shields.io/badge/runs-4%20committed-success.svg)](reports/INDEX.md)
+[![no LLM judge](https://img.shields.io/badge/no%20LLM%20judge-deterministic-blueviolet.svg)](#what-it-scores)
 
 This repo ships three things:
 
@@ -21,7 +28,36 @@ The most credible single result lives at [`reports/longmemeval-oracle-50-stratif
 | CarryForward v0.1 (custom) | 20 | 0.882 | 0.924 | +0.042 (0 forbidden leaks both lanes) |
 | Sandbox Universe v0 (this repo) | 10 | 0.623 | 0.673 | +0.050 |
 
+```mermaid
+%%{init: {"theme":"dark"}}%%
+xychart-beta
+    title "LongMemEval Oracle (n=50, external) — Ingrain wins 12-0-38"
+    x-axis ["hermes-default", "ingrain-llm-sidecar"]
+    y-axis "Mean score" 0 --> 1
+    bar [0.434, 0.588]
+```
+
 The full run index is at [`reports/INDEX.md`](reports/INDEX.md). Every committed run has per-question raw lane outputs, generated answers, and a structured summary.
+
+## Quick demo
+
+```text
+$ pip install -e ./sandbox-universe -e ./ingrain
+
+$ sandbox-universe list-lanes
+ingrain
+ingrain-llm-sidecar
+ingrain-sidecar
+
+$ sandbox-universe run --lane ingrain-llm-sidecar --universes-version v0
+# ... runs the 10 v0 universes, writes results.json + raw/ + commands/ + report.md
+
+$ python -m benchmarks.longmemeval \
+    --data /path/to/longmemeval_oracle \
+    --lane ingrain-llm-sidecar --answerer claude-code \
+    --output /tmp/lme-run
+# 50-Q stratified takes ~25 minutes for ingrain, no API key needed
+```
 
 ## What it tests
 
