@@ -1,0 +1,128 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [74% — 8,934/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_7161e7e2_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_7161e7e2_s0_t0 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=1 started_at=2023/05/24 (Wed) 16:21] can u create a shift rotation sheet for GM social media agents
+§
+[source_id=lme_7161e7e2_s0_t1 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=2 started_at=2023/05/24 (Wed) 16:21] Sure, I can help you create a shift rotation sheet for GM social media agents. Here's an example template that you can customize according to your team's needs:
+
+Shift Rotation Sheet for GM Social Media Agents
+
+|  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Week 1 | Agent 1 | Agent 2 | Agent 3 | Agent 4 | Agent 5 | Agent 6 | Agent 7 |
+| Week 2 | Agent 8 | Agent 9 | Agent 10 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Week 3 | Agent 5 | Agent 6 | Agent 7 | Agent 8 | Agent 9 | Agent 10 | Agent 1 |
+| Week 4 | Agent 2 | Agent 3 | Agent 4 | Agent 5 | Agent 6 | Agent 7 | Agent 8 |
+
+Note: You can adjust the number of agents and weeks according to your team's size and rotation schedule.
+§
+[source_id=lme_7161e7e2_s0_t2 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=3 started_at=2023/05/24 (Wed) 16:21] 7 agents
+§
+[source_id=lme_7161e7e2_s0_t3 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=4 started_at=2023/05/24 (Wed) 16:21] Sure! Here's a shift rotation sheet for GM social media agents with 7 agents:
+
+Shift Rotation Sheet for GM Social Media Agents
+
+|  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Week 1 | Agent 1 | Agent 2 | Agent 3 | Agent 4 | Agent 5 | Agent 6 | Agent 7 |
+| Week 2 | Agent 6 | Agent 7 | Agent 1 | Agent 2 | Agent 3 | Agent 4 | Agent 5 |
+| Week 3 | Agent 4 | Agent 5 | Agent 6 | Agent 7 | Agent 1 | Agent 2 | Agent 3 |
+| Week 4 | Agent 2 | Agent 3 | Agent 4 | Agent 5 | Agent 6 | Agent 7 | Agent 1 |
+
+Note: This rotation is for a 4-week period, with each agent working one day off per week. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.
+§
+[source_id=lme_7161e7e2_s0_t4 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=5 started_at=2023/05/24 (Wed) 16:21] 4 shifts as follows: "8 am till 4 pm - 12 pm till 8 pm - 4 pm till 12 am - 12 am till 8 am "
+§
+[source_id=lme_7161e7e2_s0_t5 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=6 started_at=2023/05/24 (Wed) 16:21] Got it! Here's an updated version of the shift rotation sheet for GM social media agents with 7 agents and 4 shifts as follows: "8 am till 4 pm - 12 pm till 8 pm - 4 pm till 12 am - 12 am till 8 am":
+
+Shift Rotation Sheet for GM Social Media Agents
+
+|  | 8 am - 4 pm | 12 pm - 8 pm | 4 pm - 12 am | 12 am - 8 am |
+| --- | --- | --- | --- | --- |
+| Week 1 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Week 2 | Agent 5 | Agent 6 | Agent 7 | Agent 1 |
+| Week 3 | Agent 2 | Agent 3 | Agent 4 | Agent 5 |
+| Week 4 | Agent 6 | Agent 7 | Agent 1 | Agent 2 |
+
+Note: This rotation is for a 4-week period, with each agent working one shift per day and one day off per week. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.
+§
+[source_id=lme_7161e7e2_s0_t6 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=7 started_at=2023/05/24 (Wed) 16:21] 2 days off for every agents
+§
+[source_id=lme_7161e7e2_s0_t7 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=8 started_at=2023/05/24 (Wed) 16:21] Sure, here's an updated version of the shift rotation sheet for GM social media agents with 7 agents, 4 shifts, and 2 days off for every agent:
+
+Shift Rotation Sheet for GM Social Media Agents
+
+|  | 8 am - 4 pm | 12 pm - 8 pm | 4 pm - 12 am | 12 am - 8 am |
+| --- | --- | --- | --- | --- |
+| Week 1 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Week 2 | Agent 5 | Agent 6 | Agent 7 | Agent 1 |
+| Week 3 | Agent 2 | Agent 3 | Agent 4 | Agent 5 |
+| Week 4 | Agent 6 | Agent 7 | Agent 1 | Agent 2 |
+| Week 5 | Agent 3 | Agent 4 | Agent 5 | Agent 6 |
+| Week 6 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Week 7 | Agent 7 | Agent 1 | Agent 2 | Agent 3 |
+| Week 8 | Agent 4 | Agent 5 | Agent 6 | Agent 7 |
+
+Note: This rotation is for an 8-week period, with each agent working one shift per day and having two days off per week. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.
+§
+[source_id=lme_7161e7e2_s0_t8 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=9 started_at=2023/05/24 (Wed) 16:21] for only a week
+§
+[source_id=lme_7161e7e2_s0_t9 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=10 started_at=2023/05/24 (Wed) 16:21] No problem! Here's an updated version of the shift rotation sheet for GM social media agents with 7 agents, 4 shifts, and 2 days off for every agent for only a week:
+
+Shift Rotation Sheet for GM Social Media Agents (1 Week)
+
+|  | 8 am - 4 pm | 12 pm - 8 pm | 4 pm - 12 am | 12 am - 8 am |
+| --- | --- | --- | --- | --- |
+| Day 1 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Day 2 | Agent 5 | Agent 6 | Agent 7 | Agent 1 |
+| Day 3 | Agent 2 | Agent 3 | Agent 4 | Agent 5 |
+| Day 4 | Agent 6 | Agent 7 | Agent 1 | Agent 2 |
+| Day 5 | Agent 3 | Agent 4 | Agent 5 | Agent 6 |
+| Day 6 | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Day 7 | Agent 7 | Agent 1 | Agent 2 | Agent 3 |
+
+Note: This rotation is for a 1-week period, with each agent working one shift per day and having two days off during the week. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.
+§
+[source_id=lme_7161e7e2_s0_t10 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=11 started_at=2023/05/24 (Wed) 16:21] Sunday - Saturday
+§
+[source_id=lme_7161e7e2_s0_t11 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=12 started_at=2023/05/24 (Wed) 16:21] Sure, here's the shift rotation sheet for GM social media agents with 7 agents, 4 shifts, and 2 days off for every agent for a week starting on Sunday and ending on Saturday:
+
+Shift Rotation Sheet for GM Social Media Agents (1 Week, Sunday - Saturday)
+
+|  | 8 am - 4 pm | 12 pm - 8 pm | 4 pm - 12 am | 12 am - 8 am |
+| --- | --- | --- | --- | --- |
+| Sunday | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Monday | Agent 5 | Agent 6 | Agent 7 | Agent 1 |
+| Tuesday | Agent 2 | Agent 3 | Agent 4 | Agent 5 |
+| Wednesday | Agent 6 | Agent 7 | Agent 1 | Agent 2 |
+| Thursday | Agent 3 | Agent 4 | Agent 5 | Agent 6 |
+| Friday | Agent 1 | Agent 2 | Agent 3 | Agent 4 |
+| Saturday | Agent 7 | Agent 1 | Agent 2 | Agent 3 |
+
+Note: This rotation is for a 1-week period, starting on Sunday and ending on Saturday, with each agent working one shift per day and having two days off during the week. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.
+§
+[source_id=lme_7161e7e2_s0_t12 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=user kind=chat turn=13 started_at=2023/05/24 (Wed) 16:21] agents names below:Admon
+Magdy
+Ehab
+Sara
+Mostafa
+Nemr
+Adam
+§
+[source_id=lme_7161e7e2_s0_t13 session=lme_7161e7e2_s0 thread=answer_sharegpt_5Lzox6N_0 actor=assistant kind=chat turn=14 started_at=2023/05/24 (Wed) 16:21] Thank you for providing the agent names. Here's an updated version of the shift rotation sheet for GM social media agents with 7 agents, 4 shifts, and 2 days off for every agent for a week starting on Sunday and ending on Saturday:
+
+Shift Rotation Sheet for GM Social Media Agents (1 Week, Sunday - Saturday)
+
+|  | 8 am - 4 pm (Day Shift) | 12 pm - 8 pm (Afternoon Shift) | 4 pm - 12 am (Evening Shift) | 12 am - 8 am (Night Shift) |
+| --- | --- | --- | --- | --- |
+| Sunday | Admon | Magdy | Ehab | Sara |
+| Monday | Mostafa | Nemr | Adam | Admon |
+| Tuesday | Magdy | Ehab | Sara | Mostafa |
+| Wednesday | Nemr | Adam | Admon | Magdy |
+| Thursday | Ehab | Sara | Mostafa | Nemr |
+| Friday | Admon | Magdy | Ehab | Sara |
+| Saturday | Adam | Mostafa | Nemr | Admon |
+
+Note: This rotation is for a 1-week period, starting on Sunday and ending on Saturday, with each agent working one shift per day and having two days off during the week. The names of the agents have been added to the corresponding shift. You can adjust the duration of the rotation and the number of days off per week based on your team's specific needs.

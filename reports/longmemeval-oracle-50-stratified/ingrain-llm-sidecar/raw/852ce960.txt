@@ -1,0 +1,185 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [98% — 11,846/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_852ce960_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_852ce960_s0_t0 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=user kind=chat turn=1 started_at=2023/08/11 (Fri) 05:59] I'm in the process of buying a new home and I'm trying to finalize my budget. Can you help me estimate how much I'll need for closing costs?
+§
+[source_id=lme_852ce960_s0_t1 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=assistant kind=chat turn=2 started_at=2023/08/11 (Fri) 05:59] I'd be happy to help you estimate your closing costs.
+
+Closing costs are fees associated with the home buying process that are typically paid at the closing of the transaction. These costs can vary depending on several factors, such as the location, type of property, and type of loan you're using. Here are some common closing costs and estimated ranges to help you plan:
+
+1. **Title Insurance and Escrow Fees**:
+	* Title insurance: 0.5% to 1.0% of the purchase price
+	* Escrow fees: $500 to $2,000
+2. **Loan Origination Fees**:
+	* Origination fee: 0.5% to 1.0% of the loan amount
+	* Underwriting fee: $300 to $900
+	* Appraisal fee: $300 to $1,000
+3. **Appraisal Fee**:
+	* $300 to $1,000 (already included in loan origination fees above)
+4. **Credit Report Fee**:
+	* $15 to $30
+5. **Flood Determination Fee**:
+	* $15 to $50
+6. **Inspection Fees** (optional):
+	* Home inspection: $300 to $1,000
+	* Pest inspection: $50 to $150
+	* Septic inspection: $100 to $300
+7. **Attorney Fees** (optional):
+	* $500 to $2,000
+8. **Recording Fees**:
+	* $50 to $200
+9. **Transfer Taxes** (varies by state and locality):
+	* 0.1% to 2.0% of the purchase price
+10. **Other Fees**:
+	* Courier fees: $20 to $100
+	* Notary fees: $20 to $100
+
+To estimate your total closing costs, you can use the following ranges:
+
+* For a conventional loan: 2% to 5% of the purchase price
+* For an FHA loan: 2.5% to 6% of the purchase price
+* For a VA loan: 1.5% to 3% of the purchase price
+* For a USDA loan: 1% to 3% of the purchase price
+
+Based on these estimates, if you're purchasing a $250,000 home, your closing costs could range from:
+
+* $5,000 to $12,500 (conventional loan)
+* $6,250 to $15,000 (FHA loan)
+* $3,750 to $7,500 (VA loan)
+* $2,500 to $7,500 (USDA loan)
+
+Keep in mind that these are rough estimates, and your actual closing costs may vary depending on your specific situation. It's a good idea to review your loan estimate and closing disclosure documents carefully to get a more accurate estimate of your closing costs.
+
+I hope this helps you plan your budget for your new home purchase!
+§
+[source_id=lme_852ce960_s0_t2 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=user kind=chat turn=3 started_at=2023/08/11 (Fri) 05:59] I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo. What would be the estimated closing costs for my situation?
+§
+[source_id=lme_852ce960_s0_t3 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=assistant kind=chat turn=4 started_at=2023/08/11 (Fri) 05:59] Congratulations on your pre-approval!
+
+Based on your pre-approval amount of $350,000 and the purchase price of $325,000, I'll provide you with a more detailed estimate of your closing costs.
+
+Assuming you're getting a conventional loan from Wells Fargo, here's a breakdown of the estimated closing costs:
+
+1. **Title Insurance and Escrow Fees**:
+	* Title insurance: 0.5% to 1.0% of the purchase price = $1,625 to $3,250
+	* Escrow fees: $500 to $2,000 = $1,250 (avg.)
+	Total: $2,875 to $5,250
+2. **Loan Origination Fees**:
+	* Origination fee: 0.5% to 1.0% of the loan amount = $1,750 to $3,500
+	* Underwriting fee: $300 to $900 = $600 (avg.)
+	* Appraisal fee: $300 to $1,000 = $650 (avg.)
+	Total: $2,700 to $5,050
+3. **Appraisal Fee** (already included in loan origination fees above)
+4. **Credit Report Fee**:
+	* $15 to $30 = $22.50 (avg.)
+5. **Flood Determination Fee**:
+	* $15 to $50 = $32.50 (avg.)
+6. **Inspection Fees** (optional):
+	* Home inspection: $300 to $1,000 = $650 (avg.)
+	* Pest inspection: $50 to $150 = $100 (avg.)
+	* Septic inspection: $100 to $300 = $200 (avg.)
+	Total: $950 to $1,350
+7. **Attorney Fees** (optional):
+	* $500 to $2,000 = $1,250 (avg.)
+8. **Recording Fees**:
+	* $50 to $200 = $125 (avg.)
+9. **Transfer Taxes** (varies by state and locality):
+	* 0.1% to 2.0% of the purchase price = $325 to $6,500 (avg. 0.5% = $1,625)
+10. **Other Fees**:
+	* Courier fees: $20 to $100 = $60 (avg.)
+	* Notary fees: $20 to $100 = $60 (avg.)
+
+Total Estimated Closing Costs: $11,332 to $20,322
+
+As a rough estimate, you can expect to pay around 3.5% to 6.2% of the purchase price in closing costs. Based on your purchase price of $325,000, that would be:
+
+* 3.5%: $11,375
+* 6.2%: $20,150
+
+Keep in mind that these are estimated ranges, and your actual closing costs may vary depending on your location, loan terms, and other factors. It's always a good idea to review your loan estimate and closing disclosure documents carefully to get a more accurate estimate of your closing costs.
+
+I hope this helps you plan your budget for your new home purchase!
+§
+[source_id=lme_852ce960_s0_t4 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=user kind=chat turn=5 started_at=2023/08/11 (Fri) 05:59] Can you help me understand how much of the closing costs I can negotiate with the seller to cover, based on the inspection report?
+§
+[source_id=lme_852ce960_s0_t5 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=assistant kind=chat turn=6 started_at=2023/08/11 (Fri) 05:59] The inspection report can be a powerful tool in negotiating with the seller to cover some or all of the closing costs.
+
+The extent to which you can negotiate with the seller to cover closing costs depends on several factors, including:
+
+1. **Inspection report findings**: The severity and cost of the repairs or issues identified in the report will impact the seller's willingness to negotiate.
+2. **Local market conditions**: In a buyer's market, you may have more leverage to negotiate. In a seller's market, the seller may be less willing to compromise.
+3. **Original offer and negotiations**: If you've already negotiated the price down or have a strong offer, the seller may be more open to covering some closing costs.
+4. **Seller's motivation**: If the seller is motivated to sell quickly, they may be more willing to cover closing costs to finalize the deal.
+
+Here are some possible scenarios based on the inspection report:
+
+**Minor issues or no major concerns**:
+
+* You may be able to negotiate 0.5% to 1% of the purchase price (around $1,625 to $3,250) to cover some or all of the closing costs.
+
+**Moderate issues or needed repairs**:
+
+* You may be able to negotiate 1% to 2% of the purchase price (around $3,250 to $6,500) to cover some or all of the closing costs, depending on the cost of the repairs.
+
+**Major issues or significant repairs**:
+
+* You may be able to negotiate 2% to 3% of the purchase price (around $6,500 to $9,750) or more to cover some or all of the closing costs, depending on the severity of the issues.
+
+**Requesting credits vs. repairs**:
+
+* Instead of asking the seller to fix the issues, you can request a credit at closing to cover the cost of the repairs. This can be a more appealing option for the seller, as it avoids the hassle of coordinating repairs.
+
+When negotiating with the seller, be sure to:
+
+1. **Highlight the inspection report findings**: Emphasize the specific issues and estimated repair costs to demonstrate the impact on the property's value.
+2. **Provide evidence**: Share quotes or estimates from contractors to support your claims.
+3. **Be reasonable**: Don't overreach; be prepared to compromise and find a mutually acceptable solution.
+4. **Put it in writing**: Ensure any agreements or credits are included in the contract or an addendum to avoid misunderstandings.
+
+Remember, negotiation is a give-and-take process. Be prepared to negotiate and find a middle ground that works for both parties. Good luck!
+§
+[source_id=lme_852ce960_s0_t6 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=user kind=chat turn=7 started_at=2023/08/11 (Fri) 05:59] I think I can try to negotiate with the seller to cover some of the closing costs, given the minor issues with the roof and plumbing found in the inspection report. Since we already agreed on a credit of $2,000 towards the closing costs, I was thinking of asking the seller to cover an additional 1% of the purchase price, which would be $3,250. Would that be a reasonable request, considering the inspection report findings and the local market conditions?
+§
+[source_id=lme_852ce960_s0_t7 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=assistant kind=chat turn=8 started_at=2023/08/11 (Fri) 05:59] You've already got a good starting point with the $2,000 credit towards closing costs.
+
+Requesting an additional 1% of the purchase price ($3,250) to cover closing costs is a reasonable ask, considering the minor issues found in the inspection report. Here's why:
+
+1. **Inspection report findings**: The minor issues with the roof and plumbing do warrant some consideration. While they're not major concerns, they do require attention and will likely need to be addressed in the near future.
+2. **Initial credit already agreed upon**: The seller has already agreed to provide a $2,000 credit towards closing costs, which shows they're willing to work with you. Building on that, asking for an additional 1% of the purchase price is a reasonable escalation.
+3. **Local market conditions**: If you're in a buyer's market or a relatively balanced market, you may have more leverage to negotiate. Even in a seller's market, the seller may be willing to compromise to finalize the deal.
+
+To make your request more effective, consider the following:
+
+1. **Emphasize the cumulative effect**: Highlight the total amount of credits you're requesting ($2,000 + $3,250 = $5,250) and how it will benefit both parties by facilitating a smoother closing process.
+2. **Be flexible**: Be open to negotiating the amount or finding alternative solutions, such as the seller paying for specific repairs or providing a home warranty.
+3. **Show your commitment**: Reiterate your enthusiasm for the property and your commitment to moving forward with the purchase, provided the seller is willing to work with you on the closing costs.
+
+Here's an example script to help you make your request:
+
+"Hi [Seller's Agent], I hope you're doing well. I wanted to follow up on our previous discussion regarding the inspection report. As you know, we did identify some minor issues with the roof and plumbing. While they're not major concerns, we do believe they warrant some consideration. Given our initial agreement on the $2,000 credit towards closing costs, I was wondering if the seller would be willing to consider an additional 1% of the purchase price ($3,250) to help cover the remaining closing costs. This would bring the total credit to $5,250 and would greatly help us in finalizing the deal. We're still very interested in the property and believe this is a reasonable request considering the inspection report findings. Let me know if this is something the seller would be open to discussing."
+
+Remember to stay calm, professional, and respectful during the negotiation process. Good luck!
+§
+[source_id=lme_852ce960_s0_t8 session=lme_852ce960_s0 thread=answer_3a6f1e82_1 actor=user kind=chat turn=9 started_at=2023/08/11 (Fri) 05:59] I'll ask the seller if they're willing to cover the additional 1% of the purchase price towards closing costs, given the minor issues found in the inspection report. Can you help me estimate how much I'll need to pay out of pocket for closing costs if the seller agrees to cover the additional $3,250?
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User is buying a $325,000 house and was pre-approved by Wells Fargo. [source: evt_76cfd99287f7a009948c43cd; confidence: 86%; reason: concrete durable home-buying fact stated by user]
+- User rented a storage unit on March 1 to store belongings while closing on the house. [source: evt_b663f480ad748ea26a832deb; confidence: 92%; reason: concrete durable moving/storage fact stated by user]
+
+Current decisions:
+- User decided to try Trello to track appointments and tasks for the home move. [source: evt_3c4654f4d68881868d679556; confidence: 82%; reason: explicit user choice of tool for ongoing move organization]
+
+Sources:
+- evt_3c4654f4d68881868d679556
+- evt_76cfd99287f7a009948c43cd
+- evt_b663f480ad748ea26a832deb
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>
