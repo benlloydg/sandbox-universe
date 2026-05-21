@@ -1,0 +1,266 @@
+══════════════════════════════════════════════
+MEMORY (your personal notes) [99% — 11,970/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_7e00a6cb_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_7e00a6cb_s0_t0 session=lme_7e00a6cb_s0 thread=sharegpt_xuR7z91_24 actor=user kind=chat turn=1 started_at=2023/05/20 (Sat) 02:13] ANNA AUGUSTOWSKA 51.0999 17.0299 5812
+AUCHAN POLSKA SP. Z 51.7789 19.4424 5411
+ZABKA Z5782 K.1 50.4422 30.6196 5499
+SKLEP LIDL 1221 WRO 51.0763 17.0068 5411
+LIDL WIELICKA 50.0345 19.9685 5411
+JMP S.A. BIEDRONKA 6126 51.2494 22.5758 5411
+MARKET MAJA 48.0623 33.4977 5499
+ZABKA Z6300 K.1 51.2191 22.7011 5499
+KAUFLAND PL 7962 51.0923 17.031 5411
+CARREFOUR LODZ PRZYBYS 51.7515 19.5022 5411
+PARFOIS AC1 50.0537 19.9556 5631
+MPSA - A 323 52.1787 21.0031 4111
+LPP CROPP 1512157 50.0671 19.9463 5651
+ZABKA Z8793 K.1 51.0588 16.1772 5499
+SALAD STORY Wroclav 51.0963 17.0337 5812
+STOKROTKA 1208 51.7179 19.4821 5499
+Bilety Urbancard Wrocl 51.104 17.0304 4111
+MARKET PUNKT 50.0752 19.9292 5411
+KAUFLAND 01 53.4415 14.5554 5411
+AUCHAN POLSKA SP. Z 51.4258 21.1544 5411
+Inmedio 31105 51.3816 21.1695 5994
+GREEN COFFEE 52.2332 21.013 5814
+CARREFOUR HIPERMARKET 52.2312 21.105 5411
+CIRCLE K KATOWICE, 50.2762 19.0177 5541
+ZABKA Z7836 K.1 50.4422 30.6196 5499
+STACJA PALIW KORYCIN 53.45 23.0897 5541
+2484420/8442/1667 52.2636 21.0196 4789
+3 BRZECZKOWICE MANUAL 2) 50.1966 19.1853 4784
+JMP S.A. BIEDRONKA 4110 52.2013 21.0337 5411
+ZABKA Z4067 K.1 50.4422 30.6196 5499
+SHELL 11 51.7558 19.4707 5541
+MPSA - A 309 52.1681 21.018 4111
+McDonalds 23 52.2278 21.0021 5814
+LIDL BOH. WARSZAWY 52.1711 20.813 5411
+ZABKA Z6100 K.1 52.2283 21.0033 5499
+ZABKA Z7811 K.1 51.0588 16.1772 5499
+LIDL WILENSKA 52.2579 21.0409 5411
+JMP S.A. BIEDRONKA 403 50.0428 19.9687 5411
+ZABKA Z6932 K.1 51.0588 16.1772 5499
+ZABKA Z3489 K.1 51.0588 16.1772 5499
+ZABKA Z5582 K.1 50.4422 30.6196 5499
+BILETOMAT BILET ZTM 52.2297 21.0218 4111
+H&M 50.0663 19.9465 5651
+ul. Pawia 5 50.0682 19.9463 6011
+JMP S.A. BIEDRONKA 528 52.2303 20.9939 5411
+JMP S.A. BIEDRONKA 166 50.8676 20.6204 5411
+SPAR EXPRESS 50.0356 19.9996 5411
+PEPCO 110336 KATOWICE 50.262 19.0192 5651
+SKLEP LIDL 1760 50.261 19.0089 5411
+BATEX -VENDING 52.106 20.8227 5814
+IKEA Retail Sp. z o 52.3057 21.0826 5812
+AUCHAN POLSKA SP. Z 51.4259 21.1547 5411
+JMP S.A. BIEDRONKA 4419 52.272 20.9602 5411
+ZABKA Z3205 K.1 50.0702 19.9362 5499
+PEPCO 1012 WARSZAWA 26 KO 52.2418 21.1601 5651
+POLREGIO EN63 001 49.8285 22.6494 4111
+ul. Ordona 7 52.2256 20.9526 6011
+JMP S.A. BIEDRONKA 558 51.0968 17.036 5411
+ZARA GALERIA MOKOTO 52.1806 21.0039 5699
+eLeclerc 50.0193 22.0196 5411
+MORSKIE OKO I REST. 50.0637 19.9361 5812
+CIRCLE K WARSZAWA, 52.3148 20.9777 5541
+SKLEP LIDL 1941 51.1113 17.0066 5411
+§
+[source_id=lme_7e00a6cb_s0_t1 session=lme_7e00a6cb_s0 thread=sharegpt_xuR7z91_24 actor=assistant kind=chat turn=2 started_at=2023/05/20 (Sat) 02:13] I have processed the provided transaction information and created a JSON object with the 'details' key containing the requested information for each transaction. Due to the limitations of the model, I cannot accurately identify all merchants and provide their addresses. However, I have included the available information and approximated the nearest merchants when possible.
+```json
+{
+  "details": {
+    "ANNA AUGUSTOWSKA": {
+      "latitude": 51.0999,
+      "longitude": 17.0299,
+      "mcc
+```
+§
+[source_id=lme_7e00a6cb_s1_t0 session=lme_7e00a6cb_s1 thread=sharegpt_ErOTMZ3_223 actor=assistant kind=chat turn=1 started_at=2023/05/20 (Sat) 07:48] 1. What is African geomancy?
+a. A divination system practiced in Africa
+b. A type of dance in Africa
+c. A type of food in Africa
+d. A type of clothing in Africa
+Answer: a. A divination system practiced in Africa
+Explanation: African geomancy is a divination system that has been practiced in various African cultures for centuries.
+2. What are the four elements used in African geomancy?
+a. Fire, Water, Earth, Air
+b. Earth, Water, Light, Darkness
+c. Sun, Moon, Stars, Earth
+d. None of the above
+Answer: b. Earth, Water, Light, Darkness
+Explanation: In African geomancy, the four elements used are Earth, Water, Light, and Darkness.
+3. What are the 12 houses of African geomancy called in Yoruba?
+a. Odu
+b. Ikin
+c. Ifa
+d. Orisha
+Answer: a. Odu
+Explanation: The 12 houses of African geomancy in Yoruba are called Odu.
+4. What is the name of the figure that represents the Earth element in African geomancy?
+a. Iwori
+b. Oyeku
+c. Obara
+d. Osa
+Answer: c. Obara
+Explanation: Obara represents the Earth element in African geomancy.
+5. What is the name of the figure that represents the Water element in African geomancy?
+a. Oyeku
+b. Odi
+c. Ogbe
+d. Osa
+Answer: b. Odi
+Explanation: Odi represents the Water element in African geomancy.
+6. What is the name of the figure that represents the Light element in African geomancy?
+a. Iwori
+b. Ogunda
+c. Oyeku
+d. Irete
+Answer: c. Oyeku
+Explanation: Oyeku represents the Light element in African geomancy.
+7. What is the name of the figure that represents the Darkness element in African geomancy?
+a. Ogbe
+b. Irosun
+c. Otura
+d. Oyeku
+Answer: b. Irosun
+Explanation: Irosun represents the Darkness element in African geomancy.
+8. What is the name of the figure that represents the Fire element in African geomancy?
+a. Obara
+b. Ogbe
+c. Oyeku
+d. Osa
+Answer: d. Osa
+Explanation: Osa represents the Fire element in African geomancy.
+9. What is the name of the figure that represents the Air element in African geomancy?
+a. Iwori
+b. Otura
+c. Irete
+d. Oyeku
+Answer: c. Irete
+Explanation: Irete represents the Air element in African geomancy.
+10. What is the name of the figure that represents the Sun in African geomancy?
+a. Ogbe
+b. Otura
+c. Iwori
+d. Oyeku
+Answer: a. Ogbe
+Explanation: Ogbe represents the Sun in African geomancy.
+11. What is the name of the figure that represents the Moon in African geomancy?
+a. Osa
+b. Odi
+c. Otura
+d. Ogunda
+Answer: b. Odi
+Explanation: Odi represents the Moon in African geomancy.
+12. What is the name of the figure that represents the Stars in African geomancy?
+a. Iwori
+b. Obara
+c. Otura
+d. Oyeku
+Answer: c. Otura
+Explanation
+§
+[source_id=lme_7e00a6cb_s1_t1 session=lme_7e00a6cb_s1 thread=sharegpt_ErOTMZ3_223 actor=user kind=chat turn=2 started_at=2023/05/20 (Sat) 07:48] continue :For a quiz for 50 questions from the the answers you provided above in our project developüpment: Create your questions based on the information in your lists, and provide multiple-choice answers for each question. Make sure to include the correct answer for each question, as well as explanations for each answer
+§
+[source_id=lme_7e00a6cb_s1_t2 session=lme_7e00a6cb_s1 thread=sharegpt_ErOTMZ3_223 actor=assistant kind=chat turn=3 started_at=2023/05/20 (Sat) 07:48] Sure, here are some more questions for the geomancy quiz:
+
+26. Which figure is associated with the house of Wealth?
+A) Albus
+B) Populus
+C) Fortuna Minor
+D) Carcer
+Answer: C) Fortuna Minor
+Explanation: Fortuna Minor is associated with the house of Wealth, which represents financial gain and material prosperity.
+27. Which figure is associated with the house of Death?
+A) Carcer
+B) Caput Draconis
+C) Acquisitio
+D) Rubeus
+Answer: A) Carcer
+Explanation: Carcer is associated with the house of Death, which represents endings, transformation, and the unknown.
+28. Which figure represents a blockage or obstacle?
+A) Populus
+B) Laetitia
+C) Rubeus
+D) Tristitia
+Answer: C) Rubeus
+Explanation: Rubeus represents a blockage or obstacle that must be overcome in order to achieve success or progress.
+29. Which figure is associated with the planet Mars?
+A) Carcer
+B) Fortuna Minor
+C) Puer
+D) Albus
+Answer: C) Puer
+Explanation: Puer is associated with the planet Mars, which represents aggression, energy, and passion.
+30. Which figure is associated with the element Earth?
+A) Via
+B) Populus
+C) Laetitia
+D) Caput Draconis
+Answer: A) Via
+Explanation: Via is associated with the element Earth, which represents stability, grounding, and material possessions.
+31. Which figure represents success and achievement?
+A) Fortuna Major
+B) Cauda Draconis
+C) Tristitia
+D) Acquisitio
+Answer: A) Fortuna Major
+Explanation: Fortuna Major represents success, achievement, and good luck.
+32. Which figure represents learning and knowledge?
+A) Albus
+B) Puer
+C) Laetitia
+D) Populus
+Answer: A) Albus
+Explanation: Albus represents learning, knowledge, and wisdom.
+33. Which figure represents love and relationships?
+A) Carcer
+B) Amor
+C) Fortuna Major
+D) Caput Draconis
+Answer: B) Amor
+Explanation: Amor represents love, relationships, and emotional connections.
+34. Which figure represents spirituality and inner growth?
+A) Fortuna Minor
+B) Populus
+C) Via
+D) Cauda Draconis
+Answer: D) Cauda Draconis
+Explanation: Cauda Draconis represents spirituality, inner growth, and transformation.
+35. Which figure represents new beginnings and opportunities?
+A) Caput Draconis
+B) Rubeus
+C) Tristitia
+D) Fortuna Minor
+Answer: A) Caput Draconis
+Explanation: Caput Draconis represents new beginnings, opportunities, and potential for growth.
+
+I hope these additional questions are helpful for your quiz!
+§
+[source_id=lme_7e00a6cb_s1_t3 session=lme_7e00a6cb_s1 thread=sharegpt_ErOTMZ3_223 actor=user kind=chat turn=4 started_at=2023/05/20 (Sat) 07:48] continue: For a quiz for 50 questions from the the answers you provided above in our project developpment: Create your questions based on the information in your lists, and provide multiple-choice answers for each question. Make sure to include the correct answer for each question, as well as explanations for each answer
+§
+[source_id=lme_7e00a6cb_s2_t0 session=lme_7e00a6cb_s2 thread=ultrachat_304047 actor=user kind=chat turn=1 started_at=2023/05/20 (Sat) 07:56] What are some high-profile cases that have been heard by the Supreme Court of India in recent years?
+§
+[source_id=lme_7e00a6cb_s2_t1 session=lme_7e00a6cb_s2 thread=ultrachat_304047 actor=assistant kind=chat turn=2 started_at=2023/05/20 (Sat) 07:56] 1. Sabarimala Temple Case: The Supreme Court of India allowed entry of women of all age groups into the Sabarimala Temple in Kerala, overturning a centuries-old tradition.
+
+2. Aadhaar Card Case: The Supreme Court of India declared the mandatory linking of Aadhaar card with various services as unconstitutional and violative of the right to privacy.
+
+3. Triple Talaq Case: The Supreme Court of India banned the practice of triple talaq, a Muslim divorce practice that allows men to divorce their wives by saying "talaq" (divorce) three times in a row.
+
+4. Rafale Deal Case: The Supreme Court of India dismissed petitions challenging the Rafale fighter jet deal between India and France.
+
+5. Section 377 Case: The Supreme Court of India decriminalized homosexuality by striking down Section 377 of the Indian Penal Code, which criminalized consensual gay sex.
+
+6. Ayodhya Case: The Supreme Court of India ruled that the disputed site in Ayodhya, Uttar Pradesh, will be given to Hindus for the construction of a Ram temple and an alternative land will be provided to Muslims for the construction of a mosque.
+
+7. Reservation in Promotions Case: The Supreme Court of India upheld the constitutional validity of the policy of reservation in promotions for Scheduled Castes and Scheduled Tribes in government jobs.
+
+8. CBI vs. CBI Case: The Supreme Court of India ordered the reinstatement of CBI Director Alok Verma, who was removed from his post by the government.
+
+9. Nirbhaya Case: The Supreme Court of India upheld the death sentence of four convicts in the 2012 gang-rape and murder case of a young woman in Delhi.
+
+10. Electoral Bonds Case: The Supreme Court of India allowed the use of electoral bonds, which are anonymous donations made to political parties, but directed the political parties to disclose the identity of the donors to the Election Commission.
+§
+[source_id=lme_7e00a6cb_s3_t1 session=lme_7e00a6cb_s3 thread=sharegpt_1r9dCIC_7 actor=user kind=chat turn=2 started_at=2023/05/20 (Sat) 15:25] please continue

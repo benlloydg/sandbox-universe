@@ -1,0 +1,140 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [99% — 11,909/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_6a1eabeb_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_6a1eabeb_s0_t0 session=lme_6a1eabeb_s0 thread=6387e969 actor=user kind=chat turn=1 started_at=2023/04/23 (Sun) 08:57] I'm planning a trip to Europe in the fall and I'm considering visiting Paris or Rome. Can you give me some recommendations for historical sites and cultural experiences in both cities?
+§
+[source_id=lme_6a1eabeb_s0_t1 session=lme_6a1eabeb_s0 thread=6387e969 actor=assistant kind=chat turn=2 started_at=2023/04/23 (Sun) 08:57] What a wonderful dilemma! Both Paris and Rome are incredible destinations, steeped in history and culture. Here are some must-see historical sites and cultural experiences to consider for each city:
+
+**Paris:**
+
+Historical Sites:
+
+1. **The Louvre Museum**: Home to the Mona Lisa, the Louvre is one of the world's largest and most famous museums, with an impressive collection of art and artifacts from ancient civilizations to the 19th century.
+2. **Notre-Dame Cathedral**: This iconic Gothic cathedral, built in the 12th century, is a masterpiece of medieval architecture and a symbol of Paris.
+3. **Arc de Triomphe**: Honoring the soldiers who fought and died for France, this triumphant arch offers stunning views of the city from its top.
+4. **Palace of Versailles**: While not in central Paris, a day trip to the Palace of Versailles is a must. The opulent royal château, gardens, and Hall of Mirrors are breathtaking.
+
+Cultural Experiences:
+
+1. **Montmartre**: Explore the charming, bohemian neighborhood famous for its street artists, charming cafes, and stunning views of the city from the top of the hill.
+2. **River Seine Cruise**: A romantic cruise along the Seine offers a unique perspective on the city's landmarks and bridges.
+3. **Cabaret Show**: Experience the city's vibrant nightlife with a visit to the world-famous Moulin Rouge or Lido de Paris.
+4. **French Cuisine**: Indulge in the city's renowned culinary scene by trying classic dishes like escargots, croissants, and macarons at a traditional bistro or Michelin-starred restaurant.
+
+**Rome:**
+
+Historical Sites:
+
+1. **Colosseum**: This ancient amphitheater, built in 80 AD, is an iconic symbol of Rome's rich history and engineering prowess.
+2. **Roman Forum**: Once the heart of ancient Rome, the Roman Forum features ancient ruins, temples, and basilicas.
+3. **Pantheon**: This magnificently preserved ancient temple, built in 126 AD, is a testament to Rome's architectural heritage.
+4. **Vatican City**: The Vatican Museums, including the Sistine Chapel, and St. Peter's Basilica are a must-visit for their stunning art, architecture, and historical significance.
+
+Cultural Experiences:
+
+1. **Explore Trastevere**: Wander through this charming, bohemian neighborhood, known for its narrow streets, charming piazzas, and lively nightlife.
+2. **Gelato Tasting**: Sample the city's famous gelato at a local shop, like Gelato di San Crispino or Fatamorgana.
+3. **Italian Cuisine**: Enjoy authentic Italian dishes like pasta, pizza, and risotto at a trattoria or osteria.
+4. **Opera or Concert**: Catch a performance at the Teatro dell'Opera di Roma or a concert at the Auditorium Parco della Musica.
+
+Both cities offer a wealth of historical and cultural experiences, so you can't go wrong either way! Consider what interests you most: art, history, architecture, food, or nightlife, and prioritize accordingly. If you have time, consider visiting both cities, as they're well-connected by train and offer a unique contrast in atmosphere and culture.
+§
+[source_id=lme_6a1eabeb_s0_t2 session=lme_6a1eabeb_s0 thread=6387e969 actor=user kind=chat turn=3 started_at=2023/04/23 (Sun) 08:57] I'm really interested in seeing a Broadway-style show in both cities. Are there any musicals or theater productions that I shouldn't miss in Paris or Rome?
+§
+[source_id=lme_6a1eabeb_s0_t3 session=lme_6a1eabeb_s0 thread=6387e969 actor=assistant kind=chat turn=4 started_at=2023/04/23 (Sun) 08:57] Both Paris and Rome have a thriving theater scene, and you can catch Broadway-style shows in both cities. Here are some popular musicals and theater productions you shouldn't miss:
+
+**Paris:**
+
+1. **Moulin Rouge! The Musical**: The iconic cabaret has a dedicated theater show, featuring a new musical adaptation of the 2001 film. It's a must-see for its grandeur, music, and dance.
+2. **The Phantom of the Opera**: The world-famous musical has a permanent home at the Théâtre Mogador, with performances in French.
+3. **Les Misérables**: Another classic musical, Les Misérables is performed at the Théâtre du Châtelet, with a rotating cast and stunning sets.
+4. **Chicago**: The Kander and Ebb classic is a staple in Paris, with regular performances at the Théâtre Marigny.
+5. **Hamilton**: Yes, you can see Hamilton in Paris! The hit musical has been adapted into French and is playing at the Théâtre du Châtelet.
+
+**Rome:**
+
+1. **The Lion King**: The Disney classic is a huge hit in Rome, with performances at the Teatro Brancaccio.
+2. **Aladdin**: Another Disney favorite, Aladdin is playing at the Teatro Sistina, with all the beloved characters and songs.
+3. **Mamma Mia!**: The ABBA-inspired musical is a crowd-pleaser, with performances at the Teatro Olimpico.
+4. **We Will Rock You**: The Queen-inspired musical is a high-energy show, playing at the Teatro Brancaccio.
+5. **La Cage aux Folles**: This Italian adaptation of the classic musical comedy is a hit at the Teatro Sistina.
+
+Keep in mind that shows and schedules are subject to change, so be sure to check the official websites or a ticketing website like Ticketmaster or Vivaticket for the most up-to-date information and to book your tickets in advance.
+
+Additionally, consider visiting the following iconic theaters in both cities:
+
+* Paris: Opéra Garnier (a stunning opera house with guided tours), Théâtre du Châtelet (a beautiful 19th-century theater), or Comédie-Française (a historic theater with a rich history)
+* Rome: Teatro dell'Opera di Roma (a grand opera house with a rich history), Teatro di Roma (a historic theater with a diverse program), or Teatro Argentina (a beautiful 18th-century theater)
+
+Enjoy the show!
+§
+[source_id=lme_6a1eabeb_s0_t4 session=lme_6a1eabeb_s0 thread=6387e969 actor=user kind=chat turn=5 started_at=2023/04/23 (Sun) 08:57] For Paris, are there any historical sites or museums that offer a unique perspective on the city's history, like the USS Arizona Memorial in Hawaii?
+§
+[source_id=lme_6a1eabeb_s0_t5 session=lme_6a1eabeb_s0 thread=6387e969 actor=assistant kind=chat turn=6 started_at=2023/04/23 (Sun) 08:57] What a great question! While Paris doesn't have a single site like the USS Arizona Memorial, there are several historical sites and museums that offer a unique perspective on the city's history. Here are a few:
+
+1. **Catacombs of Paris**: This underground ossuary contains the remains of millions of Parisians, whose bones were moved here in the 18th century due to overcrowding in cemeteries. A visit to the Catacombs provides a somber and fascinating look at the city's history and the lives of its past inhabitants.
+2. **Musée de la Contrefaçon** (Museum of Counterfeiting): This quirky museum showcases a collection of counterfeit goods and tells the story of counterfeiting in France. It's a unique look at the city's history of commerce and crime.
+3. **Musée de la Résistance** (Museum of the Resistance): This museum is dedicated to the French Resistance during World War II and offers a poignant look at the city's role in the war effort.
+4. **Archeological Crypt of Notre-Dame**: This crypt beneath Notre-Dame Cathedral features ancient ruins and artifacts, providing a glimpse into the city's Gallo-Roman past.
+5. **Musée Carnavalet**: This museum tells the story of Paris' history, from prehistoric times to the present day. It's housed in a beautiful 17th-century mansion and offers a unique perspective on the city's development.
+6. **Mont Valérien Memorial**: This memorial honors the French Resistance fighters who were executed by the Nazis during World War II. It's a moving tribute to the bravery and sacrifice of those who fought for France's liberation.
+7. **Crypt of the Martyrs**: Located in the Church of Sainte-Geneviève-des-Bois, this crypt contains the remains of French revolutionaries and martyrs, including Maximilien Robespierre.
+
+While these sites might not be as emotionally charged as the USS Arizona Memorial, they offer a unique perspective on Paris' history, revealing aspects of the city's past that might not be immediately apparent.
+§
+[source_id=lme_6a1eabeb_s0_t6 session=lme_6a1eabeb_s0 thread=6387e969 actor=user kind=chat turn=7 started_at=2023/04/23 (Sun) 08:57] I'm interested in learning more about the French Resistance during WWII. Can you recommend any guided tours or museums in Paris that focus on this period of history?
+§
+[source_id=lme_6a1eabeb_s0_t7 session=lme_6a1eabeb_s0 thread=6387e969 actor=assistant kind=chat turn=8 started_at=2023/04/23 (Sun) 08:57] An excellent choice! The French Resistance is a fascinating and important aspect of French history, and Paris is the perfect place to learn more about it. Here are some guided tours and museums that focus on the French Resistance during WWII:
+
+**Guided Tours:**
+
+1. **Paris Resistance Tour**: This 2-hour walking tour explores the history of the French Resistance in Paris, including key locations, stories of heroism, and the daily life of Parisians during the occupation.
+2. **WWII in Paris Tour**: This 3-hour tour covers the German occupation, the French Resistance, and the Liberation of Paris. You'll visit sites like the Luxembourg Gardens, Saint-Germain-des-Prés, and the Arc de Triomphe.
+3. **French Resistance and Liberation Tour**: This 4-hour tour delves deeper into the history of the Resistance, including the role of women, the Free French Forces, and the Liberation of Paris.
+
+**Museums:**
+
+1. **Musée de la Résistance** (Museum of the Resistance): This museum is dedicated to the history of the French Resistance and offers a comprehensive look at the movement, its leaders, and its actions.
+2. **Musée de l'Armée** (Army Museum): While not exclusively focused on the Resistance, the museum has an extensive section dedicated to the French Resistance and the Liberation of Paris.
+3. **Musée Carnavalet**: This museum tells the story of Paris' history, including a section on the Occupation and the French Resistance.
+4. **Musée Jean Moulin**: This museum is dedicated to the life and legacy of Jean Moulin, a prominent figure in the French Resistance who played a key role in uniting the various Resistance groups.
+
+**Other Sites:**
+
+1. **Place de la République**: This square is home to a monument dedicated to the French Resistance and the Liberation of Paris.
+2. **Mont Valérien Memorial**: This memorial honors the French Resistance fighters who were executed by the Nazis during WWII.
+3. **Cimetière de Montparnasse**: This cemetery is the final resting place of many French Resistance fighters, including Jean Moulin.
+
+**Tips:**
+
+* Many of these tours and museums offer audio guides or guided tours in English, so be sure to check ahead of time.
+* Consider visiting these sites in the morning or early afternoon to avoid crowds.
+* Some museums may have temporary exhibitions or special events, so check their websites for up-to-date information.
+
+By exploring these guided tours, museums, and sites, you'll gain a deeper understanding of the French Resistance and its significance in Paris during WWII.
+§
+[source_id=lme_6a1eabeb_s0_t8 session=lme_6a1eabeb_s0 thread=6387e969 actor=user kind=chat turn=9 started_at=2023/04/23 (Sun) 08:57] What are some good restaurants in Paris that serve traditional French cuisine with a focus on seasonal ingredients and a cozy atmosphere?
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- Whiskers has had inconsistent litter box use; user planned to try increasing the number of litter boxes at home. [source: evt_624e09cbff8878f286ddbff9; confidence: 84%; reason: concrete ongoing pet-care issue and intended intervention]
+
+Corrections:
+- When writing fiction scenes for the user, do not use present tense. [source: evt_3412a63e672c8e24cfa51b0d; confidence: 96%; reason: explicit user imperative: 'please stop using present tense']
+
+Track record:
+- User set a charity 5K personal best of 27:12. [source: evt_34380713a2259b5bef03c49f; confidence: 94%; reason: completed fitness milestone with concrete time]
+
+Sources:
+- evt_3412a63e672c8e24cfa51b0d
+- evt_34380713a2259b5bef03c49f
+- evt_624e09cbff8878f286ddbff9
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

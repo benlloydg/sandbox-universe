@@ -1,0 +1,39 @@
+{
+  "answerer": "claude-code",
+  "answerer_model": "sonnet",
+  "by_type": {
+    "knowledge-update": {
+      "mean": 0.0,
+      "n": 8
+    },
+    "multi-session": {
+      "mean": 0.00625,
+      "n": 10
+    },
+    "single-session-assistant": {
+      "mean": 0.0,
+      "n": 8
+    },
+    "single-session-preference": {
+      "mean": 0.005813953488372093,
+      "n": 8
+    },
+    "single-session-user": {
+      "mean": 0.0,
+      "n": 8
+    },
+    "temporal-reasoning": {
+      "mean": 0.0,
+      "n": 8
+    }
+  },
+  "lane": "hermes-default",
+  "mean_score": 0.002180232558139535,
+  "mode": "exact",
+  "n": 50,
+  "probe": {
+    "hermes_python": "/Users/benlloyd/.hermes/hermes-agent/venv/bin/python",
+    "hermes_root": "/Users/benlloyd/.hermes/hermes-agent",
+    "installed": true
+  }
+}

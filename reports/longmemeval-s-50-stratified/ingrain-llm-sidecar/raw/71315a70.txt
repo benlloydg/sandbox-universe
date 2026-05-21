@@ -1,0 +1,101 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [99% — 11,935/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_71315a70_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_71315a70_s0_t0 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=1 started_at=2023/05/13 (Sat) 12:11] I'm trying to get back on track with my morning routine on weekends. I've been sleeping in late and struggling to wake up before 10 am. This Saturday, I did manage to get up a bit earlier and even went for a 30-minute walk or jog this morning, which felt great. Can you suggest some tips to help me establish a consistent wake-up time on weekends?
+§
+[source_id=lme_71315a70_s0_t1 session=lme_71315a70_s0 thread=37d634c0_1 actor=assistant kind=chat turn=2 started_at=2023/05/13 (Sat) 12:11] Congratulations on taking the first step towards establishing a consistent morning routine on weekends! Sleeping in late can be tempting, but having a consistent wake-up time can set a positive tone for the rest of the day. Here are some tips to help you establish a consistent wake-up time on weekends:
+
+1. **Set a realistic goal**: Don't try to wake up at 5 am if you're not used to it. Start with a manageable goal, like waking up 30 minutes to 1 hour earlier than your usual weekend wake-up time.
+2. **Create a relaxing bedtime routine**: Wind down before bed with a calming activity, such as reading, meditation, or a warm bath. This will help signal to your body that it's time to sleep and prepare for the next day.
+3. **Establish a consistent sleep schedule**: Try to go to bed and wake up at the same time every day, including weekends. This will help regulate your body's internal clock and make it easier to wake up in the morning.
+4. **Use a wake-up light**: A wake-up light is a device that simulates a sunrise by gradually increasing the light in your room, helping you wake up more naturally. You can also use a smart alarm clock that wakes you up during a light sleep phase.
+5. **Make a plan for the morning**: Having a reason to get out of bed can be a great motivator. Whether it's exercise, breakfast, or a hobby, give yourself something to look forward to in the morning.
+6. **Gradually adjust your wake-up time**: If you're used to sleeping in until 10 am, don't try to wake up at 7 am right away. Start by setting your alarm 15-30 minutes earlier each day and gradually work your way up to your desired wake-up time.
+7. **Get some accountability**: Share your goals with a friend or family member and ask them to hold you accountable. This can be a great motivator, especially if you're someone who responds well to external pressure.
+8. **Reward yourself**: Give yourself a treat or reward for waking up on time and completing your morning routine. This could be something as simple as a favorite coffee or breakfast treat.
+9. **Be kind to yourself**: Remember that it's okay to have an off day occasionally. Don't be too hard on yourself if you miss a day or two. Instead, focus on getting back on track as soon as possible.
+10. **Make it a habit**: Consistency is key. Try to make waking up at the same time every weekend a habit by doing it consistently for at least 3-4 weeks.
+
+Remember, it may take some time for your body to adjust to a new wake-up time, so be patient and don't get discouraged if you don't see immediate results. Congratulations again on taking the first step, and I hope these tips help you establish a consistent morning routine on weekends!
+§
+[source_id=lme_71315a70_s0_t2 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=3 started_at=2023/05/13 (Sat) 12:11] I've been struggling with screen time on Sundays. Do you have any tips on how to cut down on screen time, especially on weekends?
+§
+[source_id=lme_71315a70_s0_t3 session=lme_71315a70_s0 thread=37d634c0_1 actor=assistant kind=chat turn=4 started_at=2023/05/13 (Sat) 12:11] The eternal struggle! Cutting down on screen time on weekends can be challenging, but with a few strategies, you can regain control over your screen habits. Here are some tips to help you reduce screen time on Sundays (and beyond!):
+
+1. **Set a goal**: Decide on a specific amount of screen time you're comfortable with on Sundays, and set a goal to stick to it. This could be a certain number of hours, a specific time window, or a screen-free period.
+2. **Schedule screen-free time**: Plan out your day and schedule screen-free time blocks. This could be during breakfast, lunch, or a specific activity, like reading, exercising, or spending time with family and friends.
+3. **Use website blockers or apps**: Tools like Freedom, SelfControl, or Moment can help you stay on track by blocking distracting websites or tracking your screen time. Find an app that works for you and set it to block social media, email, or other time-wasting sites during your designated screen-free time.
+4. **Replace screens with alternative activities**: Fill your Sunday with activities that bring you joy, like:
+	* Reading a book or magazine
+	* Taking a walk or doing some exercise
+	* Cooking or baking
+	* Practicing a hobby or creative pursuit
+	* Spending quality time with family and friends
+5. **Create a screen-free zone**: Designate a screen-free zone in your home, like the dining table or living room, to encourage more face-to-face interaction and other activities.
+6. **Implement a "one in, one out" rule**: For every hour of screen time, do something else that's relaxing or enjoyable, like taking a short walk, doing some stretching, or practicing deep breathing exercises.
+7. **Plan ahead**: If you need to use your device for work or other important tasks, plan ahead and batch similar tasks together to minimize overall screen time.
+8. **Use screen time tracking features**: Many devices have built-in screen time tracking features, such as Screen Time on iOS or Digital Wellbeing on Android. Use these to monitor your screen time and set goals for reduction.
+9. **Make it a family affair**: If you live with others, make screen-free Sundays a family effort. This can help create a sense of accountability and make it more enjoyable.
+10. **Be kind to yourself**: Remember that it's okay to slip up sometimes. Don't be too hard on yourself if you don't meet your goals immediately. Instead, learn from your mistakes and adjust your approach as needed.
+
+Additional tips for Sundays specifically:
+
+* Consider a "digital detox" from Saturday evening to Sunday evening to give yourself a full day of screen-free time.
+* Use Sundays to plan and prepare for the upcoming week, so you can start Monday feeling more organized and focused.
+* Make Sundays a "self-care" day, focusing on activities that nourish your mind, body, and soul.
+
+By implementing these strategies, you can reduce your screen time on Sundays and develop healthier habits that benefit your overall well-being.
+§
+[source_id=lme_71315a70_s0_t4 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=5 started_at=2023/05/13 (Sat) 12:11] I've been trying to get more exercise and fresh air, which is why I went for that 30-minute walk or jog this morning. It felt great, and I'm hoping to make it a regular part of my Saturday routine. Do you have any tips on how to stay motivated to exercise consistently, especially on weekends when it's easier to just relax?
+§
+[source_id=lme_71315a70_s0_t5 session=lme_71315a70_s0 thread=37d634c0_1 actor=assistant kind=chat turn=6 started_at=2023/05/13 (Sat) 12:11] Congratulations on taking the first step towards making exercise a regular part of your routine! Consistency is key to making progress and developing a sustainable habit. Here are some tips to help you stay motivated to exercise consistently, especially on weekends:
+
+1. **Schedule it in**: Treat your exercise routine as a non-negotiable appointment and schedule it in your calendar. Set a specific time and day, and try to stick to it.
+2. **Find an exercise you enjoy**: When you enjoy the activity, you'll look forward to doing it. Experiment with different types of exercise, such as walking, jogging, cycling, swimming, or group fitness classes, to find what works best for you.
+3. **Vary your routine**: Mix up your exercise routine to avoid boredom and prevent plateaus. Try new routes, workouts, or activities to keep things fresh and exciting.
+4. **Make it a habit**: Consistency is key. Aim to exercise at the same time every week, so it becomes a habitual part of your routine.
+5. **Get accountability**: Exercise with a friend, family member, or personal trainer to provide moral support and accountability.
+6. **Track your progress**: Use a fitness tracker, log your workouts, or take progress photos to track your progress and stay motivated.
+7. **Reward yourself**: Set small rewards for reaching exercise milestones, such as a post-workout smoothie or a relaxing bath.
+8. **Focus on how you feel**: Remember that exercise has many benefits beyond just physical appearance. Focus on how regular exercise improves your mood, energy levels, and overall well-being.
+9. **Make it convenient**: Find ways to incorporate exercise into your daily routine, such as taking the stairs instead of the elevator or doing a quick 10-minute workout at home.
+10. **Be kind to yourself**: Don't be too hard on yourself if you miss a workout. Instead, focus on getting back on track as soon as possible.
+
+Additional tips for weekends:
+
+* **Plan ahead**: Schedule your exercise routine for the weekend on Friday or Saturday morning, so you can mentally prepare and make it a priority.
+* **Make it a part of your self-care**: View exercise as a way to recharge and refocus for the week ahead.
+* **Get outside**: Take advantage of the weekend to get outside and enjoy nature while exercising, whether it's a hike, bike ride, or simply a walk around the block.
+* **Try a new activity**: Use the weekend to try a new exercise or activity, like rock climbing, kayaking, or a fitness class.
+
+Remember, consistency is key, and it's okay to start small. Even 30 minutes of exercise per week is better than nothing! Keep at it, and you'll be on your way to developing a sustainable exercise habit.
+§
+[source_id=lme_71315a70_s0_t6 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=7 started_at=2023/05/13 (Sat) 12:11] I've also been trying to prioritize reading more, especially on weekends when I have more free time. Do you have any tips on how to make reading a consistent habit, especially when there are so many other things competing for my attention?
+§
+[source_id=lme_71315a70_s0_t8 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=9 started_at=2023/05/13 (Sat) 12:11] I'm glad I was able to get up early and go for that 30-minute walk or jog this morning. Now that we've discussed how to establish a consistent wake-up time on weekends, cut down on screen time, stay motivated to exercise, and make reading a habit, I'm feeling more confident about prioritizing my morning routine.
+§
+[source_id=lme_71315a70_s0_t10 session=lme_71315a70_s0 thread=37d634c0_1 actor=user kind=chat turn=11 started_at=2023/05/13 (Sat) 12:11] I'm feeling more confident about prioritizing my morning routine, especially now that we've discussed how to establish a consistent wake-up time on weekends, cut down on screen time, stay motivated to exercise, and make reading a habit. I think I'll try to schedule my exercise routine for Saturday and Sunday mornings, followed by some reading time. This way, I can make the most of my weekends and set myself up for a positive and productive week ahead. Do you have any tips on how to meal prep for the week ahead on Sundays?
+§
+[source_id=lme_71315a70_s1_t2 session=lme_71315a70_s1 thread=b2243528_1 actor=user kind=chat turn=3 started_at=2023/05/30 (Tue) 10:31] I like the idea of neutral shoes, beige or light gray would work well. Do you have any recommendations for brands that have a wide range of neutral shoes?
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User has been working on an abstract ocean sculpture at home and had spent about 5-6 hours on it. [source: evt_39b7d80c8f4d750f7035a3ef; confidence: 83%; reason: concrete creative project status stated by user]
+- User wants to create ocean-inspired sculptures using resin with translucent, ocean-like effects. [source: evt_cd4a5ae95bfac72f9b16dcae; confidence: 86%; reason: durable creative project interest stated by user]
+
+Corrections:
+- For the Fellow sales email, say Google Meet Extension instead of Google Calendar and call it a 20 minute custom session instead of a 20 min call. [source: evt_17240054af457a74cc48f6ef; confidence: 92%; reason: explicit user imperative 'instead of... say']
+
+Sources:
+- evt_17240054af457a74cc48f6ef
+- evt_39b7d80c8f4d750f7035a3ef
+- evt_cd4a5ae95bfac72f9b16dcae
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

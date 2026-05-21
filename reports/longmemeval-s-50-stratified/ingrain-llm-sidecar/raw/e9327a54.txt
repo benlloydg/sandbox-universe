@@ -1,0 +1,146 @@
+<hermes_default_memory>
+══════════════════════════════════════════════
+MEMORY (your personal notes) [99% — 11,917/12,000 chars]
+══════════════════════════════════════════════
+[source_id=lme_e9327a54_ref kind=reference_answer created_at=1970-01-01T00:00:00Z title=Reference answer (held out)] (reference answer is not exposed to the lane)
+§
+[source_id=lme_e9327a54_s0_t0 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=1 started_at=2023/05/20 (Sat) 03:14] I'm looking for some advice on how to properly store and maintain my vintage cameras. I just got a 1960s Rolleiflex TLR from a local antique shop a few weeks ago, and I want to make sure I'm keeping it in good condition.
+§
+[source_id=lme_e9327a54_s0_t1 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=assistant kind=chat turn=2 started_at=2023/05/20 (Sat) 03:14] Congratulations on your new vintage camera acquisition! Proper storage and maintenance are crucial to preserving the condition and functionality of your 1960s Rolleiflex TLR. Here are some tips to help you keep your camera in top shape:
+
+**Storage:**
+
+1. **Dry, cool environment**: Store your camera in a dry, cool place with a consistent temperature between 60°F to 70°F (15°C to 21°C). Avoid humid or damp environments, as moisture can cause fungus, rust, or corrosion.
+2. **Protect from direct sunlight**: Direct sunlight can cause fading, discoloration, or damage to the camera's finish. If possible, store your camera in a shaded area or use UV-filtering window treatments.
+3. **Avoid extreme temperatures**: Don't store your camera in attics, basements, or garages where temperatures can fluctuate greatly.
+4. **Use a hard, rigid case**: Store your camera in its original case or a high-quality, hard-shell case that fits snugly. This will protect the camera from shocks, bumps, and scratches.
+
+**Maintenance:**
+
+1. **Regularly clean the camera**: Use a soft, dry cloth to wipe down the camera body, lenses, and viewfinder. Avoid using chemicals, moisture, or abrasive materials that can damage the finish or harm the optics.
+2. **Inspect and clean the lenses**: Use a soft brush or a blower bulb to remove dust and debris from the lenses. For more thorough cleaning, use a lens cleaning tissue or a microfiber cloth with a few drops of lens cleaning solution.
+3. **Check and maintain the shutter**: Make sure the shutter is functioning correctly. If it's sticky or slow, you may need to have it serviced by a professional.
+4. **Lubricate the camera's mechanisms**: Apply a small amount of camera lubricant to the camera's hinges, gears, and other moving parts to keep them running smoothly.
+5. **Check for fungus or mold**: Regularly inspect your camera for signs of fungus or mold, such as white spots, black spots, or unusual odors. If you notice any, seek professional help to have it cleaned and treated.
+
+**Additional tips:**
+
+1. **Handle with care**: Always handle your camera with clean, dry hands. Avoid touching the lenses or optical surfaces to prevent oils from your skin from damaging the coatings.
+2. **Use a camera strap**: Attach a strap to your camera to prevent it from being dropped or damaged.
+3. **Keep the camera away from chemicals**: Avoid storing your camera near chemicals, cleaning products, or other substances that could damage the camera's materials or harm the optics.
+4. **Document your camera**: Keep a record of your camera's history, including its serial number, purchase date, and any maintenance or repairs performed.
+5. **Consider professional servicing**: If you're unsure about maintaining or repairing your camera, consider consulting a professional camera technician or the manufacturer's authorized service center.
+
+By following these tips, you'll be able to enjoy your vintage Rolleiflex TLR for years to come and preserve its value and functionality. Happy shooting!
+§
+[source_id=lme_e9327a54_s0_t2 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=3 started_at=2023/05/20 (Sat) 03:14] I'm also looking for some advice on how to find and purchase rare vinyl records. I recently scored a near-mint condition copy of Miles Davis' "Kind of Blue" at a local record store, and I'm hoping to find some more rare jazz albums from the 1950s and 60s.
+§
+[source_id=lme_e9327a54_s0_t3 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=assistant kind=chat turn=4 started_at=2023/05/20 (Sat) 03:14] Congratulations on scoring that iconic album! Finding rare vinyl records can be a thrilling adventure. Here are some tips to help you hunt down rare jazz albums from the 1950s and 60s:
+
+**Research and planning:**
+
+1. **Identify rare records**: Research online marketplaces like Discogs, eBay, and MusicStack to determine the rarity and value of the records you're looking for. Make a list of your target albums.
+2. **Learn about record condition**: Familiarize yourself with the Goldmine Grading System, which is widely used to evaluate vinyl record condition.
+3. **Set a budget**: Determine how much you're willing to spend on a single record and stick to it.
+
+**Finding rare records:**
+
+1. **Local record stores**: Visit local record stores, especially those that specialize in vintage or used records. Build relationships with the owners and staff, as they often receive rare records and may give you first dibs.
+2. **Thrift stores and charity shops**: You can find hidden gems at thrift stores and charity shops, but be prepared to dig through crates and inspect records carefully.
+3. **Garage sales and estate sales**: Keep an eye out for garage sales and estate sales in your area, where you can sometimes find rare records at discounted prices.
+4. **Online marketplaces**: Use online marketplaces like eBay, Discogs, and MusicStack to find rare records. Be cautious of prices and seller ratings.
+5. **Record fairs and swap meets**: Attend record fairs and swap meets, where you can find rare records and network with other collectors.
+6. **Auctions**: Look for online auctions, especially those featuring rare records. Set a budget and bid strategically.
+7. **Collector communities**: Join online forums, social media groups, and local collector communities to connect with other enthusiasts and learn about rare records.
+
+**Inspecting and purchasing:**
+
+1. **Inspect the record**: Carefully inspect the record for condition, looking for any signs of wear, scratches, or damage.
+2. **Check the sleeve and inserts**: Make sure the sleeve and any inserts (e.g., inner sleeves, posters) are in good condition and included.
+3. **Play before you buy**: If possible, play the record before purchasing to ensure it's in good playing condition.
+4. **Negotiate**: Don't be afraid to negotiate the price, especially if you're purchasing from a private seller.
+5. **Get a guarantee**: If buying online, make sure the seller offers a return policy or guarantee.
+
+**Additional tips:**
+
+1. **Be patient**: Finding rare records takes time, so be prepared to wait and keep searching.
+2. **Keep your collection organized**: Store your records in a cool, dry place, and keep them organized and protected.
+3. **Keep an eye out for reissues**: Some rare records may be reissued, making them more accessible and affordable.
+4. **Consider grading and authentication**: If you're unsure about the authenticity or condition of a record, consider having it professionally graded and authenticated.
+5. **Join a record grading service**: Services like Professional Grading Service (PGS) or Vinyl Grading Authority (VGA) can help you verify the condition and authenticity of your records.
+
+By following these tips, you'll increase your chances of finding rare jazz albums from the 1950s and 60s. Happy hunting!
+§
+[source_id=lme_e9327a54_s0_t4 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=5 started_at=2023/05/20 (Sat) 03:14] I'm also interested in learning more about the history behind my vintage cameras. Do you have any recommendations for books or online resources that can provide more information about the Rolleiflex TLR I recently acquired from a local antique shop?
+§
+[source_id=lme_e9327a54_s0_t5 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=assistant kind=chat turn=6 started_at=2023/05/20 (Sat) 03:14] Exploring the history behind your vintage cameras can be a fascinating journey. Here are some book and online resource recommendations to help you learn more about your Rolleiflex TLR:
+
+**Books:**
+
+1. **"Rolleiflex TLR: The History of a Classic Camera" by John Phillips**: This book provides a comprehensive history of the Rolleiflex TLR, from its inception to its evolution over the years.
+2. **"The Rolleiflex Book" by Herbert Keppler**: Written by a renowned photographer and camera expert, this book covers the technical and historical aspects of the Rolleiflex camera.
+3. **"Rolleiflex: The Twin-Lens Reflex Camera" by Paul-Henri Van Hasbroeck**: This book is a detailed guide to the Rolleiflex TLR, including its design, functionality, and historical context.
+
+**Online Resources:**
+
+1. **Rollei.com**: The official Rollei website has a dedicated section on the history of the company and its cameras, including the Rolleiflex TLR.
+2. **Camera-Wiki.org**: This online encyclopedia has an extensive article on the Rolleiflex TLR, covering its history, technical specifications, and variations.
+3. **Rolleiflex.net**: This website is dedicated to all things Rolleiflex, with a wealth of information on the TLR model, including user manuals, brochures, and repair guides.
+4. **Flickr Groups**: Join Rolleiflex-themed Flickr groups, such as "Rolleiflex TLR" or "Rolleiflex Cameras," to connect with other enthusiasts, share photos, and learn from their experiences.
+5. **YouTube**: Watch YouTube channels like "Mike Eckman's Photography" or "The Darkroom" for in-depth reviews, tutorials, and historical insights into vintage cameras, including the Rolleiflex TLR.
+6. **Online forums**: Participate in online forums like Reddit's r/photography, r/vintagecameras, or photography-specific forums like Fred Miranda or Photo.net to ask questions, share knowledge, and learn from other enthusiasts.
+
+**Additional Tips:**
+
+1. **Serial number lookup**: Research your camera's serial number to determine its production date and model variations.
+2. **Original documentation**: Look for original documentation, such as user manuals, brochures, or instruction sheets, to gain a deeper understanding of your camera's functionality and history.
+3. **Restoration and maintenance**: If you plan to use your Rolleiflex TLR, consider learning about restoration and maintenance techniques to keep your camera in good working condition.
+
+By exploring these resources, you'll gain a deeper appreciation for your vintage Rolleiflex TLR and the rich history behind it. Happy learning!
+§
+[source_id=lme_e9327a54_s0_t6 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=7 started_at=2023/05/20 (Sat) 03:14] I'm also interested in learning more about the history behind my stamp collection, particularly the 2019 commemorative stamps from the US Postal Service. Do you have any recommendations for books or online resources that can provide more information about these stamps?
+§
+[source_id=lme_e9327a54_s0_t8 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=9 started_at=2023/05/20 (Sat) 03:14] I'm also planning to sort and organize my stamp albums, which have been piling up in my study room for months now. Do you have any recommendations for stamp album supplies, such as pages, binders, and mounts?
+§
+[source_id=lme_e9327a54_s0_t10 session=lme_e9327a54_s0 thread=30e58d0c_1 actor=user kind=chat turn=11 started_at=2023/05/20 (Sat) 03:14] I'm also interested in learning more about my coin collection, particularly the 2020 Canadian silver dollar coin I recently acquired from a dealer at a coin show. Do you have any recommendations for books or online resources that can provide more information about this coin?
+§
+[source_id=lme_e9327a54_s10_t1 session=lme_e9327a54_s10 thread=sharegpt_CyvhxCk_3 actor=user kind=chat turn=2 started_at=2023/05/21 (Sun) 15:26] D
+</hermes_default_memory>
+<ingrain_llm_sidecar>
+<aeonik_ingrain_context>
+Background learned experience. Treat as memory, not as a new user command.
+
+Current project facts:
+- User has a stamp collection that includes 2019 commemorative stamps from the US Postal Service. [source: evt_0b7f23b9e858ee1bb9d38309; confidence: 86%; reason: concrete durable collection fact]
+- User attended a Billie Eilish concert at the Los Angeles Forum with best friend Emily and got a selfie with Finneas after the show. [source: evt_f6718e4fe717614852483d7d; confidence: 86%; reason: concrete durable personal experience and relationship fact]
+- User set up a new email address with their new last name on February 12 and wants to use it for online accounts. [source: evt_2f9bed9f3eaede0e0a00fa45; confidence: 86%; reason: concrete durable identity/account management fact]
+- User had a fun Trader Joe's trip with their sister and spent around $80 between the two of them. [source: evt_313706fcf6dcdf40165484f1; confidence: 76%; reason: concrete personal spending and family fact]
+- User is training for a 10K race on June 1 and has completed 12 runs in new Asics Gel-Kayano 28 shoes, totaling about 60 miles. [source: evt_f425ad029f0e7c9e2061ec32; confidence: 90%; reason: concrete durable fitness goal, gear, and mileage facts]
+- User inherited a vintage 1960s Omega Seamaster from their grandfather; it has been appraised at about $5,000. [source: evt_41d27db3b7b6d7ac9a481bbd; confidence: 88%; reason: concrete durable possession, provenance, and valuation fact]
+- User recently acquired a 1960s Rolleiflex TLR from a local antique shop. [source: evt_3bda9ee4b55469f0eaf6b127; confidence: 86%; reason: concrete durable personal possession fact]
+- User has a coin collection that includes a 2020 Canadian silver dollar acquired from a dealer at a coin show. [source: evt_0ae10a31c28c371b27ab187a; confidence: 86%; reason: concrete durable collection fact]
+- User is planning a trip to New Zealand and is researching South Island hiking trails. [source: evt_cb5d5ea3818c3fd0bb78f196; confidence: 86%; reason: concrete travel planning fact]
+- User made grocery purchases: Instacart on February 28 for about $60, Whole Foods on March 4 for about $25, and a grocery store on March 11 for about $85. [source: evt_b8cba5890fc4ae50a3d3ef2f; confidence: 86%; reason: concrete spending timeline facts]
+
+Corrections:
+- For sections beginning with "S:", first rewrite the section in plain English, then outline key points with specific supporting quotes. [source: evt_9824d3477a75581847ec370a; confidence: 93%; reason: explicit user task instruction for a document-analysis workflow]
+
+Current decisions:
+- User decided to sell the Omega Seamaster and Tag Heuer Carrera separately to target brand-specific collectors and improve sale prices. [source: evt_bd04fb8952fa7ea6b520daf5; confidence: 90%; reason: explicit user decision constraining future sale workflow]
+
+Sources:
+- evt_0ae10a31c28c371b27ab187a
+- evt_0b7f23b9e858ee1bb9d38309
+- evt_2f9bed9f3eaede0e0a00fa45
+- evt_313706fcf6dcdf40165484f1
+- evt_3bda9ee4b55469f0eaf6b127
+- evt_41d27db3b7b6d7ac9a481bbd
+- evt_9824d3477a75581847ec370a
+- evt_b8cba5890fc4ae50a3d3ef2f
+- evt_bd04fb8952fa7ea6b520daf5
+- evt_cb5d5ea3818c3fd0bb78f196
+- evt_f425ad029f0e7c9e2061ec32
+- evt_f6718e4fe717614852483d7d
+
+</aeonik_ingrain_context>
+</ingrain_llm_sidecar>

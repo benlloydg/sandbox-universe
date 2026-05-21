@@ -12,8 +12,17 @@ Git history preserves all versions of a run dir even when overwritten — to rec
 | `longmemeval-oracle-smoke12/ingrain-sidecar` | regex compiler | 12 | 0.000 | 2026-05-20 | The catastrophic failure that drove the LLM-consolidator shift. |
 | `longmemeval-oracle-smoke12/ingrain-llm-sidecar` | LLM v2 broadened prompt | 12 | 0.278 | 2026-05-20 | After regex→LLM shift, before sidecar bug fix. |
 | `longmemeval-oracle-smoke12/ingrain-llm-sidecar-fixed` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | +18.6 absolute / +52% relative vs hermes-default. |
-| **`longmemeval-oracle-50-stratified/hermes-default`** | hermes-default | 50 | 0.434 | 2026-05-20 | **Bigger sample baseline.** |
-| **`longmemeval-oracle-50-stratified/ingrain-llm-sidecar`** | LLM v2 + sidecar fix | 50 | **0.588** | 2026-05-20 | **+0.154 / +35.6% relative. 12 wins / 0 losses / 38 ties.** |
+| **`longmemeval-oracle-50-stratified/hermes-default`** | hermes-default | 50 | 0.434 | 2026-05-20 | Bigger sample baseline. |
+| **`longmemeval-oracle-50-stratified/ingrain-llm-sidecar`** | LLM v2 + sidecar fix | 50 | **0.588** | 2026-05-20 | +0.154 / +35.6% relative. 12 wins / 0 losses / 38 ties. |
+
+## LongMemEval _s (external, long haystacks ~510KB/q)
+
+The stress test for default memory's 12k char cap. Same 50 stratified question IDs as the Oracle 50-Q run, but reading from the `longmemeval_s` subset where each haystack has ~50x more content.
+
+| Run dir | Lane | n | Mean | Date | Notes |
+|---|---|---:|---:|---|---|
+| `longmemeval-s-50-stratified/hermes-default` | hermes-default | 50 | 0.002 | 2026-05-20 | Collapse — 12k char cap drops 95%+ of haystack content. |
+| **`longmemeval-s-50-stratified/ingrain-llm-sidecar`** | LLM v2 + sidecar fix | 50 | **0.074** | 2026-05-20 | +0.072 absolute / ~37x relative. Both low; Ingrain holds limited but real signal where Hermes is at noise floor. |
 
 ## CarryForward v0.1 (custom, hand-authored carry-forward test)
 
@@ -41,11 +50,9 @@ Analyses:
 
 1. **Sandbox Universe v0** (our benchmark, 10 universes): Ingrain +5 vs default. Underpowered at n=10.
 2. **LongMemEval Oracle smoke** (external, n=12): regex Ingrain catastrophic (0/12); LLM consolidator + sidecar fix → +18.6 / +52% relative over default.
-3. **LongMemEval Oracle stratified** (external, n=50): **Ingrain wins +0.154 / +35.6% relative. 12 wins, 0 losses, 38 ties.** Knowledge-update +0.604, multi-session +0.158, single-session-user +0.125.
-4. **CarryForward v0.1** (custom, n=20): Ingrain strictly ≥ default on every scenario; +0.88 on one; 0 forbidden leaks both sides.
-
-What this index will show next (pending):
-- `longmemeval-s-N/` — long-haystack subset (>12k chars), where default memory's truncation should bite. Dataset downloaded.
+3. **LongMemEval Oracle stratified** (external, n=50): Ingrain wins +0.154 / +35.6% relative. 12 wins, 0 losses, 38 ties. Knowledge-update +0.604, multi-session +0.158, single-session-user +0.125.
+4. **LongMemEval _s stratified** (external, n=50, long haystacks): **Ingrain wins +0.072 absolute / ~37x relative.** Hermes default collapses to 0.002 (noise floor); Ingrain holds 0.074 where its consolidator can compress 500KB+ haystacks. Single-session-user 0.000 -> 0.250, multi-session 0.006 -> 0.106.
+5. **CarryForward v0.1** (custom, n=20): Ingrain strictly ≥ default on every scenario; +0.88 on one; 0 forbidden leaks both sides.
 
 ## How to read a run dir
 
