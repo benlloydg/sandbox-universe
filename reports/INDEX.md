@@ -2,14 +2,14 @@
 
 Every committed benchmark run lives under this directory. One row per run, one canonical artifact set per row (`summary.json`, `results.jsonl`, `raw/`, `answers/`).
 
-Git history preserves all versions of a run dir even when overwritten — to recover an older version, `git log -- reports/<dir>/<lane>/`.
+Run evidence is intended to be immutable once committed. If a historical artifact was repaired before this policy was tightened, recover older versions with `git log -- reports/<dir>/<lane>/`.
 
 ## LongMemEval Oracle (external, Wu et al. 2024)
 
 | Run dir | Lane | n | Mean | Date | Notes |
 |---|---|---:|---:|---|---|
-| `longmemeval-oracle-smoke12/hermes-default` | hermes-default | 12 | 0.361 | 2026-05-20 | Baseline (12-Q stratified smoke). |
-| `longmemeval-oracle-smoke12/ingrain-llm-sidecar` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | +18.6 absolute / +52% relative vs hermes-default. Intermediate iterations (regex compiler 0.000, pre-sidecar-fix 0.278) preserved in git history. |
+| `longmemeval-oracle-smoke12/hermes-default` | hermes-default | 12 | 0.316 | 2026-05-20 | Baseline (12-Q stratified smoke). |
+| `longmemeval-oracle-smoke12/ingrain-llm-sidecar/ingrain-llm-sidecar-fixed` | LLM v2 + sidecar fix | 12 | 0.547 | 2026-05-20 | +0.231 absolute / +73.2% relative vs hermes-default. Intermediate iterations (regex compiler 0.000, pre-sidecar-fix 0.278) preserved in git history. |
 | **`longmemeval-oracle-50-stratified/hermes-default`** | hermes-default | 50 | 0.434 | 2026-05-20 | Bigger sample baseline. |
 | **`longmemeval-oracle-50-stratified/ingrain-llm-sidecar`** | LLM v2 + sidecar fix | 50 | **0.588** | 2026-05-20 | +0.154 / +35.6% relative. 12 wins / 0 losses / 38 ties. |
 
@@ -47,7 +47,7 @@ Analyses:
 ## Headline arc (where Ingrain stands today)
 
 1. **Sandbox Universe v0** (our benchmark, 10 universes): Ingrain +5 vs default. Underpowered at n=10.
-2. **LongMemEval Oracle smoke** (external, n=12): regex Ingrain catastrophic (0/12); LLM consolidator + sidecar fix → +18.6 / +52% relative over default.
+2. **LongMemEval Oracle smoke** (external, n=12): regex Ingrain catastrophic (0/12); LLM consolidator + sidecar fix → +0.231 / +73.2% relative over default.
 3. **LongMemEval Oracle stratified** (external, n=50): Ingrain wins +0.154 / +35.6% relative. 12 wins, 0 losses, 38 ties. Knowledge-update +0.604, multi-session +0.158, single-session-user +0.125.
 4. **LongMemEval _s stratified** (external, n=50, long haystacks): **Ingrain wins +0.072 absolute / ~37x relative.** Hermes default collapses to 0.002 (noise floor); Ingrain holds 0.074 where its consolidator can compress 500KB+ haystacks. Single-session-user 0.000 -> 0.250, multi-session 0.006 -> 0.106.
 5. **CarryForward v0.1** (custom, n=20): Ingrain strictly ≥ default on every scenario; +0.88 on one; 0 forbidden leaks both sides.
@@ -64,6 +64,11 @@ Every run produces:
 Comparing two runs:
 ```bash
 python -m benchmarks.longmemeval.compare reports/<run>/A reports/<run>/B
+```
+
+Validating one run:
+```bash
+sandbox-universe validate-run reports/<run>/A
 ```
 
 Generating the markdown report:

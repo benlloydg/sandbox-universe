@@ -22,7 +22,7 @@ from typing import Any, Protocol, runtime_checkable
 
 # Forward reference avoids a circular import with sandbox_universe.types.
 # At runtime, the protocol only checks the attribute exists; type-checkers see the real type.
-SandboxUniverse = Any  # type: ignore[assignment]
+SandboxUniverse = Any
 
 
 @dataclass(frozen=True)

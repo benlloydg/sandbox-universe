@@ -4,7 +4,7 @@
 
 The biggest open contribution slot right now is **a `LaneAdapter` for any memory system other than Ingrain**. Sandbox Universe v0 is single-author, and the cross-validation only really proves something when MemGPT, Letta, Mem0, Zep, A-MEM, or any other memory layer also gets scored on the same protocol.
 
-If you maintain or use one of those: submitting a lane is ~30 lines of Python (the `LaneAdapter` Protocol + an entry-point in your `pyproject.toml`). See [reference lanes](src/sandbox_universe/lanes/) for working examples. If the lane scores poorly that's interesting data; if it scores well it's news; either way the benchmark gets better.
+If you maintain or use one of those: submitting a lane is ~30 lines of Python (the `LaneAdapter` Protocol + an entry-point in your `pyproject.toml`). See [reference lanes](src/sandbox_universe/lanes/) and the installable [example external lane](examples/external_lane/) for working examples. If the lane scores poorly that's interesting data; if it scores well it's news; either way the benchmark gets better.
 
 ## How to contribute
 
@@ -19,6 +19,18 @@ from sandbox_universe.lanes import LaneAdapter, LaneResult
 from sandbox_universe.types import SandboxUniverse
 from pathlib import Path
 
+def flatten_trace(universe: SandboxUniverse) -> list[str]:
+    events = []
+    for doc in universe.source_of_truth:
+        events.append(f"[source_id={doc.id} kind={doc.kind}] {doc.text}")
+    for session in universe.sessions:
+        for turn in session.turns:
+            events.append(
+                f"[source_id={turn.id} session={session.id} actor={turn.actor}] {turn.text}"
+            )
+    return events
+
+
 class MyMemoryLane:
     name = "my-memory"
 
@@ -28,7 +40,7 @@ class MyMemoryLane:
 
     def run(self, universe: SandboxUniverse, workdir: Path) -> LaneResult:
         # Run the universe through your provider; return the raw answer.
-        answer = my_provider.answer(universe.query, universe.flattened_trace())
+        answer = my_provider.answer(universe.query, flatten_trace(universe))
         return LaneResult(raw_output=answer, command_log=[])
 ```
 
@@ -46,6 +58,15 @@ my-memory = "my_package.lane:MyMemoryLane"
 ```bash
 pip install -e ./sandbox-universe -e ./your-package
 sandbox-universe run --lane my-memory --universes-version v0
+sandbox-universe validate-run ./sandbox-universe-output --lane my-memory
+```
+
+For a packaging smoke test before wiring your real provider:
+
+```bash
+pip install -e ./sandbox-universe -e ./sandbox-universe/examples/external_lane
+sandbox-universe list-lanes
+# Should include example-echo
 ```
 
 ### 4. Submit a PR
@@ -56,6 +77,8 @@ Open a PR to this repo with:
 - Probe output proving the provider is healthy in your environment
 - `reports/v0/raw/my-memory/<universe>.txt` — one file per universe with the raw provider output
 - `reports/v0/commands/my-memory/<universe>.json` — subprocess/command log
+- Output from `sandbox-universe validate-run <run-dir> --lane my-memory`
+- Output from `make test` and `make verify-reports`
 - A signed statement in the PR description:
 
   > I confirm that the Sandbox Universe v0 fixtures (`src/sandbox_universe/universes/*.py`) were not used during the training, fine-tuning, or in-context tuning of my provider, and were not used to construct the provider's system prompt.

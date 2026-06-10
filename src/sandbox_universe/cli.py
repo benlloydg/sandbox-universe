@@ -4,6 +4,8 @@ Usage:
     sandbox-universe list-lanes
     sandbox-universe run --lane <name> [--universes-version v0] [--output-dir DIR]
     sandbox-universe probe --lane <name>
+    sandbox-universe validate-run <run-dir> [--lane <name>]
+    sandbox-universe verify-reports [--reports-dir reports]
 
 Implementation lands in split task #12.
 """
@@ -30,6 +32,15 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--lane", required=True, help="Lane name (repeat or comma-separate for multiple)")
     p_run.add_argument("--universes-version", default="v0")
     p_run.add_argument("--output-dir", type=Path, default=Path("./sandbox-universe-output"))
+
+    p_validate = sub.add_parser("validate-run", help="Validate one committed run artifact directory")
+    p_validate.add_argument("run_dir", type=Path)
+    p_validate.add_argument("--lane", help="Restrict validation to one lane/provider when supported")
+
+    p_verify = sub.add_parser("verify-reports", help="Validate committed reports and headline doc claims")
+    p_verify.add_argument("--reports-dir", type=Path, default=Path("reports"))
+    p_verify.add_argument("--readme", type=Path, default=Path("README.md"))
+    p_verify.add_argument("--skip-docs", action="store_true", help="Only validate report artifacts")
 
     args = parser.parse_args(argv)
 
@@ -82,6 +93,25 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(f"Wrote {results_path}")
         return 0
+
+    if args.cmd == "validate-run":
+        from sandbox_universe.verification import print_validation_summary, validate_run_dir
+
+        summary = validate_run_dir(args.run_dir, lane=args.lane)
+        print_validation_summary(summary)
+        return 0 if summary.ok else 1
+
+    if args.cmd == "verify-reports":
+        from sandbox_universe.verification import print_validation_summary, verify_reports
+
+        summary = verify_reports(
+            args.reports_dir,
+            repo_root=Path.cwd(),
+            readme=args.readme,
+            include_docs=not args.skip_docs,
+        )
+        print_validation_summary(summary)
+        return 0 if summary.ok else 1
 
     return 2
 

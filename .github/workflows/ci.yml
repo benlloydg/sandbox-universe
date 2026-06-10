@@ -22,9 +22,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e ".[dev]"
       - name: Test
-        run: python -m unittest discover -s tests
+        run: make test
       - name: Lint
-        run: ruff check src tests
+        run: make lint
+      - name: Verify reports
+        run: make verify-reports
 
   typecheck:
     runs-on: ubuntu-latest
@@ -38,4 +40,4 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e ".[dev]"
       - name: mypy
-        run: mypy src
+        run: make typecheck

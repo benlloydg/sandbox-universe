@@ -10,9 +10,15 @@ The adapter wraps each LongMemEval question as a `SandboxUniverse`-shaped object
 
 ## Status
 
-**Scaffolding.** The loader, scoring interface, runner, and CLI are complete. The LongMemEval dataset itself is not vendored — it's large and licensed separately. You bring it; this adapter runs it.
+The loader, scorer, runner, report generator, and CLI are complete. The LongMemEval dataset itself is not vendored — it is large and licensed separately — so users bring their own JSONL export from the upstream release.
 
-End-to-end runs against a real lane (e.g., `ingrain-sidecar`) work as soon as both packages are installed in the same env. Until then this directory has no scoreboard.
+End-to-end committed runs exist under:
+
+- `reports/longmemeval-oracle-smoke12/`
+- `reports/longmemeval-oracle-50-stratified/`
+- `reports/longmemeval-s-50-stratified/`
+
+The 50-question Oracle run is the current headline external-benchmark result. See `reports/INDEX.md` for the canonical run listing.
 
 ## Get the dataset
 
@@ -38,6 +44,7 @@ python -m benchmarks.longmemeval \
 This writes:
 
 - `reports/longmemeval/<run>/raw/<question_id>.txt` — raw lane outputs
+- `reports/longmemeval/<run>/answers/<question_id>.txt` — generated answers
 - `reports/longmemeval/<run>/results.jsonl` — per-question scores
 - `reports/longmemeval/<run>/summary.json` — overall + per-type means
 
@@ -53,11 +60,19 @@ LongMemEval's published methodology uses an LLM judge for most question types. `
 - A reimplementation of LongMemEval's scorer. We mirror the schema and provide an exact-match floor; the LLM-judge mode is for users who want to match the published methodology.
 - A replacement for Sandbox Universe. The two benchmarks test different things — LongMemEval is needle-in-haystack-shaped; Sandbox Universe is judgment-over-conflicts-shaped. Run both.
 
-## What still needs work before this is publishable
+## Validation
 
-1. **No actual data run yet.** The harness is testable with fixtures; cross-validation numbers require running against a real lane.
-2. **LLM judge mode is API-only.** Wire it through CLI once we pick a default provider.
-3. **No published baselines.** LongMemEval's paper has baselines; we'd want to report Ingrain alongside them.
-4. **Tests use a synthetic fixture.** Real schema drift would not be caught.
+Committed LongMemEval runs can be checked without the dataset:
 
-These are tracked in the parent repo's task list under #20.
+```bash
+sandbox-universe validate-run reports/longmemeval-oracle-50-stratified/hermes-default
+make verify-reports
+```
+
+The verifier recomputes `summary.json` from `results.jsonl`, checks per-type means, and ensures `raw/` plus `answers/` evidence exists for every question.
+
+## Open limitations
+
+1. **LLM judge mode is API-only.** The CLI intentionally exposes the deterministic `exact` mode. To reproduce LongMemEval's published LLM-judge methodology, call the Python API with a pinned judge implementation.
+2. **Dataset schema drift is fixture-tested, not vendored.** Unit tests cover a synthetic mini JSONL. Real upstream schema changes still need an explicit smoke run against the downloaded dataset.
+3. **Published paper baselines are not re-run here.** The committed reports compare lanes available in this harness, not every LongMemEval baseline from the paper.
