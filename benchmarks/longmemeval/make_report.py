@@ -44,7 +44,6 @@ def main(argv: list[str] | None = None) -> int:
 
     base = load_results(args.baseline)
     treat = load_results(args.treatment)
-    base_sum = load_summary(args.baseline)
     treat_sum = load_summary(args.treatment)
 
     common = sorted(set(base) & set(treat))

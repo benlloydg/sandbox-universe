@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![tests](https://img.shields.io/badge/tests-61%20passing-brightgreen.svg)](tests/)
+[![tests](https://img.shields.io/badge/tests-65%20passing-brightgreen.svg)](tests/)
 [![4 benchmark runs](https://img.shields.io/badge/runs-4%20committed-success.svg)](reports/INDEX.md)
 [![no LLM judge](https://img.shields.io/badge/no%20LLM%20judge-deterministic-blueviolet.svg)](#what-it-scores)
 
@@ -35,7 +35,7 @@ The most credible single result lives at [`reports/longmemeval-oracle-50-stratif
 |---|---:|---:|---:|---:|
 | **LongMemEval Oracle (external)** | 50 | 0.434 | **0.588** | **+0.154 / +35.6% relative** (12 wins / 0 losses / 38 ties) |
 | LongMemEval _s (external, long haystacks) | 50 | 0.002 | **0.074** | +0.072 / ~37x relative |
-| CarryForward v0.1 (custom) | 20 | 0.882 | 0.924 | +0.042 (0 forbidden leaks both lanes) |
+| CarryForward v0.1 (custom) | 20 | 0.882 | 0.924 | +0.043 (0 forbidden leaks both lanes) |
 | Sandbox Universe v0 (this repo) | 10 | 0.623 | 0.673 | +0.050 |
 
 ```mermaid
@@ -120,6 +120,18 @@ sandbox-universe run --lane hermes-default --universes-version v0
 
 Most lanes require external dependencies (Hermes, Hindsight, OpenViking, etc.) installed in the same environment. See each lane's docstring for setup.
 
+## Validate committed evidence
+
+These checks require no LLM and no network:
+
+```bash
+make test
+make verify-reports
+sandbox-universe validate-run reports/longmemeval-oracle-50-stratified/hermes-default
+```
+
+`verify-reports` recomputes means and breakdowns from committed result rows, checks raw/answer evidence files, and verifies that the canonical README headline still matches committed artifacts.
+
 ## Submitting a lane
 
 Memory systems are encouraged to submit their own lanes. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the LaneAdapter protocol, the evidence requirements, and the no-train-on-fixtures statement.
@@ -134,7 +146,7 @@ See [`DESIGN.md`](DESIGN.md) for why these 9 components, why L3/L4/L5, what was 
 - BEAM, EvoMemBench — episodic memory benchmarks
 - MemGPT, A-MEM, Letta, Zep — memory systems
 
-A LongMemEval adapter is planned under `benchmarks/longmemeval/` to enable cross-benchmark validation.
+The LongMemEval adapter lives under `benchmarks/longmemeval/` and backs the committed external-benchmark runs in `reports/`.
 
 ## License
 

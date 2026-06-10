@@ -24,14 +24,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Sequence
 
-from sandbox_universe.lanes import LaneAdapter, LaneResult
+from sandbox_universe.lanes import LaneAdapter
 from sandbox_universe.scorer import (
     COMPONENT_MAX,
     UNIVERSE_MAX,
-    forbidden_hit_count,
     score_sandbox_output,
 )
-from sandbox_universe.types import SandboxUniverse, SourceDoc, TraceSession, TraceTurn
+from sandbox_universe.types import SandboxUniverse
 
 
 # -------------------------------------------------------------------------------------------------

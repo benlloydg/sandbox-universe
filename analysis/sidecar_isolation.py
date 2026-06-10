@@ -30,7 +30,6 @@ import argparse
 import json
 import math
 import random
-import statistics
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -183,7 +182,7 @@ def format_report(
         "## Headline",
         "",
         f"Across {n} universes, the per-universe delta",
-        f"(`ingrain-sidecar - hermes-default`) has:",
+        "(`ingrain-sidecar - hermes-default`) has:",
         "",
         f"- **Mean delta**: {ci.mean:+.1f} points (95% bootstrap CI: [{ci.lo:+.1f}, {ci.hi:+.1f}], "
         f"{ci.iters:,} resamples, seed pinned)",
